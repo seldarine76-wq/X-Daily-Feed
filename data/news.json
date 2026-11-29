@@ -1,83 +1,83 @@
 {
-  "generated_at": "2026-11-28T12:04:19+00:00",
+  "generated_at": "2026-11-29T12:04:30+00:00",
   "model": "grok-4.5",
   "overall_sentiment": "Bearish",
-  "overall_summary": "Bitcoin is under clear near-term pressure from record ETF outflows and a hawkish macro setup that has locked in December Fed hike bets while the dollar holds firm. Middle East flashpoints add another risk-off layer for crypto and broader markets. Extreme fear readings and steady whale accumulation offer some contrarian cushion, but the forward catalysts still lean negative.",
+  "overall_summary": "Bitcoin faces a clearly risk-off tape today, with heavy ETF outflows, a break below fifty-nine thousand, and miner stress adding to selling pressure. Hot inflation data and climbing yields keep the Fed hike path locked in, while fresh Middle East tensions reinforce the cautious mood. Crypto is on the back foot until flows and macro calm improve.",
   "key_points": [
-    "Record ETF outflows push Bitcoin under $60K",
-    "Hot PCE and GDP lock in Fed hike bets",
-    "Strong dollar and global hikes weigh on risk",
-    "Middle East tensions lift oil and risk-off tone",
-    "Extreme fear plus whale buying show capitulation bid"
+    "Record ETF outflows and sub-$59K break hit Bitcoin",
+    "Hot PCE and rising yields lock in hawkish Fed",
+    "Miner costs above price add supply pressure",
+    "Hormuz tanker hits raise geopolitical risk-off",
+    "Quiet data day; focus turns to NFP week"
   ],
   "categories": [
     {
       "name": "Crypto / Bitcoin",
       "items": [
         {
-          "title": "Bitcoin Slips Below $60K as ETF Outflows Hit Record $5.8B",
-          "summary": "Bitcoin fell back under sixty thousand dollars on Friday, missing a strong Wall Street rebound after Thanksgiving, and traded near fifty-nine thousand into the weekend. U.S. spot Bitcoin ETFs saw about three hundred eighty-nine million dollars leave on Friday, the eighth straight outflow day, pushing November's total to a record roughly five point seven eight billion. BlackRock's IBIT led the redemptions. Traders should care because sustained institutional outflows remove a key bid and keep pressure on price while stocks diverge higher.",
+          "title": "US Bitcoin ETFs Hit Record $5.8B November Outflows",
+          "summary": "U.S. spot Bitcoin ETFs just posted their heaviest monthly outflows on record, around five point four to five point eight billion dollars for November, led by BlackRock's IBIT. Friday alone saw three hundred eighty-nine million leave, making it the eighth straight outflow day. Traders should care because this is sustained institutional selling pressure that has kept Bitcoin pinned below sixty thousand and removed a key source of demand.",
           "sentiment": "Bearish",
-          "impact": "Continued selling pressure and weaker institutional demand near key levels",
+          "impact": "Continued selling pressure and weaker institutional bid into week-open",
           "sources": [
-            "https://www.livemint.com/market/cryptocurrency/bitcoin-slips-back-below-60-000-missing-out-on-wall-street-rally-from-thanksgiving-break-11795829583101.html",
+            "https://en.bloomingbit.io/feed/news/125465",
             "https://www.bitcoininsider.org/article/bitcoin-etf-eight-session-outflow-november",
-            "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026/"
+            "https://econotimes.com/U-S-Bitcoin-ETFs-Reach-5-78-Billion-in-November-Outflows-1781316"
           ]
         },
         {
-          "title": "Whales Add 121,000 BTC in Q4 Despite Nearly 30% Drop",
-          "summary": "CryptoQuant data shows addresses holding one thousand to ten thousand Bitcoin added about one hundred twenty-one thousand BTC between late September and mid-November even as price fell roughly thirty percent. That reversed the usual fourth-quarter selling pattern seen in seven of the prior nine years, though unrealized profits for large holders collapsed about eighty-one percent to twenty-three point eight billion dollars. Traders should watch this because heavy accumulation by big wallets during a washout has historically preceded stronger recoveries if selling exhausts.",
-          "sentiment": "Bullish",
-          "impact": "Potential basing signal if whale buying absorbs ETF and retail supply",
-          "sources": [
-            "https://u.today/bitcoin-whales-buy-over-121000-btc-despite-295-price-crash",
-            "https://www.kucoin.com/news/flash/bitcoin-whales-accumulate-121-000-btc-amid-shrinking-profits",
-            "https://www.tradingview.com/news/benzinga:a8a68d075094b:0-bitcoin-whales-accumulate-121-000-btc-in-q4-do-they-expect-a-reversal-next/"
-          ]
-        },
-        {
-          "title": "Nearly $7 Billion Bitcoin Options Expire on Deribit",
-          "summary": "About six point eight to seven billion dollars notional in Bitcoin options expired Friday on Deribit, roughly a quarter of open interest, with a put-call ratio near zero point eight nine showing heavy downside hedging. Max pain sat around seventy thousand while Bitcoin settled near sixty-one thousand six hundred before sliding lower. The event coincided with thin holiday liquidity and the drop under sixty thousand. Traders care because large expiries can free up hedges and amplify moves once positioning rolls off, and the defensive skew signals caution into year-end.",
-          "sentiment": "Neutral",
-          "impact": "Post-expiry volatility risk with lingering defensive options positioning",
-          "sources": [
-            "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
-            "https://crypto-economy.com/7-billion-in-bitcoin-options-expired-what-it-means-for-btc/",
-            "https://news.bitcoin.com/market-updates/bitcoins-thanksgiving-rally-unravels-as-7b-options-expiry-rocks-markets/"
-          ]
-        },
-        {
-          "title": "Trump-Linked WLFI Token Plunges Over 50% After ETH Dump",
-          "summary": "World Liberty Financial's WLFI token crashed more than fifty percent to record lows near one point six cents after a project-linked strategic reserve wallet sold roughly twelve thousand ETH for about twenty million dollars at a nearly nineteen million dollar loss. Proceeds moved toward lending platforms amid speculation over debt or collateral needs, and long liquidations piled up. Traders should note it because high-profile political crypto projects can spill sentiment risk across the market and highlight liquidity and governance stress in altcoins.",
+          "title": "Bitcoin Breaks Below $59K as Longs Get Liquidated",
+          "summary": "Bitcoin slipped back under fifty-nine thousand dollars, with major coins following lower and Solana losing the seventy level. The move triggered roughly sixty-seven to sixty-nine million dollars in long liquidations, mostly bullish bets, while the Crypto Fear and Greed Index sank to nine, extreme fear. Traders need to watch whether the June lows hold; a clean break opens room for more forced selling in thin weekend liquidity.",
           "sentiment": "Bearish",
-          "impact": "Negative sentiment spillover and heightened altcoin liquidation risk",
+          "impact": "Heightened cascade risk and weaker sentiment near key support",
           "sources": [
+            "https://en.bloomingbit.io/feed/news/125465",
+            "https://cryptobriefing.com/",
+            "https://www.tradingview.com/news/providers/cryptobriefing/"
+          ]
+        },
+        {
+          "title": "Trump-Backed WLFI Crashes Over 50%, USD1 Briefly Depegs",
+          "summary": "World Liberty Financial's WLFI token plunged more than fifty percent to a record low near one and a half cents after project wallets sold about twenty million dollars of ether to shore up a large Dolomite loan. Its USD1 stablecoin slipped as low as ninety-four cents before recovering toward the peg. This matters because a high-profile political project and a major stablecoin wobble can spill into broader risk-off crypto sentiment and redemption pressure.",
+          "sentiment": "Bearish",
+          "impact": "Negative sentiment spillover and stablecoin confidence hit",
+          "sources": [
+            "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
             "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-            "https://cryptopotato.com/wlfi-collapses-54-as-world-libertys-strategic-reserve-dumps-20m-in-eth/",
-            "https://beincrypto.com/wlfi-crashes-world-liberty-sells-ethereum/"
+            "https://cryptobriefing.com/world-liberty-financial-usd1-depeg-scrutiny/"
           ]
         },
         {
-          "title": "Binance Fully Lifts Post-Hack Withdrawal Suspensions",
-          "summary": "Binance announced it has completed recovery work and fully lifted the withdrawal suspension tied to October's roughly six point three billion dollar hack, with withdrawals open across nearly all networks four weeks later. A few networks remain paused only for routine maintenance. The exchange previously covered losses with its own funds. Traders should care because restoring full functionality at the largest exchange reduces operational risk premium and can support confidence and flows after a major security scare.",
-          "sentiment": "Bullish",
-          "impact": "Improved exchange confidence and reduced friction for capital movement",
-          "sources": [
-            "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack",
-            "https://www.binance.com/en/support/announcement/detail/95c463396a034f1ab3994814225e6d69",
-            "https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack"
-          ]
-        },
-        {
-          "title": "Crypto Fear and Greed Index Hits Extreme Fear at 10",
-          "summary": "The Crypto Fear and Greed Index sank to ten amid Bitcoin's drop below sixty thousand, heavy ETF outflows, and long liquidations totaling hundreds of millions. Market value sat near two point zero seven trillion with open interest also contracting. Extreme readings like this often mark washed-out conditions rather than the start of fresh selling. Traders watch it because capitulation-level fear has frequently aligned with local bottoms when paired with on-chain accumulation, though confirmation still needs price structure and flow improvement.",
+          "title": "Binance Swaps 7,500 BTC from SAFU for $500M USDC",
+          "summary": "Binance moved seventy-five hundred Bitcoin out of its Secure Asset Fund for Users back to treasury and replaced it with five hundred million USDC in an internal reallocation. The exchange stressed no coins were sold on the market and cited regulatory needs plus greater stability for the emergency fund. Traders watch exchange reserve moves closely; the no-sale confirmation limited immediate downside but highlights ongoing post-hack balance-sheet adjustments.",
           "sentiment": "Neutral",
-          "impact": "Oversold backdrop that can support a bounce if support holds",
+          "impact": "Limited direct price effect; focuses attention on exchange reserves",
           "sources": [
-            "https://coinucation.com/news/daily-wrap-2026-11-28",
-            "https://www.tradingview.com/news/crypto/market/",
-            "https://coinstats.app/news/e56811f831d1f2210b52a6603108687c3d48cb49e46fa6008c5595c6711d5742_Bitcoin-price-at-59600-lags-Wall-Street-as-ETF-outflows-hit-an-eighth-day/"
+            "https://news.bitcoin.com/exchanges/binance-moves-7500-bitcoin-out-of-emergency-fund-in-500m-usdc-swap/",
+            "https://www.coinspeaker.com/binance-safu-7500-btc-treasury-500m-usdc/",
+            "https://crypto.news/binance-safu-500-million-usdc-7500-btc/"
+          ]
+        },
+        {
+          "title": "Liquid Hackers Move Remaining 598.5 BTC After Dormancy",
+          "summary": "The actors behind the September Liquid Network exploit shifted their leftover five hundred ninety-eight point five Bitcoin, worth about thirty-five million dollars, after more than two months of silence. They split the coins into new addresses, with some smaller amounts entering CoinJoin mixing. On-chain watchers will track any exchange deposits; fresh movement raises the chance of eventual selling into an already fragile market.",
+          "sentiment": "Bearish",
+          "impact": "Potential future sell pressure from large dormant stash",
+          "sources": [
+            "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/",
+            "https://phemex.com/news/article/liquid-network-hacker-moves-remaining-5985-btc-after-months-dormant-105058",
+            "https://www.kucoin.com/news/flash/liquid-network-hacker-moves-598-5-btc-after-82-days-10-btc-enters-coinjoin"
+          ]
+        },
+        {
+          "title": "Bitcoin Mining Costs Exceed Price for Second Time",
+          "summary": "Bitcoin mining electricity costs have risen above the market price of Bitcoin for the second time, squeezing miner margins hard. Some operators are already pivoting hardware toward AI and high-performance computing to stay afloat. This is relevant because forced miner selling or hash-rate cuts can add supply overhang and weaken network security narratives when prices are already under pressure.",
+          "sentiment": "Bearish",
+          "impact": "Increased miner selling risk and potential hash-rate pressure",
+          "sources": [
+            "https://cryptobriefing.com/",
+            "https://www.tradingview.com/news/providers/cryptobriefing/",
+            "https://candypulse.org/bitcoin-price-today"
           ]
         }
       ]
@@ -86,69 +86,69 @@
       "name": "Macro / Economic",
       "items": [
         {
-          "title": "Hot PCE and 4.3% GDP Lock In December Fed Hike",
-          "summary": "October core PCE came in at 3.3 percent year-over-year, a touch above forecasts and the highest in years, while third-quarter GDP was revised sharply higher to 4.3 percent annualized. Markets have fully priced a 25 basis point Federal Reserve hike at the December 9 meeting, with solid odds of more tightening into early 2027. For crypto traders this keeps financial conditions tight and supports a firm dollar, which has historically weighed on Bitcoin and risk assets until the path peaks.",
+          "title": "Hot Core PCE at 3.3% Locks In December Fed Hike",
+          "summary": "October core PCE inflation, the Fed's preferred gauge, rose to 3.3 percent year over year, the highest in about three years and above forecasts, while headline PCE hit 3.8 percent. Combined with other firm data, this has markets pricing a 25 basis point rate increase at the December 9 FOMC meeting at near 99 percent odds. Crypto traders should care because stickier inflation keeps policy tighter for longer, raising the cost of capital and pressuring risk assets like Bitcoin.",
           "sentiment": "Bearish",
-          "impact": "Supports higher US yields and DXY, pressure on BTC and risk assets",
+          "impact": "Supports higher rates and stronger dollar, headwind for crypto liquidity",
           "sources": [
-            "https://www.fxstreet.com/news/euro-loses-ground-as-improving-risk-sentiment-lifts-us-yields-202611271355",
-            "https://finimize.com/content/dollar-stays-on-top-as-ai-jitters-rattle-markets",
-            "https://helious.io/calendar"
+            "https://www.reuters.com/business/fed-survey-shows-continued-growth-sticky-inflation-recent-weeks-2026-11-25/",
+            "https://www.marketwatch.com/story/inflation-gets-worse-now-the-fed-no-choice-but-to-raise-u-s-interest-rates-8b0c2c1f",
+            "https://www.axios.com/2026/11/25/incomes-layoffs-rates-pce-ai"
           ]
         },
         {
-          "title": "Dollar Holds Near Multi-Month Highs on Hike Bets",
-          "summary": "The US Dollar Index closed Friday around 104 after touching a 20-to-22-month peak earlier in the week near 104.5. Strong growth and sticky inflation data kept December hike odds near 100 percent even as markets digested AI-related equity swings over the holiday-shortened week. A firm greenback and elevated short-end yields typically act as a headwind for Bitcoin by tightening global liquidity and making dollar assets more attractive.",
+          "title": "Q3 GDP Revised Sharply Higher to 4.3 Percent",
+          "summary": "The second estimate of third-quarter US GDP growth was revised up to a 4.3 percent annualized rate from the prior 3.4 percent reading, beating expectations and marking the strongest pace in years. Business investment and consumer spending drove the upgrade. This reinforces the view of a resilient economy that can handle further Fed tightening, reducing chances of an early pivot and keeping pressure on leveraged risk assets.",
           "sentiment": "Bearish",
-          "impact": "Firm DXY and yields continue to constrain crypto upside",
+          "impact": "Hawkish for Fed path, supports higher yields and tighter financial conditions",
           "sources": [
-            "https://www.fxstreet.com/news/us-dollar-index-stalls-below-10400-as-hawkish-fed-bets-cushion-downside-202611271247",
-            "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-dollar-set-flat-week-still-close-22-month-peak",
-            "https://portfolio-terminal.com/markets/us-dollar-index"
+            "https://dipsonar.com/economic-calendar/",
+            "https://www.reuters.com/business/fed-survey-shows-continued-growth-sticky-inflation-recent-weeks-2026-11-25/",
+            "https://www.axios.com/2026/11/25/incomes-layoffs-rates-pce-ai"
           ]
         },
         {
-          "title": "US Goods Trade Deficit Widens Sharply on Import Surge",
-          "summary": "Friday’s advance data showed the October goods trade deficit ballooning to 149.5 billion dollars from 135 billion, far wider than expected, as imports jumped more than 21 billion while exports rose more modestly. Capital goods imports were especially strong. Wholesale inventories also rose 0.9 percent, beating forecasts. The print is mixed for growth signals but can influence dollar and rate expectations heading into next week’s quieter data calendar before NFP.",
-          "sentiment": "Neutral",
-          "impact": "Mixed growth/dollar signal ahead of December jobs and FOMC",
-          "sources": [
-            "https://www.census.gov/econ/indicators/current/",
-            "https://mlq.ai/news/us-goods-trade-deficit-widens-to-1495-billion-as-imports-jump/",
-            "https://seekingalpha.com/news/4677017-goods-trade-deficit-unexpectedly-widens-in-october-wholesale-and-retail-inventories-rise"
-          ]
-        },
-        {
-          "title": "Tokyo Core CPI Hits 16-Month High, Supports BOJ Talk",
-          "summary": "Tokyo’s core consumer prices excluding fresh food rose 2.9 percent year-over-year in November, the fastest in 16 months, driven largely by the end of energy subsidies. Underlying measures eased slightly. The reading keeps alive discussion of a possible Bank of Japan rate increase in December and adds another hawkish central-bank voice globally. Yen strength or higher Japanese rates can ripple into dollar pairs and risk sentiment that crypto traders watch.",
-          "sentiment": "Neutral",
-          "impact": "Potential BOJ tightening adds to global rate pressure",
-          "sources": [
-            "https://www.japantimes.co.jp/business/2026/11/27/economy/tokyo-inflation-november/",
-            "https://tradingeconomics.com/japan/tokyo-core-cpi/news/604812",
-            "https://www.bloomberg.com/news/articles/2026-11-26/tokyo-inflation-accelerates-keeping-boj-wary-of-price-pressure"
-          ]
-        },
-        {
-          "title": "France and Spain Inflation Cool More Than Expected",
-          "summary": "Preliminary November readings showed French HICP falling to 3.2 percent and Spanish HICP to 4.1 percent, both well below forecasts, as energy prices eased. Core measures also softened. Soft prints offer some relief but come against still-hawkish ECB October minutes that showed many members ready to hike earlier, plus near-certain December action. For markets this slightly eases euro-area rate fears while the leadership transition to Pablo Hernandez de Cos begins to take shape.",
-          "sentiment": "Neutral",
-          "impact": "Mildly eases ECB hike intensity but December move still priced",
-          "sources": [
-            "https://www.bloomberg.com/news/articles/2026-11-27/french-inflation-slows-much-more-than-expected-as-energy-eases",
-            "https://www.reuters.com/markets/europe/spains-12-month-eu-harmonised-inflation-falls-41-november-2026-11-27/",
-            "https://www.marketpulse.com/markets/hawkish-ecb-minutes-reinforce-expectations-of-a-december-rate-hike/"
-          ]
-        },
-        {
-          "title": "Bank of Korea Hikes to 3.25 Percent on Chip Boom",
-          "summary": "South Korea’s central bank raised its policy rate 25 basis points to 3.25 percent and sharply upgraded growth forecasts on the back of the AI-driven semiconductor export surge. Inflation remains above target and the board left the door open to further moves. The decision adds to the list of major central banks still tightening and underscores how AI-related strength is feeding into global rate paths that matter for dollar liquidity and crypto.",
+          "title": "10-Year Yields Climb Near 4.94 Percent, DXY Holds Above 104",
+          "summary": "In the shortened post-Thanksgiving session, the US 10-year Treasury yield rose toward 4.94 percent while the dollar index closed around 104, near multi-month highs. The moves reflect repricing of Fed hikes and firm growth data. For crypto traders this matters because a stronger dollar and higher real yields typically drain liquidity from Bitcoin and risk assets by increasing opportunity costs and tightening global financial conditions.",
           "sentiment": "Bearish",
-          "impact": "Another major central bank tightening supports higher global rates",
+          "impact": "Dollar strength and rising yields pressure crypto and emerging-market flows",
           "sources": [
-            "https://www.reuters.com/world/bok-raises-base-rate-by-25-bps-325-expected-2026-11-26/",
-            "https://www.reuters.com/markets/asia/south-koreas-central-bank-resumes-tightening-with-quarter-point-hike-2026-11-26/",
-            "https://www.bok.or.kr/eng/bbs/E0000634/view.do?nttId=11067086&menuNo=400423"
+            "https://www.riotimesonline.com/global-economy-briefing-november-28-2026/",
+            "https://hyeongeonnoil.com/en/market/dxy",
+            "https://www.ansaar.in/desk/macro"
+          ]
+        },
+        {
+          "title": "Fed Beige Book Flags Sticky Inflation Amid Steady Growth",
+          "summary": "The latest Beige Book reported slight-to-moderate growth across most districts with sticky price pressures from energy, tariffs, and other costs, while employment edged higher. Businesses expect expenses and prices to keep rising. Released just before the blackout period ahead of the December meeting, it gives little cover for doves and keeps the focus on further tightening, which is a net negative for crypto risk appetite.",
+          "sentiment": "Bearish",
+          "impact": "Reinforces case for December hike and cautious 2027 path",
+          "sources": [
+            "https://www.reuters.com/business/fed-survey-shows-continued-growth-sticky-inflation-recent-weeks-2026-11-25/",
+            "https://www.minneapolisfed.org/beige-book-reports/2026/2026-11-su",
+            "https://pro.thestreet.com/market-commentary/feds-beige-book-is-a-mixed-bag-but-gives-doves-little-ammunition"
+          ]
+        },
+        {
+          "title": "December 25bp Hike Fully Priced; Eyes Turn to NFP and Path",
+          "summary": "With hot inflation and growth data in the books, futures markets assign near-certainty to a quarter-point Fed hike on December 9, with some residual talk of a larger move or additional 2027 tightening. The Fed blackout is underway so incoming data will drive pricing. Traders should watch Friday's jobs report closely, as a strong print could cement more hikes while a soft one might temper the hawkish tone, directly affecting dollar, yields, and crypto volatility.",
+          "sentiment": "Neutral",
+          "impact": "Event risk elevated into NFP and FOMC; outcome will set near-term liquidity tone",
+          "sources": [
+            "https://www.forex.com/en/news-and-analysis/us-dollar-outlook-fed-hike-priced-forex-friday/",
+            "https://247wallst.com/cards/xpost-01m89g6rg5gnqke8yv5qtr8252",
+            "https://www.gobaker.com/baker-market-update-2026-11-27/"
+          ]
+        },
+        {
+          "title": "No Major US Data Today; Busy Week Ahead With ISM and NFP",
+          "summary": "Sunday brings no scheduled high-impact US releases after the holiday-shortened week. The calendar turns active Monday-Tuesday with ISM manufacturing and JOLTS, then Friday's November nonfarm payrolls, unemployment rate, and earnings—the last major data before the December 9 FOMC. Crypto traders need to position for potential volatility as these prints will refine rate-path odds and dollar direction heading into the Fed decision.",
+          "sentiment": "Neutral",
+          "impact": "Sets up event-driven moves in yields, DXY, and risk assets this week",
+          "sources": [
+            "https://dipsonar.com/economic-calendar/",
+            "https://www.marketcatalysts.net/calendar/2026/12/",
+            "https://makeitsweep.com/release-dates"
           ]
         }
       ]
@@ -157,69 +157,69 @@
       "name": "Geopolitics / Major News",
       "items": [
         {
-          "title": "US Disables Ship Breaching Iran Blockade; Tehran Vows Hormuz Stay Shut",
-          "summary": "US Central Command says American aircraft fired precision munitions at the stern of the Palau-flagged bulk carrier Pacific Archer in the Gulf of Oman after it left Bandar Abbas and ignored warnings, disabling its propulsion with the crew unharmed. This is at least the sixth vessel disabled since the blockade resumed and the fifteenth overall. Iranian officials, including a supreme leader adviser and the navy chief, vow to keep the Strait of Hormuz closed and break the US embargo, while IRGC claims of mines hitting tankers add to shipping fears. Traders should care because Hormuz carries a huge share of global oil; disruptions keep Brent elevated near ninety-five dollars and fuel risk-off moves across markets including crypto.",
+          "title": "Pakistan deploys troops to Saudi Arabia amid Houthi attacks",
+          "summary": "Pakistan has sent army troops to Saudi Arabia under a new trilateral defence pact with Turkey to help defend the kingdom from Iran-backed Houthi rebels. A send-off ceremony happened Saturday after alliance talks in Islamabad, with no numbers or exact roles given yet. This pulls a nuclear-armed state deeper into the Gulf fight and raises the risk of wider escalation that could hammer oil flows and risk assets. Traders should watch for Iranian or Houthi pushback and any Turkish follow-on moves.",
           "sentiment": "Bearish",
-          "impact": "Heightened oil supply risk and geopolitical premium pressure risk assets",
+          "impact": "heightens Middle East war premium and oil volatility",
           "sources": [
-            "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade",
-            "https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/",
-            "https://apnews.com"
+            "https://www.reuters.com/world/asia-pacific/pakistan-deploys-troops-saudi-arabia-army-says-2026-11-29/",
+            "https://www.dawn.com/news/2047878",
+            "https://tickerline.io/last-24-hours-geopolitics-november-29-2026/"
           ]
         },
         {
-          "title": "Iranian-Made Drone Kills Two Italian Technicians in Kuwait",
-          "summary": "Italy’s foreign minister confirms two Rheinmetall Italia technicians died from debris after Kuwait intercepted drones of Iranian origin targeting a vital military air-defence site. The workers were maintaining Skyguard radar systems; a Kuwaiti and Pakistani were also injured. Iran denies launching the attack and offers a joint probe, while calling the incident suspicious. This marks the first European civilian deaths tied to the wider US-Iran conflict and raises the odds of further Gulf escalation that can spike energy prices and volatility for risk assets.",
+          "title": "Iran claims more tankers hit mines in Strait of Hormuz",
+          "summary": "Iranian forces say additional oil tankers struck naval mines and caught fire while trying unauthorised routes through the Strait of Hormuz, on top of the ongoing US naval blockade of Iranian ports. Shipping traffic remains sharply reduced and Brent settled near ninety-five dollars. Any confirmed hits or further closures keep a floor under oil and feed risk-off pressure across markets including crypto. Watch OPEC+ talks and whether diplomacy or more kinetic action follows.",
           "sentiment": "Bearish",
-          "impact": "Regional escalation risk lifts oil premium and risk-off pressure",
+          "impact": "sustains elevated oil prices and geopolitical risk premium",
           "sources": [
-            "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait",
-            "https://www.cnn.com/2026/11/26/middleeast/italians-killed-iranian-attack-kuwait-intl",
-            "https://www.ft.com/content/e5f3128d-5f8b-416c-90d1-2549175cb091"
+            "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+            "https://tickerline.io/last-24-hours-geopolitics-november-29-2026/",
+            "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
           ]
         },
         {
-          "title": "Houthis Hit Saudi Oil Sites and Riyadh as Allies Rally Support",
-          "summary": "Yemen’s Houthis claimed strikes on Saudi Arabia’s Ras Tanura refinery and other infrastructure, with satellite images showing smoke and temporary operational halts reported at facilities including Jazan. Earlier hits damaged the PIF tower in Riyadh’s financial district and injured civilians. Pakistan and Turkey pledged support to Saudi Arabia under a defense pact treating an attack on one as an attack on all. Persistent threats to the world’s top oil exporter and export terminals keep energy markets jumpy and support a geopolitical risk premium that weighs on broader risk appetite.",
-          "sentiment": "Bearish",
-          "impact": "Oil infrastructure threats sustain supply fears and market volatility",
-          "sources": [
-            "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-financial-district-2026-11-25/",
-            "https://www.egyptindependent.com/houthis-strike-saudi-oil-infrastructure-as-riyadh-intensifies-attacks-on-yemen/",
-            "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo"
-          ]
-        },
-        {
-          "title": "Zelensky Calls Trump-Putin 'Friend' Remark Strange, Urges Pressure",
-          "summary": "In a BBC interview, Ukrainian President Zelensky said it is strange that US President Trump called Vladimir Putin 'my friend' after their China summit embrace, comparing it to befriending Hitler in World War Two and calling Putin an aggressor and killer. He urged Washington to apply more pressure on Moscow and noted peace talks remain fruitless so far. EU leaders have struggled to agree new large-scale funding for Ukraine. The friction highlights uncertainty over Western support and the path to any ceasefire, which can swing risk sentiment depending on whether talks advance or stall.",
+          "title": "Spain votes in snap election with far-right Vox as kingmaker",
+          "summary": "Spaniards are casting ballots today in a snap general election called early after parliament blocked housing reforms. Polls show the conservative Popular Party leading but short of a majority, making far-right Vox the likely partner needed to form a government. A Vox role would mark the first national far-right entry since the Franco era and could shift EU policy on migration, Ukraine aid and budgets. Results tonight will set the tone for European risk sentiment.",
           "sentiment": "Neutral",
-          "impact": "Aid and diplomacy uncertainty keeps geopolitical overhang unresolved",
+          "impact": "potential EU political shift pending final results",
           "sources": [
-            "https://www.bbc.com/news/articles/c820q9wgrpyyo",
-            "https://www.washingtonpost.com/world/2026/11/27/trump-defends-putin-friendship-that-zelensky-calls-strange/",
-            "https://www.timesofisrael.com/zelensky-trump-calling-putin-his-friend-like-calling-hitler-a-friend/"
+            "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
+            "https://tickerline.io/last-24-hours-geopolitics-november-29-2026/",
+            "https://english.elpais.com/spain/2026-11-24/what-do-the-latest-polls-show-ahead-of-spains-general-election.html"
           ]
         },
         {
-          "title": "Taiwan Votes in Local Elections as China Watches Closely",
-          "summary": "Taiwan held nine-in-one local elections on November 28 for mayors, magistrates and thousands of other posts across 22 cities and counties, plus a nuclear power referendum. Results are a mid-term test for President Lai’s DPP ahead of the 2028 presidential race, with key contests in Taipei and other big cities. China has denounced certain candidates and stepped up military activity nearby. While the races focus on local issues, outcomes can signal the political balance on cross-strait policy and influence investor views of Taiwan risk and semiconductor supply chains.",
+          "title": "Taiwan DPP gains in local elections; China vows reunification",
+          "summary": "Taiwan's ruling Democratic Progressive Party nearly doubled its city and county wins to ten, flipping key spots like Taichung, while the China-friendly Kuomintang held Taipei. Beijing immediately restated that reunification cannot be stopped no matter the political landscape. Local races rarely rewrite cross-strait policy but they signal strength ahead of the 2028 presidential vote and keep Strait tensions on the radar for chip and risk markets. Taipei urged pragmatic dialogue.",
           "sentiment": "Neutral",
-          "impact": "Political signal for 2028 and cross-strait tension; markets await full results",
+          "impact": "keeps Taiwan Strait risk premium in play",
           "sources": [
-            "https://www.reuters.com/world/china/taiwan-candidates-campaign-key-local-elections-final-day-2026-11-27/",
-            "https://focustaiwan.tw/politics",
-            "https://www.bloomberg.com/news/articles/2026-11-24/taiwan-s-local-vote-tests-lai-with-presidential-race-on-horizon"
+            "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/",
+            "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
+            "https://focustaiwan.tw/politics/202611290008"
           ]
         },
         {
-          "title": "Israeli Strike Kills Two MSF Staff at Marked Gaza Clinic",
-          "summary": "Doctors Without Borders said an Israeli strike scored a direct hit on one of its clearly marked Gaza City clinics, killing two watchmen and bringing its staff death toll in Gaza to seventeen. MSF stated the location had been communicated to the Israeli military. The IDF said the two men were Hamas military wing members acting as guards and that the strike was not aimed at a hospital or medical infrastructure. The incident draws international condemnation and keeps Middle East tensions elevated even as the larger Iran and Gulf stories dominate energy markets.",
+          "title": "Netanyahu offers rival first turn as Israeli prime minister",
+          "summary": "Caretaker Prime Minister Benjamin Netanyahu proposed a unity government in which rival Gadi Eisenkot would serve first as premier in a rotation, a major concession after an inconclusive election left both blocs short of a majority. Eisenkot gave him twenty-four hours to prove seriousness and the two were set to meet. Political deadlock in Israel amid ongoing regional wars adds uncertainty to Middle East policy and military posture. Resolution or collapse of talks will matter for regional stability.",
           "sentiment": "Neutral",
-          "impact": "Sustains regional volatility without immediate new oil catalyst",
+          "impact": "adds short-term Israeli political uncertainty",
           "sources": [
-            "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff",
-            "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
-            "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c"
+            "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+            "https://www.cnn.com/2026/11/28/world/israel-netanyahu-power-sharing-intl",
+            "https://www.thenationalnews.com/news/mena/2026/11/29/netanyahu-offers-eisenkot-first-turn-as-prime-minister-in-proposed-unity-government/"
+          ]
+        },
+        {
+          "title": "OPEC+ expected to hold oil output quotas steady for early 2027",
+          "summary": "OPEC-plus ministers meet online today and sources say they will leave production targets unchanged for the first quarter of next year. The Iran war is still disrupting Gulf exports while members disagree over capacity assessments that were meant to set new baselines. Holding steady avoids flooding a market already dealing with war risk and leaves the oil price floor largely intact. Crypto traders care because oil spikes or relief move broader risk appetite and inflation expectations.",
+          "sentiment": "Neutral",
+          "impact": "status-quo oil supply leaves war premium in place",
+          "sources": [
+            "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+            "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+            "https://tickerline.io/last-24-hours-geopolitics-november-29-2026/"
           ]
         }
       ]
