@@ -1,79 +1,81 @@
 {
-  "generated_at": "2026-12-02T10:44:59+00:00",
+  "generated_at": "2026-12-02T12:05:01+00:00",
   "model": "grok-4.5",
   "overall_sentiment": "Bearish",
-  "overall_summary": "Crypto faces a clear risk-off backdrop as hawkish Fed pricing, a surging dollar, and yields above five percent pressure Bitcoin near sixty thousand. Persistent ETF outflows and Hormuz-driven oil spikes add to the drag, while isolated positives like Russia spot trading offer little offset. Geopolitical escalation keeps markets defensive heading into key labor data.",
+  "overall_summary": "Bitcoin faces heavy pressure from a near-record ETF outflow streak, a surging dollar, and yields topping five percent. Strong jobs and manufacturing data have locked in a December Fed hike, while Hormuz tanker attacks drive oil higher and add risk-off tone. Crypto remains range-bound and fragile until these macro headwinds ease.",
   "key_points": [
-    "BTC ETFs extend near-record outflow streak",
-    "Hawkish Fed bets lift yields and dollar",
-    "Hormuz tensions spike oil and inflation risk",
-    "Bitcoin whipsaws neutrally around 60K",
-    "Russia spot BTC launch is limited positive"
+    "ETF outflows hit near-record 10-day streak",
+    "DXY and 10-year yields surge higher",
+    "Fed December hike odds rise sharply",
+    "Hormuz attacks spike oil, risk-off mood",
+    "BTC fails to hold 60k amid whipsaw"
   ],
   "categories": [
     {
       "name": "Crypto / Bitcoin",
       "items": [
         {
-          "title": "BTC ETFs Hit Near-Record 10-Day Outflow Streak",
-          "summary": "US spot Bitcoin ETFs saw another $314 million leave on December 1, stretching the outflow streak to 10 trading days and about $4.18 billion total. That follows a record $6.2 billion net exit in November as Bitcoin dropped over 23 percent. Glassnode notes average ETF holders sit on roughly 25 percent unrealized losses, with up to 40 percent of recent outflows possibly from hedge funds unwinding basis trades. Traders should watch whether the selling pressure finally eases or keeps weighing on spot demand near the $60,000 level.",
+          "title": "Bitcoin ETF outflows hit 10-day streak near record",
+          "summary": "US spot Bitcoin ETFs saw another $314 million leave on December 1, stretching the outflow run to ten sessions and roughly $4.18 billion. That follows November's record $6.2 billion monthly redemptions, with BlackRock's IBIT doing most of the heavy lifting. Glassnode notes average ETF holders sit on about 25 percent unrealized losses, and up to 40 percent of recent outflows may stem from hedge funds closing cash-and-carry trades rather than pure spot selling. Traders should care because persistent institutional outflows keep capping rebounds every time price tags $60,000.",
           "sentiment": "Bearish",
-          "impact": "Sustained institutional outflows reduce a key demand source and pressure price support",
+          "impact": "Sustained selling pressure and weak spot demand near $60k",
           "sources": [
+            "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
             "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses",
-            "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-            "https://coinpulsehq.com/bitcoin-etf-flows/"
+            "https://cryptoslate.com/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-6-2-billion-investor-exodus/"
           ]
         },
         {
-          "title": "Bitcoin Whipsaws Around $60K on Nvidia Scrutiny",
-          "summary": "Bitcoin swung between roughly $59,500 and $61,400 over the past day before hovering near $60,000 in Asian hours. The chop came as an AI stock rebound stalled after US lawmakers pressed Nvidia CEO Jensen Huang on national security and chip exports. Most major altcoins slipped while BNB and TRX held up slightly. Risk-off spillover from equities is keeping crypto range-bound, so traders need to see if $59,500-$60,000 holds or breaks with the next macro data.",
+          "title": "Bitcoin whipsaws $59.5k-$61.4k, fails to hold $60k",
+          "summary": "Bitcoin swung hard between roughly $59,500 and $61,400 before slipping back under $60,000, finishing multiple sessions below that round number and its short-term averages. The move coincided with stalled AI-stock momentum after lawmakers scrutinized Nvidia's CEO on national-security chip concerns, plus fresh rate-hike jitters from strong US labor data. Most majors followed lower while liquidations stayed moderate. Traders need to watch whether the $54k-$59k multi-year support zone Glassnode flags holds, because a clean break lower would open deeper downside.",
           "sentiment": "Neutral",
-          "impact": "Choppy price action at key level until risk sentiment or flows resolve",
+          "impact": "Range-bound pressure until $60k support or resistance resolves",
           "sources": [
             "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-            "https://www.kucoin.com/news/flash/bitcoin-fluctuates-around-60-000-amid-nvidia-scrutiny-and-etf-outflows"
+            "https://econotimes.com/Bitcoin-Closes-Below-60-000-for-Fifth-Straight-Day-as-HYPE-Retreats-1782450",
+            "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-60k-as-dec-recovery-stalls-on-rate-hike-jitters-5060428"
           ]
         },
         {
-          "title": "CME Bitcoin OI Falls to Pre-ETF Levels",
-          "summary": "CME Bitcoin futures open interest has dropped more than half from its late-2024 peak back toward pre-spot-ETF levels. Leveraged funds, mainly hedge funds, have slashed net shorts by around 90 percent or more as the cash-and-carry basis trade stopped paying. This unwind helps explain part of the ETF outflows since funds often held the long ETF leg against short futures. Fewer shorts remove some overhang, but it also signals less institutional activity overall, so do not treat the short cover as a pure bullish signal yet.",
+          "title": "Hedge funds unwind BTC basis trades, draining ETFs",
+          "summary": "Hedge funds have slashed CME Bitcoin futures net shorts dramatically, more than halving positions since early October. CoinDesk and Glassnode explain this is mostly the unwind of popular cash-and-carry arbitrage that pairs long spot or ETF holdings with short futures, so closing both legs pulls money out of the ETFs instead of signaling fresh directional buying. Futures premiums have compressed toward Treasury yields, making the trade less attractive. This matters because the drop in reported shorts looks bullish on the surface but is actually mechanical selling pressure on spot demand.",
           "sentiment": "Neutral",
-          "impact": "Basis trade exit reduces leverage overhang but confirms thinner institutional participation",
+          "impact": "Removes structural short overhang without adding true spot bid",
           "sources": [
             "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
-            "https://cryptobriefing.com/cme-open-interest-pre-etf-levels-hedge-funds/"
+            "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses"
           ]
         },
         {
-          "title": "Russia Launches Spot BTC Trading on Exchanges",
-          "summary": "Moscow Exchange and SPB Exchange went live December 1 with spot trading in Bitcoin, Ether and USDT against the ruble under the new digital currencies law. First trades printed early, including corporate and bank-linked activity, though major brokers are still ramping and retail faces tests plus annual caps around 300,000 rubles. The Bank of Russia also restricted some non-residents from unfriendly countries. This opens a regulated on-ramp in a large market and could add incremental demand if brokers onboard smoothly.",
-          "sentiment": "Bullish",
-          "impact": "New regulated access in Russia expands potential institutional and retail demand",
-          "sources": [
-            "https://bitcoinmagazine.com/news/moscow-exchange-bitcoin-trading-opens",
-            "https://cryptoslate.com/russia-brings-bitcoin-to-its-stock-exchanges-while-tightening-control-over-money-leaving-the-country/",
-            "https://interfax.com/newsroom/top-stories/120087/"
-          ]
-        },
-        {
-          "title": "Binance Dusts 23k Addresses with Hack Freeze Order",
-          "summary": "Binance lawyers used tiny Bitcoin payments with OP_RETURN messages to serve an Abu Dhabi Global Market Courts $6.5 billion worldwide freeze and return order to more than 23,000 addresses tied to the October $6.3 billion hack. Notices went out in English, Chinese and Korean linking to court papers; holders have days to return assets or face contempt. About $2.86 billion is already frozen or recovered and a hearing kept the six-week handover window. The on-chain service method is novel and supports recovery efforts that could improve exchange confidence if successful.",
+          "title": "Binance dusts 23k wallets with $6.5B hack court order",
+          "summary": "Binance's Abu Dhabi custodian used thousands of tiny Bitcoin payments, classic dusting, to deliver a worldwide freezing injunction and return order covering up to $6.5 billion tied to the late-October $6.3 billion hack attributed to North Korea-linked actors. About 23,444 addresses received the notices linking to court papers; most were empty but remaining tracked coins still total over a billion dollars. An Abu Dhabi judge kept recovery deadlines in place and roughly $2.86 billion has already been frozen or recovered. This is a high-profile test of on-chain legal service that could improve long-term recovery odds and exchange credibility.",
           "sentiment": "Neutral",
-          "impact": "Progress on major hack recovery may ease exchange risk premium over time",
+          "impact": "Positive recovery optics, limited near-term price catalyst",
           "sources": [
             "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
             "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314"
           ]
         },
         {
-          "title": "Strategy Stock Rises 7% After MSCI Exit",
-          "summary": "Strategy shares jumped about 7 percent to $85.39 in the first session after MSCI removed it from major indexes, defying fears of heavy passive selling. Michael Saylor noted the firm bought roughly 180,000 Bitcoin through November, more than the estimated 150,000 mined in the same period, and recently added another 1,195 BTC. The company now holds over 852,000 BTC. Continued corporate buying from the largest public holder provides a steady bid even as ETF flows stay negative.",
-          "sentiment": "Bullish",
-          "impact": "Corporate treasury accumulation continues to offset some ETF selling pressure",
+          "title": "OCC to probe Trump-linked USD1 stablecoin depeg",
+          "summary": "The Comptroller of the Currency told Congress the agency will examine World Liberty Financial's USD1 stablecoin after it briefly slipped to about 94 cents over the weekend. The depeg lined up with stress around a large WLFI-collateralized loan on Dolomite that the project has now repaid and unwound. Lawmakers also pressed on the group's conditional bank-charter approval and white-label issuance setup with BitGo. Any deeper regulatory heat on a high-profile Trump-family-linked stablecoin risks broader stablecoin and political-crypto sentiment hits.",
+          "sentiment": "Bearish",
+          "impact": "Heightened regulatory risk for Trump-linked crypto products",
           "sources": [
-            "https://news.bitcoin.com/market-updates/mstr-jumps-7-outside-msci-saylor-strategy-180000-btc-miners/",
-            "https://www.tokenpost.com/news/investing/66776"
+            "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
+            "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
+            "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny"
+          ]
+        },
+        {
+          "title": "Hut 8 locks $7.2B AI lease, exits Bitcoin mining sites",
+          "summary": "Bitcoin miner Hut 8 signed an 18-year, $7.2 billion lease with an unnamed frontier AI model developer for roughly 200 megawatts of already-energized power, targeting its first in-house AI data-center build-out by mid-2027. In parallel it agreed to pay affiliate American Bitcoin, the Trump-linked miner, up to about $461 million to vacate multiple sites so the power can be repurposed. American Bitcoin keeps its machines and will relocate hashrate. The deal underscores how cheap power is migrating from Bitcoin mining toward AI compute, a structural shift traders in miner equities and hashrate markets must track.",
+          "sentiment": "Neutral",
+          "impact": "Miner-to-AI pivot; limited direct BTC spot impact",
+          "sources": [
+            "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+            "https://www.bitcoininsider.org/article/hut-8-7-2-billion-ai-lease-american-bitcoin-460-million-site-exit",
+            "https://bitcoinmagazine.com/news/american-bitcoin-460-million-hut-8"
           ]
         }
       ]
@@ -82,69 +84,69 @@
       "name": "Macro / Economic",
       "items": [
         {
-          "title": "Hot JOLTS and ISM Data Fuel Hawkish Fed Bets",
-          "summary": "October job openings jumped to 7.74 million, well above the 7.46 million forecast and the highest in over two years, while November ISM manufacturing PMI came in at 55.4 versus 55 expected. Prices paid cooled to 70.2 but employment rose strongly. Traders should care because this resilience keeps the door open for tighter policy and lifts rate expectations heading into next week's FOMC.",
+          "title": "JOLTS openings hit 2.5-year high at 7.74M",
+          "summary": "October job openings jumped to 7.739 million, well above the 7.46 million forecast and the highest in nearly two and a half years. Layoffs eased while the vacancy rate ticked up, showing labor demand remains firm even if hiring is uneven. For crypto traders this keeps the Fed on a hawkish path into next week’s meeting and Friday’s payrolls, supporting higher yields and a stronger dollar that usually pressure risk assets.",
           "sentiment": "Bearish",
-          "impact": "Higher yields and stronger dollar pressure risk assets including Bitcoin",
+          "impact": "Reinforces December hike odds and lifts front-end yields",
           "sources": [
-            "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
+            "https://www.reuters.com/world/us/us-job-openings-increase-highest-level-nearly-2-12-years-2026-12-01/",
             "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher",
             "https://helious.io/calendar"
           ]
         },
         {
-          "title": "10-Year Yield Holds Above 5% on Data and Oil",
-          "summary": "The US 10-year Treasury yield climbed back above 5 percent and held near 5.07 percent after stronger labor and factory data plus a sharp oil rally. Two-year yields also rose as markets priced more Fed tightening. Crypto traders watch this closely because sustained high yields raise the cost of capital and often weigh on liquidity-sensitive assets.",
+          "title": "ISM Manufacturing holds 55.4, beats forecasts",
+          "summary": "November ISM Manufacturing PMI came in at 55.4 versus 55 expected, the eleventh straight expansion month and near four-year highs. New orders and employment rose while prices paid cooled to 70.2 from 75.2. Solid factory activity plus still-elevated input costs keep growth and inflation concerns alive, which markets read as more reason for the Fed to tighten rather than pause.",
           "sentiment": "Bearish",
-          "impact": "Tighter financial conditions headwind for equities and crypto",
+          "impact": "Supports higher Treasury yields and dollar strength",
           "sources": [
-            "https://tradingeconomics.com/united-states/government-bond-yield",
+            "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html",
+            "https://www.freightwaves.com/news/manufacturing-activity-logs-11th-month-of-expansion-55-4-beats-consensus",
+            "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
+          ]
+        },
+        {
+          "title": "DXY hits 21-month high as 10-year tops 5%",
+          "summary": "The dollar index climbed to around 104.7-104.8, its strongest since early 2025, while the 10-year Treasury yield pushed above 5 percent after the firm data and oil jump. Markets raised the chance of a 50 basis-point Fed move next week into double digits even as a 25 basis-point hike remains the base case. Stronger dollar and higher real yields raise the opportunity cost of holding Bitcoin and other risk assets.",
+          "sentiment": "Bearish",
+          "impact": "Tightens financial conditions and weighs on crypto liquidity",
+          "sources": [
+            "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
             "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
-            "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-equity-optimism-fed-rate-hike-outlook-37c8f46b"
+            "https://www.fxstreet.com/news/us-dollar-index-dxy-hits-fresh-21-month-highs-with-adp-jobs-data-on-tap-202612021130"
           ]
         },
         {
-          "title": "Dollar Index Near 21-Month High on Hawkish Repricing",
-          "summary": "The DXY held near 104.7 to 104.8, its strongest level since early 2025, driven by resilient US data and rising Treasury yields. The yen slid toward intervention territory above 160. A firm dollar typically acts as a headwind for Bitcoin by tightening global liquidity and boosting the relative appeal of cash.",
+          "title": "Oil surges nearly 5% on Hormuz tanker attacks",
+          "summary": "Brent jumped about 5 percent Tuesday and held gains near 95 dollars after Iran reported multiple tankers striking mines in the Strait of Hormuz. Fresh supply-risk premium adds to already sticky inflation and energy-cost concerns that Fed officials have flagged. Higher oil feeds into the hawkish rate narrative and can keep real yields elevated, a headwind for Bitcoin until the risk premium fades.",
           "sentiment": "Bearish",
-          "impact": "Strong USD pressures BTC and other risk assets",
+          "impact": "Adds inflation pressure and supports further Fed tightening bets",
           "sources": [
-            "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
-            "https://fxnx.com/en/analysis/dxy",
-            "https://www.newsquawk.com/headlines/market-analysis-dollar-pauses-after-strengthening-yesterday-as-yields-climbed-amid-higher-oil-prices-and-strong-data"
+            "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/",
+            "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+            "https://www.bloomberg.com/news/articles/2026-12-01/latest-oil-market-news-and-analysis-for-dec-2"
           ]
         },
         {
-          "title": "Markets Price Near-Certain 25bp Fed Hike Next Week",
-          "summary": "After the strong JOLTS and ISM prints, futures imply roughly 88 to 96 percent odds of a 25 basis point hike at the December 9 FOMC, with a small but rising chance of 50 basis points. Terminal rate expectations also moved higher. This matters for traders because any confirmation of more restrictive policy into year-end can keep volatility elevated and liquidity tighter.",
-          "sentiment": "Bearish",
-          "impact": "Elevated rate path negative for risk appetite",
-          "sources": [
-            "https://centralbank.watch/federal-reserve/fomc-2026-12-09/",
-            "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
-            "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html"
-          ]
-        },
-        {
-          "title": "ADP Private Payrolls Due Today Ahead of Friday NFP",
-          "summary": "The ADP employment change for November is scheduled for 8:15 AM ET today, with consensus around 80 thousand after 86 thousand prior. It serves as the key private-sector preview two days before the official nonfarm payrolls report on Friday. Crypto traders should watch the surprise because a hot or cold print can swing rate odds and dollar moves into the weekend jobs data.",
+          "title": "ADP private payrolls due today ahead of NFP",
+          "summary": "November ADP employment change is scheduled for 8:15 AM Eastern with consensus near 80 thousand after October’s 86 thousand gain. It is the last major private-sector jobs read before Friday’s official nonfarm payrolls, expected around 90 thousand, and the December 8-9 FOMC. A hot print would further cement hike pricing; a soft one could briefly ease yields and the dollar, giving risk assets a short-term breather.",
           "sentiment": "Neutral",
-          "impact": "Potential volatility catalyst depending on surprise versus 80k forecast",
+          "impact": "Key swing factor for yields, DXY and risk appetite into Friday",
           "sources": [
             "https://helious.io/calendar",
-            "https://www.investing.com/economic-calendar/united-states-adp-nonfarm-employment-change-1",
-            "https://www.investing.com/news/stock-market-news/adp-jobs-report-and-oil-inventories-headline-wednesdays-economic-slate-93CH-5059410"
+            "https://www.reuters.com/world/india/gold-drops-dollar-firms-us-jobs-data-focus-2026-12-02/",
+            "https://tradingeconomics.com/united-states/adp-employment-change"
           ]
         },
         {
-          "title": "Oil Spike on Hormuz Tensions Adds Inflation Pressure",
-          "summary": "Crude jumped roughly 5 percent after attacks on shipping in the Strait of Hormuz, lifting energy prices and inflation concerns just as the Fed prepares to meet. Higher oil feeds into broader price pressures and supports the case for tighter policy. This combination of geopolitical risk and rising energy costs can keep yields elevated and risk assets on edge.",
+          "title": "Fed December hike locked in; 50bp odds rise",
+          "summary": "Markets price roughly 90 to 96 percent odds of a 25 basis-point rise on December 9 that would take the funds range to 4.00-4.25 percent, with the probability of a larger 50 basis-point move climbing into the low double digits after the strong data. The meeting includes a new Summary of Economic Projections. With the blackout in effect, today’s ADP, Thursday’s ISM Services and Friday’s NFP will set the tone for the statement and any hawkish guidance that could further pressure crypto.",
           "sentiment": "Bearish",
-          "impact": "Inflation impulse reinforces hawkish rates outlook",
+          "impact": "Higher terminal-rate pricing and tighter policy outlook for 2027",
           "sources": [
-            "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
-            "https://tradingeconomics.com/united-states/government-bond-yield",
-            "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
+            "https://centralbank.watch/federal-reserve/fomc-2026-12-09/",
+            "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+            "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
           ]
         }
       ]
@@ -153,69 +155,69 @@
       "name": "Geopolitics / Major News",
       "items": [
         {
-          "title": "Iran mines hit Hormuz tankers; Trump rejects deal",
-          "summary": "Iran's Revolutionary Guards say multiple oil tankers struck sea mines and caught fire in the Strait of Hormuz, while Tehran threatens to block all Gulf oil exports if the US naval blockade of Iranian ports continues. President Trump said the US is no longer looking for any agreement with Iran and wants a long-term end to the war. Oil jumped, with Brent climbing toward ninety-six dollars as supply fears mount. Traders should care because this chokepoint handles a huge share of global crude; sustained disruption feeds inflation, higher rates, and classic risk-off pressure on crypto and equities.",
+          "title": "Iran Claims Multiple Tankers Hit Mines in Hormuz",
+          "summary": "Iran's Revolutionary Guards reported several oil tankers striking naval mines in the Strait of Hormuz over the past day, with fires and explosions claimed on vessels using unauthorized routes. Oil prices extended gains after a sharp jump, with Brent around ninety-five dollars as supply fears mount in the ongoing Iran conflict. Traders should watch this closely because Hormuz carries a huge share of global oil and any sustained disruption spikes energy costs, fuels inflation worries, and typically pressures risk assets including crypto.",
           "sentiment": "Bearish",
-          "impact": "Elevates oil risk premium and broad risk-off pressure",
+          "impact": "Higher oil risk premium and risk-off pressure on equities and Bitcoin",
           "sources": [
-            "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
-            "https://www.reuters.com/world/middle-east/gulf-markets-mixed-iran-conflict-maritime-risks-weigh-investors-2026-12-02/",
-            "https://www.fxstreet.com/news/wti-steadies-above-8550-amid-middle-east-supply-disrupted-202612020026"
+            "https://www.reuters.com/world/middle-east/iran-says-tanker-catches-fire-after-hitting-sea-mine-strait-hormuz-2026-12-02/",
+            "https://www.businessworld.in/article/crude-oil-extends-gains-as-hormuz-attacks-fuel-supply-fears-636216",
+            "https://www.iex.nl/Nieuws/887134/Oil-prices-extend-gains-on-shipping-attacks-in-Strait-of-Hormuz.aspx"
           ]
         },
         {
-          "title": "Rubio warns Ukraine war could metastasize into NATO",
-          "summary": "US Secretary of State Marco Rubio told NATO foreign ministers in Brussels the risk of Russia's war in Ukraine spreading to other countries, including alliance members, has grown in an alarming way. He cited missiles, drones, sabotage, and airspace violations encroaching on other nations' territory. Allies are also frustrated with US handling of the conflict and possible troop cuts in Europe. Crypto traders watch this because wider European security escalation would hammer risk assets and tighten global liquidity conditions further.",
+          "title": "Rubio Warns Ukraine War Risks Spreading to NATO",
+          "summary": "At a NATO foreign ministers meeting in Brussels, US Secretary of State Marco Rubio said the risk of the Russia-Ukraine war metastasizing into other countries has grown alarmingly, citing missile and drone incursions plus sabotage. This comes amid fresh Russian strikes on Ukrainian cities that killed civilians and damaged infrastructure including the British residence in Kyiv. Crypto traders care because wider European conflict fears drive safe-haven flows, higher defense spending, and volatility that often hits risk assets hard.",
           "sentiment": "Bearish",
-          "impact": "Raises systemic geo risk and uncertainty for risk assets",
+          "impact": "Elevated geopolitical risk premium and potential flight to safety",
           "sources": [
-            "https://www.reuters.com/world/rubio-heads-nato-amid-growing-frustration-over-us-handling-ukraine-war-2026-12-02/",
-            "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261202-930-83915",
-            "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+            "https://www.reuters.com/world/europe/rubio-warns-russia-ukraine-war-spillover-with-unimaginable-dangers-2026-12-02/",
+            "https://anewz.tv/world/world-news/27597/nato-meeting-rubio-warns-of-ukraine-war-spreading/news",
+            "https://www.stripes.com/theaters/europe/2026-12-02/rubio-ukraine-nato-security-23639740.html"
           ]
         },
         {
-          "title": "Ukraine and Russia trade massive drone and missile strikes",
-          "summary": "Ukraine launched one of its largest drone attacks on Russia, with Moscow claiming hundreds of drones downed and at least three killed in Bryansk. Russian strikes hit a Kharkiv bus station killing several, damaged the UK ambassador's residence in Kyiv, and knocked out power across multiple Ukrainian regions. Russia urged foreign diplomats to leave Kyiv. The intensity keeps the war front and center and sustains the elevated risk premium that weighs on global markets and crypto.",
-          "sentiment": "Bearish",
-          "impact": "Prolongs conflict premium and energy infrastructure risks",
-          "sources": [
-            "https://dailysummaryof.com/world/2026-12-02",
-            "https://anewz.tv/world/world-news/27588/russia-ukraine-war-live-latest-news-and-developments/news",
-            "https://warnpoint.com/report/2026-12-02"
-          ]
-        },
-        {
-          "title": "Kim Jong Un's first China state visit deepens Xi ties",
-          "summary": "North Korean leader Kim Jong Un received a full state welcome in Beijing, his first such visit in decades, and told Xi Jinping that developing ties with China is Pyongyang's primary strategic task. The two pledged closer political, security, and economic cooperation, with Xi offering steadfast support. This comes as Kim has rebuffed recent Trump outreach and ahead of any potential Xi-Trump meeting. It matters for markets because it hardens the China-North Korea axis and complicates US diplomacy and sanctions enforcement in Northeast Asia.",
+          "title": "Kim Jong Un and Xi Pledge Closer China-North Korea Ties",
+          "summary": "North Korean leader Kim Jong Un is on his first state visit to China in decades, meeting Xi Jinping and agreeing to deepen strategic, economic, and security cooperation while calling ties a top priority. The pomp-filled summit signals tighter authoritarian alignment amid global tensions. For markets this matters as it could stiffen fronts against the West, complicate Korean Peninsula stability, and add another layer of uncertainty for risk sentiment.",
           "sentiment": "Neutral",
-          "impact": "Reinforces authoritarian bloc, modest long-term tension premium",
+          "impact": "Reinforced axis dynamics with limited immediate price catalyst",
           "sources": [
             "https://www.reuters.com/world/china/takeaways-north-korean-leader-kims-first-state-visit-china-2026-12-02/",
-            "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi",
-            "https://en.yna.co.kr/view/AEN20261202001455315"
+            "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
+            "https://en.yna.co.kr/view/AEN20261202001454315"
           ]
         },
         {
-          "title": "Eisenkot nears Israeli government to replace Netanyahu",
-          "summary": "Former military chief Gadi Eisenkot says he has locked in coalition deals with key partners and is closer than ever to forming a government that would oust long-time Prime Minister Benjamin Netanyahu. He held a constructive first call with President Trump. Netanyahu is fighting back and has floated rotation ideas that so far failed. A leadership change could shift Israel's approach to Iran, Gaza, and regional security, creating near-term policy uncertainty that markets will price carefully.",
+          "title": "Trump Lifts Curbs and Deepens US-Azerbaijan Defense Ties",
+          "summary": "President Trump hosted Azerbaijan’s Ilham Aliyev at the White House, signing a strategic partnership charter and permanently lifting decades-old Section 907 restrictions on US aid and arms. The deal opens doors to major defense sales, training, energy, and tech cooperation worth billions and is framed as a blow to Russian and Iranian influence in the Caucasus. Traders should note the realignment because it reshapes regional energy and security dynamics that can ripple into oil flows and broader geopolitical risk.",
           "sentiment": "Neutral",
-          "impact": "Political transition uncertainty for Middle East risk",
+          "impact": "US influence gain in energy corridor with mixed short-term market effect",
           "sources": [
-            "https://www.japantimes.co.jp/news/2026/12/02/world/politics/israel-eisenkot-deal-netanyahu/",
-            "https://www.dawn.com/news/2048454",
-            "https://www.foxnews.com/world/battle-israels-leadership-takes-new-turn-netanyahu-rival-strikes-deals-talks-trump"
+            "https://www.reuters.com/world/trump-azerbaijan-leader-meet-white-house-deepen-ties-2026-12-01/",
+            "https://oc-media.org/aliyev-and-trump-meet-in-the-white-house-sign-agreements-on-defence-ai-and-energy-cooperation/",
+            "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan"
           ]
         },
         {
-          "title": "UK hits Russia with new space and tech sanctions",
-          "summary": "Britain announced seventeen fresh sanctions targeting Russian entities developing the Rassvet satellite system, which London sees as a military communications and drone tool, plus related tech and finance networks and an alleged GRU officer. The move was timed with the NATO foreign ministers meeting. It keeps pressure on Moscow's war machine and procurement routes. For traders this is incremental rather than a shock, but it adds to the sanctions web and signals continued Western alignment against Russia.",
+          "title": "Eisenkot Nears Deal to Form Post-Netanyahu Israel Government",
+          "summary": "Former IDF chief Gadi Eisenkot said he has locked in coalition agreements with key partners and is close to presenting a new Israeli government that would replace Benjamin Netanyahu. He has spoken with President Trump about Iran and regional issues as the deadline approaches. A leadership change in Israel could shift approaches to the ongoing Iran conflict, Gaza, and alliances, creating policy uncertainty that markets price as higher Middle East risk until the new stance becomes clear.",
           "sentiment": "Neutral",
-          "impact": "Incremental pressure on Russian military tech networks",
+          "impact": "Political transition uncertainty around key Middle East security actor",
+          "sources": [
+            "https://www.dawn.com/news/2048454",
+            "https://www.japantimes.co.jp/news/2026/12/02/world/politics/israel-eisenkot-deal-netanyahu/",
+            "https://www.latimes.com/world-nation/story/2026-12-01/after-key-deal-gadi-eisenkot-says-hes-close-to-forming-new-israeli-government"
+          ]
+        },
+        {
+          "title": "UK Sanctions Russian Rassvet Satellite System Developers",
+          "summary": "Britain announced seventeen new sanctions targeting companies building Russia’s Rassvet satellite network, described as a Starlink rival for military communications and drones, plus related finance and intelligence networks. The move was unveiled as NATO ministers met and follows heavy Russian strikes on Ukraine. This keeps pressure on Moscow’s war machine and tech supply chains, which can sustain sanctions-related volatility without delivering an immediate directional shock to crypto.",
+          "sentiment": "Neutral",
+          "impact": "Incremental pressure on Russia with limited fresh market catalyst",
           "sources": [
             "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
-            "https://www.reuters.com/business/aerospace-defense/uk-targets-russias-space-ambitions-with-new-round-sanctions-2026-12-02/",
-            "https://anewz.tv/world/world-news/27588/russia-ukraine-war-live-latest-news-and-developments/news"
+            "https://www.independent.co.uk/news/uk/politics/russia-rassvet-starlink-uk-sanctions-b3095153.html",
+            "https://kyivindependent.com/new-uk-sanctions-follow-russia-into-outer-space-in-bid-to-thwart-moscows-answer-to-starlink/"
           ]
         }
       ]
