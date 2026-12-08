@@ -1,81 +1,80 @@
 {
-  "generated_at": "2026-12-07T12:05:55+00:00",
+  "generated_at": "2026-12-08T01:55:11+00:00",
   "model": "grok-4.5",
   "overall_sentiment": "Neutral",
-  "overall_summary": "Bitcoin is chopping through mixed quantum-security headlines and heavy ETF outflows after reclaiming forty-eight thousand. Soft jobs data is tempering the expected Fed hike, yet a strong dollar and fresh Middle East tensions are keeping risk appetite muted. The tape feels cautious and event-driven until the Fed decision clears.",
+  "overall_summary": "Bitcoin is stabilizing after a rebound and heavy liquidations, but large ETF outflows and a near-certain Fed hike keep the tone cautious. Easing inflation expectations offer some support while geopolitics and oil-route attacks add risk-off pressure. Traders are largely in wait-and-see mode ahead of the FOMC.",
   "key_points": [
     "ETF outflows hit 1.8B, second-largest ever",
-    "Quantum fears cut targets; wallets migrating",
-    "Fed hike eyed Wednesday despite soft jobs",
-    "Middle East clashes lift oil, risk-off tone",
-    "Dollar near highs; Europe data weakens"
+    "Fed hike nearly locked; dots in focus",
+    "Inflation expectations ease to 3.5 percent",
+    "Oil tanker and Houthi strikes raise risk",
+    "Post-liquidation washout leaves markets mixed"
   ],
   "categories": [
     {
       "name": "Crypto / Bitcoin",
       "items": [
         {
-          "title": "Bitcoin Rebounds Past $48k After AI Encryption Panic Eases",
-          "summary": "Bitcoin climbed back above 48,000 dollars Monday after crashing to a nearly three-year low near 41,000 over the weekend on NSA post-quantum warnings and AI crypto weakness rumors. OpenAI and Anthropic issued a joint statement saying the findings pose no immediate public threat and do not break newer standards, while RSI hit record oversold levels. Billions in leveraged liquidations hit, mostly longs, then shorts got squeezed on the bounce. Traders should care because this is classic capitulation relief, but the quantum overhang and Fed decision Wednesday could keep it choppy.",
+          "title": "Bitcoin rebounds to $47k-$48k as AI labs ease encryption panic",
+          "summary": "Bitcoin climbed back above forty-seven thousand dollars and briefly topped forty-eight thousand after OpenAI and Anthropic issued a joint statement saying the cryptographic weaknesses their models found pose no immediate public threat and do not break newer post-quantum standards. The bounce comes after a weekend plunge below forty-one thousand, the weakest level since early twenty twenty-four, driven by NSA warnings and viral AI fears that triggered billions in liquidations. Traders should care because extreme oversold readings and the clarification sparked a short-term relief rally, though analysts warn of choppy trading and a multi-year overhang from legacy wallets that may still need migration. Sentiment remains fragile heading into the Fed decision.",
           "sentiment": "Bullish",
-          "impact": "Supports short-term relief rally if $45k-$48k holds",
+          "impact": "Short-term relief rally and reduced panic selling pressure",
           "sources": [
             "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-            "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
-            "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/"
+            "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+            "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/bitcoin-stabilizes-as-fears-of-ai-powered-hack-ease-x9tSlSYAowsvbAApO0SR"
           ]
         },
         {
-          "title": "Bitcoin ETFs Post $1.8B Weekly Outflows, Second-Largest Ever",
-          "summary": "US spot Bitcoin ETFs saw 1.8 billion dollars in net outflows last week, the second biggest on record, dropping total assets more than 21 percent to about 56 billion. BlackRock IBIT drove the bulk, including heavy Friday redemptions over 500 million. This marks six straight weeks of outflows totaling nearly 8 billion amid the scare. Institutional demand is clearly cooling, so any price bounce without flow reversal looks fragile for traders watching real money moves.",
+          "title": "Spot Bitcoin ETFs post $1.8 billion weekly outflows, second-largest ever",
+          "summary": "U.S. spot Bitcoin ETFs recorded about one point eight billion dollars in net outflows last week, the second-largest weekly total on record and led heavily by BlackRock's IBIT with roughly one point five billion. Thursday alone saw over seven hundred million leave the funds, with Friday adding another five hundred thirty-five million as the price crash intensified. This signals cooling institutional demand amid the quantum and AI fears plus broader risk-off moves. Traders should watch because sustained ETF selling removes a key bid and can amplify downside if redemptions continue after the weekend bounce.",
           "sentiment": "Bearish",
-          "impact": "Removes a key bid and signals de-risking by big money",
+          "impact": "Weighs on institutional demand and price support",
           "sources": [
             "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-            "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears",
             "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
           ]
         },
         {
-          "title": "Binance Shifts $11-15B Bitcoin to Fresh Quantum-Safe Wallets",
-          "summary": "Binance moved roughly 248,000 to 340,000 Bitcoin worth 11 to 15 billion dollars into new hashed SegWit addresses whose public keys were never exposed on-chain. The exchange called it a planned precautionary cold-wallet upgrade after NSA guidance and AI warnings, part of a broader post-quantum plan with research funding. Other firms like River also shifted coins. This on-chain activity reduces exposed supply and shows major players acting, which can calm nerves or spark more migration talk.",
+          "title": "Over $2 billion dormant Bitcoin awakens; early miner shifts $700M",
+          "summary": "More than forty-three thousand Bitcoin that sat idle for seven years or longer, worth about two billion dollars, have started moving since December third, but only about nine point seven percent hit exchanges according to on-chain trackers. An early two thousand nine miner alone has transferred roughly fourteen to fifteen thousand BTC worth around seven hundred million after nearly seventeen years of silence, with more potentially still held. Most activity looks like wallet upgrades to safer address types rather than dumps, driven by AI and quantum security concerns. Traders should care because it reduces one panic narrative while confirming holders are actively hardening custody instead of exiting.",
           "sentiment": "Neutral",
-          "impact": "Eases some quantum FUD while highlighting migration needs",
+          "impact": "Removes dump fears but highlights ongoing security migration overhang",
           "sources": [
-            "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
-            "https://www.cryptotimes.io/2026/12/07/binance-moves-15-billion-in-bitcoin-to-cold-wallets-under-post-quantum-plan/",
-            "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a"
+            "https://news.bitcoin.com/exchanges/2b-dormant-bitcoin-woke-up-since-dec-3-only-9-7-hit-exchanges/",
+            "https://cryptobriefing.com/bitcoin-og-miner-moves-714m-dormant-btc/",
+            "https://www.gate.com/news/detail/gate-crypto-daily-report-december-7-2026-26119460"
           ]
         },
         {
-          "title": "Saylor Says Bitcoin Secure Today, Backs Optional Quantum Prep",
-          "summary": "Michael Saylor stated Bitcoin cryptography remains secure against current AI and quantum threats with no protocol change needed right now. He outlined a multi-year Quantum Transition for optional stronger options, rejected any coin freezes or forced forks, and signaled Strategy may have added more Bitcoin. As one of the largest corporate holders, his calm stance counters panic and reinforces long-term accumulation views during extreme fear.",
-          "sentiment": "Bullish",
-          "impact": "Supports holder conviction and potential corporate buying",
-          "sources": [
-            "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
-            "https://en.bloomingbit.io/feed/news/126080",
-            "https://x.com/saylor/status/2129651315781316977"
-          ]
-        },
-        {
-          "title": "Ethereum Flags BN254 Insecure; Buterin Accelerates Quantum Roadmap",
-          "summary": "The Ethereum Foundation said the BN254 curve should be treated as insecure even against classical attackers and advised Tornado Cash and similar privacy users to withdraw gradually. Vitalik Buterin noted whisper networks pointing to weakened elliptic curves and is speeding the shift to quantum-resistant systems, targeting end-2027. Ordinary wallets and the base layer stay safe, but ZK proofs and some apps face issues. This adds tech FUD for ETH while forcing faster upgrades that traders must monitor.",
+          "title": "Weekend liquidations hit $5.6B daily with record realized losses",
+          "summary": "Bitcoin futures liquidations surged to five point six billion dollars on both Saturday and Sunday, mostly longs, after Friday's two point three billion, marking some of the heaviest forced selling since twenty twenty-one. On-chain realized losses hit a record eight point one billion on Thursday and stayed elevated through the weekend as supply held at a loss climbed to twelve point five million BTC. The cascade washed out leverage and pushed the market into extreme fear and oversold territory. Traders should note that such capitulation often sets up relief bounces once the forced selling exhausts, though open interest remains lower.",
           "sentiment": "Neutral",
-          "impact": "Near-term pressure on ETH/privacy tokens; constructive for long-term security",
+          "impact": "Leverage flush may stabilize price short-term after washout",
           "sources": [
-            "https://coinmarketcap.com/academy/article/ethereum-post-quantum-shift-bn254-warning",
-            "https://www.tradingview.com/news/bloomingbit:7b2da58e6094b:0-buterin-says-ethereum-validator-crypto-may-no-longer-be-safe-speeds-quantum-resistant-shift/"
+            "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
+            "https://bitcoinworld.co.in/bitcoin-rebounds-47k-derivatives-unwind-etf-outflows/"
           ]
         },
         {
-          "title": "Standard Chartered Halves Bitcoin Targets on Quantum Wallet Risks",
-          "summary": "Standard Chartered's Geoff Kendrick slashed the 2027 Bitcoin forecast to 100,000 from 200,000 and cut nearer-term targets, arguing AI and quantum risks threaten old-style wallets with exposed keys more than the blockchain itself. He sees a multi-year overhang as holders migrate. Coming after the weekend crash, this analyst downgrade reinforces caution on upside targets even as price bounces from oversold levels.",
-          "sentiment": "Bearish",
-          "impact": "Lowers institutional price anchors and weighs on medium-term sentiment",
+          "title": "Senate confirms new SEC and CFTC commissioners including Democrats",
+          "summary": "The U.S. Senate voted to confirm two new commissioners each for the SEC and CFTC, filling long-standing vacancies and adding one Democrat to each agency. The incoming members arrive as both regulators advance rules on crypto, tokenization of securities, and prediction markets under current leadership. This restores fuller bipartisan debate and decision-making capacity at the agencies most central to digital asset policy. Traders should care because clearer and more complete commissions could speed or reshape market-structure rules that affect listing, custody, and on-chain securities trading.",
+          "sentiment": "Neutral",
+          "impact": "Enables fuller crypto rulemaking debate without immediate directional catalyst",
           "sources": [
-            "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
-            "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
+            "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
+            "https://en.bloomingbit.io/feed/news/126129"
+          ]
+        },
+        {
+          "title": "Markets brace for Fed rate decision with 95 percent hike odds",
+          "summary": "Traders are pricing roughly ninety-five percent odds of a twenty-five basis point Fed rate hike on Wednesday as Bitcoin recovers from its weekend lows. The decision and accompanying guidance come after nine straight weekly declines for Bitcoin and heavy ETF outflows, with risk assets already sensitive to tighter policy. Analysts note that a hawkish surprise or higher dots could pressure crypto further while a fully priced move might allow the relief bounce to extend. This is the key macro event of the week for volatility and direction.",
+          "sentiment": "Neutral",
+          "impact": "High-volatility event that could reverse or extend the rebound",
+          "sources": [
+            "https://www.tradingview.com/news/cointelegraph:3d7b3f326094b:0-bitcoin-regains-ground-as-investors-weigh-quantum-risks-fed-decision/",
+            "https://www.fxstreet.com/analysis/bitcoin-rebounds-187-to-47-298-as-95-fed-rate-hike-odds-trigger-cross-asset-divergence-202612071716",
+            "https://coinstats.app/news/6d1c43904e97d2289ba2a0244a0b698d7414c139f284cfc3fcf370c9587e0c65_Crypto-market-December-7-2026-Bitcoin-at-48300-after-AI-allclear-Fed-week-ahead/"
           ]
         }
       ]
@@ -84,69 +83,69 @@
       "name": "Macro / Economic",
       "items": [
         {
-          "title": "Fed Set for 25bp Hike Wednesday Despite Soft Payrolls",
-          "summary": "Markets are almost fully pricing a quarter-point Federal Reserve rate increase on Wednesday even after Friday's nonfarm payrolls fell by six thousand jobs against expectations of a solid gain. Traders will focus on the updated dot plot and Chair Kevin Warsh's press conference for signals on further 2027 tightening. November CPI lands Thursday morning right after the decision, creating back-to-back event risk. Crypto traders should watch closely because a hawkish package would keep financial conditions tight while any dovish surprise could relieve pressure on Bitcoin and risk assets.",
-          "sentiment": "Neutral",
-          "impact": "Major near-term catalyst for yields, dollar and crypto volatility",
+          "title": "Fed Set for 25bp Hike Wednesday; Dots Key",
+          "summary": "Markets fully price a quarter-point Federal Reserve rate increase on Wednesday to a 4.00-4.25 percent range, the second hike in recent meetings, despite Friday's weak jobs data. Attention turns to the updated dot plot for 2027 projections, possible dissents, and Chair Kevin Warsh's press conference tone. Traders should care because a hawkish signal on further tightening would lift real yields and the dollar, pressuring Bitcoin and risk assets, while any dovish surprise on the path could spark a relief rally.",
+          "sentiment": "Bearish",
+          "impact": "Higher-for-longer rates likely weigh on crypto and equities",
           "sources": [
-            "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/",
-            "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21",
-            "https://www.riotimesonline.com/global-economy-briefing-december-7-2026/"
+            "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+            "https://www.reuters.com/business/bond-investors-brace-fed-hike-some-wonder-if-its-warranted-2026-12-07/",
+            "https://www.usatoday.com/story/money/economy/2026/12/07/fed-rate-hike-expected-in-december-2026/92841040007/"
           ]
         },
         {
-          "title": "Trump Demands Giant Fed Rate Cut Ahead of Expected Hike",
-          "summary": "President Trump posted over the weekend calling U.S. interest rates far too high and demanding a giant cut rather than another hike, blaming the Fed for a dead housing market. Markets largely ignored the political pressure and still assign roughly ninety-five percent odds to a twenty-five basis point rise on Wednesday. The comments add noise around Fed independence under Chair Warsh but are unlikely to alter the immediate decision. Traders should note the political overlay because repeated pressure can influence longer-term rate path perceptions and risk sentiment.",
+          "title": "November Jobs Miss Still Echoes Before FOMC",
+          "summary": "Friday's nonfarm payrolls showed a surprise loss of 6,000 jobs versus expectations near plus 90,000, with prior months revised down sharply, though unemployment ticked to 4.0 percent partly on lower participation. Wage growth also cooled. This has not derailed the expected Wednesday hike but has dialed back some 2027 tightening bets and contributed to softer yields and a pullback in the dollar on Monday. Crypto traders watch because softer labor data raises the odds the Fed stops after one or two more moves rather than a prolonged campaign.",
           "sentiment": "Neutral",
-          "impact": "Adds political noise but limited immediate shift in priced path",
+          "impact": "Limits upside to rate path, mixed for risk assets near-term",
           "sources": [
-            "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/trump-demands-giant-rate-cut-days-before-expected-fed-hike-CJu3q1kIWLyBQQIlT31E",
-            "https://www.fxstreet.com/news/us-president-donald-trump-demands-fed-make-giant-rate-cut-ahead-of-expected-hike-202612070014",
-            "https://www.upi.com/Top_News/US/2026/12/06/donald-trump-federal-reserve-FOMC-interest-rates/6951796609207/"
+            "https://www.reuters.com/business/jobs-report-may-resurface-fed-debate-over-health-us-labor-market-wont-stop-rate-2026-12-07/",
+            "https://helious.io/calendar",
+            "https://www.fxstreet.com/analysis/not-a-labour-market-crying-out-for-tighter-policy-202612071218"
           ]
         },
         {
-          "title": "Soft November Jobs Report Still Reshaping Rate Bets",
-          "summary": "Friday's payrolls print of minus six thousand versus a ninety thousand consensus, plus big downward revisions, remains the dominant macro story heading into Fed week. Unemployment edged down to four percent mainly because people left the labor force, and wage growth cooled. Markets erased most bets on a fifty basis point move and trimmed expected 2027 hikes. Softer labor data reduces the odds of aggressive further tightening, which is generally supportive for Bitcoin once the immediate Fed decision is behind us.",
+          "title": "NY Fed: Inflation Expectations Drop to 3.5%",
+          "summary": "The New York Fed's November Survey of Consumer Expectations showed one-year inflation expectations falling 0.4 points to 3.5 percent, with three-year also easing slightly while five-year held at 3 percent. Credit access perceptions worsened and perceived personal job-loss odds rose, even as broader unemployment fears eased. This matters ahead of the FOMC and Thursday CPI because cooling expectations give the Fed more room if it wants to signal caution, potentially supporting risk assets if confirmed by hard data.",
           "sentiment": "Bullish",
-          "impact": "Supports longer-term easing of financial conditions if confirmed",
+          "impact": "Eases pressure for aggressive further hikes",
           "sources": [
-            "https://www.riotimesonline.com/global-economy-briefing-december-7-2026/",
-            "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/07-december-2026",
-            "https://www.babypips.com/news/headline-us-payrolls-fell-fed-rate-hike-locked-in-2026-12-07"
+            "https://www.bloomberg.com/news/articles/2026-12-07/consumers-inflation-expectations-dip-new-york-fed-survey-finds",
+            "https://www.reuters.com/business/ny-fed-finds-moderating-expected-inflation-anxiety-over-finances-2026-12-07/",
+            "https://www.fxstreet.com/news/ny-fed-survey-inflation-expectations-ease-credit-access-tightens-202612071635"
           ]
         },
         {
-          "title": "Treasury Yields Stabilize Near 5 Percent Ahead of Fed",
-          "summary": "The ten-year Treasury yield is hovering around five point zero two to five point zero three percent on Monday after dropping nearly eight basis points on the weak jobs data Friday. The two-year is steady near four point eight percent as a twenty-five basis point hike is fully priced. Markets are waiting for the Fed's signals rather than making big new bets. Elevated yields keep discount rates high for risk assets including crypto, so any post-Fed drop would be a positive catalyst.",
+          "title": "Dollar and Treasury Yields Ease Ahead of Fed",
+          "summary": "The dollar index slipped about 0.3 percent Monday toward 104.6 after recent 21-month highs, while the 10-year Treasury yield hovered near 5.01 percent after dipping. Moves reflected digestion of the soft jobs report and positioning before this week's FOMC decision and CPI. For crypto traders a softer dollar and stable-to-lower yields reduce headwinds for Bitcoin, though a hawkish Fed outcome Wednesday could quickly reverse the move.",
           "sentiment": "Neutral",
-          "impact": "Keeps pressure on valuations until Fed guidance clarifies path",
-          "sources": [
-            "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21",
-            "https://tradingeconomics.com/united-states/government-bond-yield/news/599354",
-            "https://www.morningstar.com/news/dow-jones/20261207483/us-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited"
-          ]
-        },
-        {
-          "title": "Dollar Holds Near Multi-Month Highs into Fed Decision",
-          "summary": "The dollar index is trading in the mid one hundred fours after briefly touching twenty-one month highs last week, giving back only part of its gains following the soft payrolls number. Hike expectations and relative U.S. growth strength continue to support the greenback even as some traders take profits. A busy slate of other central bank meetings this week adds to the mix. A firm dollar typically weighs on Bitcoin priced in other currencies and on global liquidity conditions.",
-          "sentiment": "Bearish",
-          "impact": "Sustained USD strength remains a headwind for crypto",
+          "impact": "Temporary relief for risk assets pending FOMC",
           "sources": [
             "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/",
-            "https://www.fxstreet.com/news/us-dollar-index-dxy-retakes-10500-as-focus-shifts-to-fomc-meeting-us-cpi-202612070331",
-            "https://www.fxstreet.com/analysis/dollar-faces-a-crucial-test-as-central-banks-take-the-stage-202612070925"
+            "https://www.morningstar.com/news/dow-jones/202612073116/us-treasury-eurozone-government-bond-yields-turn-lower-2nd-update",
+            "https://www.fxstreet.com/news/forex-today-us-dollar-retreats-as-ai-rattles-markets-ahead-of-rbas-meeting-202612072134"
           ]
         },
         {
-          "title": "Eurozone Sentiment Slumps; German Factory Orders Plunge",
-          "summary": "The Sentix investor confidence index for the eurozone dropped to zero point seven in December from two point four, missing forecasts and hitting a multi-month low, with Germany the main drag. Separately, German factory orders fell three point one percent in October versus expectations of a rise, hit hard by auto and machinery weakness. Eurozone third-quarter GDP was confirmed at zero point four percent. Weaker European data can support the dollar further and feed risk-off flows that spill into crypto markets.",
-          "sentiment": "Bearish",
-          "impact": "Adds to global growth concerns and USD support",
+          "title": "Today's Data: Trade, Productivity, NFIB, 10Y Auction",
+          "summary": "Tuesday brings the full October goods-and-services trade balance, revised third-quarter nonfarm productivity and unit labor costs, November NFIB small business optimism, plus a 10-year Treasury note auction. Consensus looks for a wider trade deficit near 119 billion and productivity revisions that could further lower unit labor costs. These prints feed directly into growth and inflation views heading into the Fed decision and Thursday CPI, so surprises can move yields and the dollar intraday.",
+          "sentiment": "Neutral",
+          "impact": "Event risk for yields, dollar and risk sentiment today",
           "sources": [
-            "https://www.reuters.com/world/europe/euro-zone-investor-morale-falls-december-sentix-survey-shows-2026-12-07/",
-            "https://www.reuters.com/markets/europe/german-industrial-orders-fall-31-october-2026-12-07/",
-            "https://www.fxstreet.com/news/eurozone-sentix-investor-confidence-index-slips-again-drops-to-07-in-december-202612070933"
+            "https://helious.io/calendar",
+            "https://ca.investing.com/news/stock-market-news/trade-balance-productivity-data-and-adp-employment-among-key-events-tuesday-93CH-4999910",
+            "https://tradingeconomics.com/united-states/balance-of-trade"
+          ]
+        },
+        {
+          "title": "Other Central Banks Join Crowded Policy Week",
+          "summary": "Beyond the Fed, the Bank of Canada is widely expected to hike 25 basis points to 2.75 percent on Wednesday after solid GDP and jobs data, while the RBA is seen holding and other banks including the RBNZ and SNB also decide. Persistent energy and inflation pressures are keeping several G10 banks in tightening mode. Crypto traders should note the global rates backdrop can reinforce or offset US dollar moves and overall liquidity conditions for digital assets.",
+          "sentiment": "Bearish",
+          "impact": "Broader tightening impulse supports USD, pressures risk",
+          "sources": [
+            "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058",
+            "https://www.fxstreet.com/news/bank-of-canada-december-hike-and-likely-january-pause-nbc-202612071436",
+            "https://www.bifu.co/news/detail/central-bank-decisions-and-inflation-data-headline-the-week-ahead"
           ]
         }
       ]
@@ -155,69 +154,69 @@
       "name": "Geopolitics / Major News",
       "items": [
         {
-          "title": "US Disables Tanker Breaking Iran Blockade as Hormuz Tensions Spike",
-          "summary": "US Central Command says it used precision munitions to disable an Angola-flagged tanker in the Gulf of Oman after the crew ignored warnings and tried to breach the naval blockade of Iranian ports. Iran has reported tanker fires and mine strikes near the Strait of Hormuz while talks remain stalled, and oil flows through the chokepoint stay heavily restricted. Traders should care because this keeps a persistent premium in energy prices and raises the odds of a sudden supply shock that hits risk assets hard.",
+          "title": "Multiple tanker attacks off UAE hit oil bypass routes",
+          "summary": "Iran-linked forces struck several oil tankers near Fujairah and the Gulf of Oman over the weekend, the key ship-to-ship transfer zone Gulf producers use to dodge the Strait of Hormuz. Maritime trackers flagged up to six incidents in roughly 48 hours, with Iran’s Revolutionary Guard claiming mines or explosions on unauthorized routes. Oil jumped more than a dollar early Monday on the supply scare before fading later as surplus talk kicked in. Traders should watch this because any sustained choke on Gulf exports keeps energy prices volatile and feeds inflation risk that hits risk assets hard.",
           "sentiment": "Bearish",
-          "impact": "Higher oil and shipping risk premiums weigh on risk appetite including crypto",
+          "impact": "Higher oil volatility and risk-off pressure on crypto and equities",
           "sources": [
-            "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-            "https://thedefensepost.com/2026/12/07/us-disables-tanker-gulf-oman/",
-            "https://hormuz.now/"
+            "https://www.thestar.com.my/business/business-news/2026/12/07/oil-rises-over-us1-a-barrel-on-supply-concerns-tanker-attacks",
+            "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
+            "https://houseofsaud.com/fujairah-tanker-attacks/"
           ]
         },
         {
-          "title": "Houthi Drone Strikes Riyadh Landmark Tower",
-          "summary": "Yemen's Iran-backed Houthis hit Riyadh's iconic Al Faisaliah Tower with a drone on Sunday, causing limited damage and no injuries according to Saudi civil defense. The group called it retaliation for Saudi strikes on Sanaa and has now damaged multiple Riyadh office towers in recent weeks, including earlier hits near Aramco and sovereign wealth fund sites. This escalates the Saudi-Houthi front inside the broader Iran conflict and keeps Gulf energy infrastructure and investor confidence under direct threat.",
+          "title": "Eisenkot forms coalition to oust Netanyahu this week",
+          "summary": "Former Israeli military chief Gadi Eisenkot told the president he has assembled an emergency minority government and will put it to a Knesset confidence vote within days, aiming to end Benjamin Netanyahu’s long run as prime minister. The coalition is razor-thin and needs outside support, including from Arab parties, while Netanyahu vows to fight. Eisenkot has signaled less urgency for fresh large-scale strikes on Iran compared with the outgoing leadership. A change at the top in Israel amid the ongoing Iran war could shift regional posture and risk premiums for energy and defense names.",
+          "sentiment": "Neutral",
+          "impact": "Potential shift in Middle East war posture; wait for vote outcome",
+          "sources": [
+            "https://www.reuters.com/world/middle-east/israels-eisenkot-seeks-expand-support-after-announcing-new-government-2026-12-07/",
+            "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
+            "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
+          ]
+        },
+        {
+          "title": "Houthis drone-strike Riyadh tower and Saudi power plant",
+          "summary": "Yemen’s Iran-backed Houthis hit the landmark Al Faisaliah Tower in central Riyadh with a drone and struck a power plant on Farasan Island in the Red Sea, causing limited damage but no major casualties. Saudi air defenses intercepted other drones while the coalition hit back inside Yemen. These attacks keep pressure on Saudi infrastructure and Red Sea shipping just as the broader Iran conflict already squeezes oil routes. For markets it adds another layer of energy and insurance risk that can spill into broader risk sentiment.",
           "sentiment": "Bearish",
-          "impact": "Elevates Middle East risk premium and supports higher oil prices",
+          "impact": "Elevated Saudi and Red Sea energy/shipping risk premium",
           "sources": [
             "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-            "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
-            "https://www.zawya.com/en/world/riyadhs-iconic-faisaliah-tower-struck-by-drone-in-houthi-attack-2825783"
+            "https://gulfnews.com/world/gulf/middle-east-conflict-10-key-developments-for-uae-residents-today-december-7-2026-1.500774551",
+            "https://mb.com.ph/2026/12/07/a-skyscraper-in-saudi-arabias-capital-is-hit-by-iran-backed-houthis-as-regional-tensions-rise"
           ]
         },
         {
-          "title": "Eisenkot Forms Government to Oust Netanyahu",
-          "summary": "Former military chief Gadi Eisenkot told Israel's president he has assembled an emergency minority government and will seek a Knesset confidence vote within days, potentially ending Benjamin Netanyahu's long tenure. The coalition spans centrist, right and left parties and will likely need outside support from Arab-led factions to pass. A leadership change in Israel amid multi-front wars could shift Gaza, Lebanon and Iran policy, creating near-term political uncertainty for the region.",
+          "title": "US F-16 downed near Hormuz by friendly fire",
+          "summary": "US Central Command confirmed a US Air Force F-16 that went down near the Strait of Hormuz on December 4 was hit by incorrect targeting from another American aircraft during intense Iranian drone and missile activity. The pilot ejected safely and was rescued by a drone boat. The Pentagon is dropping the phrase friendly fire in favor of incorrect targeting. It underlines how chaotic and high-stakes the daily air and sea fight around the critical oil chokepoint has become, keeping war-risk premiums alive even when oil prices chop around.",
           "sentiment": "Neutral",
-          "impact": "Policy uncertainty until the new government is sworn in and signals direction",
+          "impact": "Reminds markets of operational intensity and fog-of-war costs in the Iran conflict",
           "sources": [
-            "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
-            "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
-            "https://www.independent.co.uk/news/world/middle-east/eisenkot-israel-government-formation-netanyahu-b3097647.html"
+            "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+            "https://www.cnn.com/2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire",
+            "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
           ]
         },
         {
-          "title": "Oil Rises on Tanker Attacks and Middle East Supply Fears",
-          "summary": "Brent crude climbed more than one percent toward the ninety-three dollar area on Monday after reports of multiple tanker incidents off the UAE and continued Houthi strikes on Saudi targets. Middle East loadings remain well below pre-war levels in key assessments even as some export recovery is noted, while Russian shadow-fleet pressures add another layer. Higher energy costs feed inflation worries and can pressure risk assets if the moves look sustained rather than one-day noise.",
+          "title": "Trump threatens Ukraine aid cut and troop pull on shutdown",
+          "summary": "President Trump warned that if Democrats force a government shutdown this week he will halt foreign aid including to Ukraine and move US troops out of Europe, Asia and elsewhere. A draft Pentagon memo prepared under Defense Secretary Hegseth would suspend all Ukraine support and redeploy forces if funding lapses. Democrats are using the deadline to push limits on Iran war funding and more Ukraine help. This budget brinkmanship injects fresh uncertainty into US support for two major wars and global security posture heading into year-end.",
           "sentiment": "Bearish",
-          "impact": "Sustained oil spike risks tighter financial conditions and risk-off flows",
+          "impact": "Heightens policy and geopolitical uncertainty; potential risk-off for equities and crypto",
           "sources": [
-            "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/",
-            "https://www.aa.com.tr/en/energy/oil/oil-up-amid-russia-oil-export-concerns-middle-east-tensions/61421",
-            "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html"
+            "https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress",
+            "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
+            "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
           ]
         },
         {
-          "title": "Israel Kills Hamas Military Wing Chief in Gaza Strike",
-          "summary": "The IDF and Shin Bet say an overnight airstrike in Gaza City killed Nafez Sabih, the head of Hamas's military wing and the fifth person to hold that role since October 2023. Hamas confirmed the death along with several aides; Palestinian authorities reported multiple civilian casualties including a child. The strike under a fragile ceasefire environment keeps Gaza volatile and can complicate any broader regional de-escalation efforts tied to Iran and the Gulf.",
+          "title": "UK pledges more Storm Shadow missiles as Zelenskyy visits",
+          "summary": "British Prime Minister Andy Burnham announced a significant new package of Storm Shadow long-range cruise missiles for Ukraine starting in January during President Zelenskyy’s visit to London. Zelenskyy pressed for tougher Russia sanctions, more air defenses, and warned that Moscow plans hybrid attacks on European financial centers. He also said Russia is at its weakest on the battlefield in years. Continued Western long-range strike support keeps pressure on Russian logistics and energy infrastructure while the US budget fight clouds future American aid.",
           "sentiment": "Neutral",
-          "impact": "Limited immediate market move but sustains regional conflict premium",
+          "impact": "Sustains Ukraine strike capability; mixed signal amid US aid uncertainty",
           "sources": [
-            "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
-            "https://www.jpost.com/israel-news/defense-news/article-917222",
-            "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
-          ]
-        },
-        {
-          "title": "Zelensky Warns Russia Targets UK Financial Markets",
-          "summary": "On a visit to Britain, Ukrainian President Volodymyr Zelensky told The Telegraph that Russia hates the UK and is preparing hybrid attacks aimed at destroying financial markets, calling London a key target. He urged the release of frozen Russian assets to help cover Ukraine's funding gap and met UK officials on air defenses and drones. Direct threats to a major financial center raise the specter of cyber, sabotage or market-disruption operations that traders cannot ignore.",
-          "sentiment": "Bearish",
-          "impact": "Heightens hybrid-war and financial-system risk overhang",
-          "sources": [
-            "https://www.reuters.com/business/media-telecom/london-zelenskiy-says-russia-wants-destroy-uks-financial-centre-2026-12-07/",
-            "https://www.bbc.com/news/articles/crwy4j7yvw4do",
-            "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
+            "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+            "https://www.bbc.com/news/articles/cwm2m90e470zo",
+            "https://abcnews.com/Technology/wireStory/zelenskyy-russia-hates-uk-warns-threats-londons-financial-138717700"
           ]
         }
       ]
