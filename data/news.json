@@ -1,83 +1,81 @@
 {
-  "generated_at": "2026-12-09T12:05:44+00:00",
+  "generated_at": "2026-12-10T02:54:53+00:00",
   "model": "grok-4.5",
-  "overall_sentiment": "Bullish",
-  "overall_summary": "Bitcoin gets a clear lift from heavy ETF inflows and fresh regulatory wins on broker custody and 401(k) access. The Fed decision still looms as the main near-term swing factor, while Middle East strikes keep a risk premium in the background. Structural adoption news outweighs the noise for crypto today.",
+  "overall_sentiment": "Neutral",
+  "overall_summary": "Crypto faces a mixed tape after the Fed's hike and extended tightening signal, offset by strong Bitcoin ETF inflows and fresh regulatory openings for custody and 401(k)s. Geopolitical flare-ups and weak housing data keep risk sentiment cautious, while today's CPI and claims leave the near-term direction unresolved.",
   "key_points": [
-    "ETF inflows hit best day in a month",
-    "SEC custody rules and 401(k) safe harbor advance",
-    "Fed hike, dots, and presser due today",
-    "Middle East strikes lift geopolitical risk",
-    "GameStop fully exits Bitcoin treasury"
+    "Fed hikes and signals prolonged tightening",
+    "Bitcoin ETFs see largest inflow since October",
+    "SEC and Labor ease crypto custody and 401(k)s",
+    "Middle East and Ukraine tensions escalate",
+    "CPI and jobless claims due this morning"
   ],
   "categories": [
     {
       "name": "Crypto / Bitcoin",
       "items": [
         {
-          "title": "Bitcoin ETFs Post $418M Inflow, Best Day in a Month",
-          "summary": "US spot Bitcoin ETFs took in four hundred eighteen million dollars on Tuesday, the strongest single day since late October, bringing the two-day total to about six hundred thirty-two million after six weeks of heavy outflows. Fidelity's fund led the charge while BlackRock also saw solid buying. Traders should care because fresh institutional demand is absorbing supply right as Bitcoin bounces from the recent washout and sits ahead of the Fed decision.",
-          "sentiment": "Bullish",
-          "impact": "Supports near-term recovery and dip-buying momentum",
+          "title": "Fed hikes 25 bps, signals more tightening into 2027",
+          "summary": "The Federal Reserve unanimously raised rates a quarter point to a four to four-and-a-quarter percent range and its new projections point to a higher path next year, with the median at about four-point-six percent by end-2027. Bitcoin had reclaimed fifty thousand ahead of the decision then dropped more than seven hundred dollars in under an hour afterward. Traders should care because higher-for-longer rates raise the opportunity cost of holding non-yielding assets like Bitcoin and can keep risk appetite capped until the outlook softens.",
+          "sentiment": "Bearish",
+          "impact": "Near-term pressure on BTC and risk assets as real yields stay elevated",
           "sources": [
-            "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
-            "https://cointelegraph.com/news/bitcoin-etfs-draw-632m-after-six-weeks-of-7-8b-in-outflows",
-            "https://primexbt.com/news/bitcoin-recovers-to-nearly-47500-as-etf-inflows-rise-ahead-of-fed-decision/"
+            "https://cointelegraph.com/news/what-happened-in-crypto-today",
+            "https://en.bloomingbit.io/feed/news/126281"
           ]
         },
         {
-          "title": "SEC Proposes Rules for Brokers to Custody Crypto",
-          "summary": "The SEC put out a proposal letting broker-dealers hold traditional securities, tokenized assets, and non-security crypto like Bitcoin under one roof, with clearer capital haircuts and customer protections. Qualifying crypto would get a twenty percent haircut and compliant stablecoins just two percent. This removes a big operational barrier for Wall Street firms and could accelerate institutional onboarding once finalized after the comment period.",
+          "title": "Bitcoin ETFs pull in 418 million, biggest day since October",
+          "summary": "US spot Bitcoin ETFs recorded about four hundred eighteen million dollars in net inflows on Tuesday, the strongest single day since late October, bringing the two-day total near six hundred thirty-two million. Fidelity’s FBTC led with roughly two hundred ninety-eight million and BlackRock’s IBIT added about one hundred thirty-six million after heavy November outflows. This is the clearest sign yet that institutions are buying the dip after the quantum scare and weekend lows near forty-one thousand, so watch whether the inflow streak holds through the Fed aftermath.",
           "sentiment": "Bullish",
-          "impact": "Longer-term positive for TradFi crypto adoption and liquidity",
+          "impact": "Supports price floor and signals returning institutional demand",
           "sources": [
-            "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
-            "https://www.sec.gov/newsroom/speeches-statements/atkins-120826-statement-proposed-amendments-broker-dealer-financial-responsibility-rules-applied-crypto-assets",
+            "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+            "https://bitcoinmagazine.com/news/bitcoin-etfs-pull-in-418-million",
+            "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling"
+          ]
+        },
+        {
+          "title": "SEC and Labor open door for broker crypto custody and 401(k)s",
+          "summary": "The SEC proposed rules letting broker-dealers custody non-security crypto assets and tokenized securities under clearer capital and customer-protection standards. The same day the Labor Department finalized a 401(k) safe harbor so plan fiduciaries can include funds with digital-asset exposure if they document a six-factor review. Together these moves could route crypto through ordinary brokerage and retirement accounts that already hold trillions, expanding the potential buyer base beyond dedicated crypto platforms.",
+          "sentiment": "Bullish",
+          "impact": "Longer-term structural demand and easier institutional access",
+          "sources": [
+            "https://cryptobriefing.com/sec-labor-department-brokerages-crypto-401k/",
+            "https://www.sec.gov/newsroom",
+            "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto"
+          ]
+        },
+        {
+          "title": "GameStop dumps entire Bitcoin treasury at a loss",
+          "summary": "GameStop’s latest 10-Q shows it sold roughly three thousand eight hundred fifty-eight Bitcoin for three hundred twenty-eight point seven million dollars in the quarter ended October thirty-first and delivered more to settle covered calls, leaving zero digital assets on the balance sheet. The implied average sale price was about eighty-five thousand two hundred, nearly twenty percent below what it paid when it bought four thousand seven hundred ten coins for five hundred million in twenty twenty-five. Corporate treasury exits like this add to supply overhang talk and highlight how some balance-sheet buyers are cutting losses after the recent drawdown.",
+          "sentiment": "Bearish",
+          "impact": "Adds to corporate selling narrative and potential overhead supply",
+          "sources": [
+            "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+            "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
             "https://cointelegraph.com/news/what-happened-in-crypto-today"
           ]
         },
         {
-          "title": "Labor Department Finalizes 401(k) Crypto Safe Harbor",
-          "summary": "The US Department of Labor finalized a rule giving 401(k) fiduciaries a clear safe harbor when they add alternative assets, including funds that hold digital assets like Bitcoin, after weighing six factors such as fees and liquidity. It covers plans for tens of millions of workers and removes a long-standing lawsuit chill without forcing anyone to offer crypto. This opens a multi-trillion-dollar retirement channel that could drive steady structural demand over time.",
-          "sentiment": "Bullish",
-          "impact": "Structural bid for Bitcoin via retirement allocations",
-          "sources": [
-            "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
-            "https://unchainedcrypto.com/401k-fiduciaries-get-a-six-factor-shield-for-picking-crypto-and-private-market-funds/",
-            "https://www.reuters.com/legal/government/us-allows-private-assets-be-included-401k-retirement-plans-2026-12-08/"
-          ]
-        },
-        {
-          "title": "Bitcoin Holds Near $48K Ahead of Fed Rate Decision",
-          "summary": "Bitcoin is trading around forty-eight thousand dollars, recovering from the weekend low near forty-one thousand, as markets await the Federal Reserve's final rate decision of the year later today. A twenty-five basis point hike is almost fully priced, so the real swing factor will be the dot plot, 2027 projections, and Chair Warsh's tone. Traders need to watch for hawkish surprises that could retest lower supports or a dovish lean that extends the bounce.",
+          "title": "Ethereum Foundation enters war mode for quantum upgrade",
+          "summary": "The Ethereum Foundation declared cryptographic war mode, making post-quantum and AI-resistant security its top priority across the organization even if other roadmap items slow down. It is targeting a first-quarter twenty twenty-seven mainnet release of the Hegotá upgrade so users can adopt quantum-resistant signatures, with work also underway on the consensus layer. After last week’s AI-cryptography scare that helped drive Bitcoin toward forty-one thousand, this is a concrete industry response that could ease longer-term existential fears if execution stays on track.",
           "sentiment": "Neutral",
-          "impact": "High volatility catalyst; direction hinges on guidance",
+          "impact": "Reduces tail-risk premium but little immediate price catalyst",
           "sources": [
-            "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
-            "https://www.morningstar.com/news/dow-jones/202612091617/bitcoin-holds-below-50000-ahead-of-fed-decision",
-            "https://primexbt.com/news/bitcoin-recovers-to-nearly-47500-as-etf-inflows-rise-ahead-of-fed-decision/"
+            "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+            "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
+            "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode"
           ]
         },
         {
-          "title": "GameStop Fully Exits Bitcoin Treasury Position",
-          "summary": "GameStop disclosed it sold roughly thirty-eight hundred fifty-eight Bitcoin for three hundred twenty-nine million dollars in the third quarter and delivered more to settle calls, leaving zero digital assets on the books. The exit came less than eighteen months after its big treasury buy and at a loss to cost basis. It underscores that some corporate holders are taking chips off the table even while others keep stacking, which can weigh on the narrative of endless institutional accumulation.",
-          "sentiment": "Bearish",
-          "impact": "Negative signal for corporate treasury demand story",
-          "sources": [
-            "https://cointelegraph.com/news/what-happened-in-crypto-today",
-            "https://decrypt.co/news/gamestop-sells-329m-bitcoin-exiting-treasury",
-            "https://www.ign.com/articles/gamestop-dumps-bitcoin-investments"
-          ]
-        },
-        {
-          "title": "2009 Miner Moves 19,300 BTC With None to Exchanges",
-          "summary": "An early Bitcoin miner has swept about nineteen thousand three hundred BTC, worth roughly nine hundred million dollars, since December third, migrating old quantum-vulnerable addresses to modern ones. On-chain trackers confirm zero coins hit exchanges, pointing to custody upgrades rather than selling. In a market still jittery about dormant supply and quantum risks, the lack of exchange inflows removes one immediate overhead risk for price.",
+          "title": "2009 miner moves 19,300 BTC with none hitting exchanges",
+          "summary": "An early Bitcoin miner active in two thousand nine and two thousand ten has swept roughly nineteen thousand three hundred BTC, worth around nine hundred million dollars, since December third. On-chain trackers say none of the coins went to exchanges; instead they appear to be migrating from older pay-to-public-key addresses that expose public keys to newer SegWit-style wallets. In a market still jumpy about quantum risk, the lack of exchange inflows is the key point—this looks like custody hygiene rather than imminent selling pressure.",
           "sentiment": "Neutral",
-          "impact": "Reduces near-term sell-pressure fears from old coins",
+          "impact": "Removes immediate sell-side fear from a large dormant supply move",
           "sources": [
             "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
-            "https://www.tftc.io/2009-miner-19300-btc-zero-exchanges-custody-upgrade",
-            "https://www.altcoinbuzz.io/dormant-bitcoin-wallets-exchange-share"
+            "https://cryptopotato.com/early-bitcoin-miner-just-moved-19300-btc-heres-the-good-news/"
           ]
         }
       ]
@@ -86,68 +84,69 @@
       "name": "Macro / Economic",
       "items": [
         {
-          "title": "Fed set for 25bp hike, dot plot and Warsh presser today",
-          "summary": "The FOMC wraps its final 2026 meeting with a rate decision at 2pm ET, widely expected to deliver a quarter-point hike taking the funds rate to 4.00-4.25 percent. Markets will scrutinize the new Summary of Economic Projections and dot plot for 2027 guidance, plus Chair Kevin Warsh's press conference. Sticky inflation near 3.8 percent PCE and a weak November jobs print create tension, while President Trump has publicly pushed against any hike. Crypto and risk assets will react hard to any hawkish or dovish surprise on the path ahead.",
-          "sentiment": "Neutral",
-          "impact": "High volatility catalyst for Bitcoin, equities, dollar and yields",
+          "title": "Fed Hikes 25bps, Signals More 2027 Tightening",
+          "summary": "The Federal Reserve unanimously raised the funds rate a quarter point to 4.00-4.25 percent on Wednesday, its second hike this year. Updated projections show officials expecting at least another half point of increases in 2027, with eight of eighteen seeing a third hike, while Chair Kevin Warsh called inflation too high and said the economy remains strong. This higher-for-longer stance defied recent White House pressure for cuts and keeps financial conditions tighter for longer. Crypto and risk assets care because elevated real rates raise the opportunity cost of holding non-yielding assets like Bitcoin.",
+          "sentiment": "Bearish",
+          "impact": "Higher-for-longer rates pressure risk assets and crypto valuations",
           "sources": [
             "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
-            "https://www.barrons.com/livecoverage/fed-december-meeting-rate-decision-today",
-            "https://helious.io/calendar/2026-12"
+            "https://www.wsj.com/economy/central-banking/fed-hikes-again-and-signals-more-increases-are-likely-ad1cc66b",
+            "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
           ]
         },
         {
-          "title": "US Q3 productivity revised up sharply to 4.9 percent",
-          "summary": "Nonfarm business productivity rose at a 4.9 percent annualized rate in the third quarter, the fastest since 2020 and well above the prior 3.6 percent estimate. Unit labor costs fell 2.0 percent as output gains outpaced compensation. This points to AI-driven efficiency helping growth without stoking wage inflation, potentially giving the Fed more room. Traders should watch how it colors the Fed's inflation and growth outlook today.",
-          "sentiment": "Bullish",
-          "impact": "Supports softer landing narrative and risk assets longer-term",
-          "sources": [
-            "https://www.reuters.com/business/us-trade-deficit-widens-october-imports-surge-record-high-2026-12-08/",
-            "https://www.bls.gov/news.release/prod2.nr0.htm",
-            "https://news.bloomberglaw.com/daily-labor-report/us-labor-productivity-increases-at-fastest-pace-since-2020"
-          ]
-        },
-        {
-          "title": "Atlanta Fed GDPNow plunges to 1.6 percent for Q4",
-          "summary": "The Atlanta Fed's GDPNow model slashed its fourth-quarter growth estimate to 1.6 percent annualized from 3.1 percent earlier, the lowest reading for the quarter so far. Weaker consumption, investment and a bigger net exports drag drove the cut after recent data including the trade report. This signals cooling momentum heading into the Fed decision and raises questions about how much tightening the economy can handle. Crypto traders should note the growth slowdown risk versus still-hot inflation.",
-          "sentiment": "Bearish",
-          "impact": "Heightens recession or slowdown fears, pressure on risk assets",
-          "sources": [
-            "https://econotimes.com/Atlanta-Fed-GDPNow-Slides-to-1-6-for-Q4-2026-U-S-Growth-1784715",
-            "https://fred.stlouisfed.org/series/GDPNOW",
-            "https://x.com/AtlantaFed/status/2130346716301807860"
-          ]
-        },
-        {
-          "title": "US trade deficit widens to 120.3 billion on AI imports",
-          "summary": "The October trade gap jumped 15 percent to 120.3 billion dollars as goods imports hit a record, led by capital goods for AI infrastructure like semiconductors and computers. Exports also rose but not enough to offset the surge. Net exports look set to drag on fourth-quarter GDP again. This highlights strong domestic demand for tech buildout even as it widens the deficit and feeds into growth nowcasts.",
+          "title": "November CPI Report Drops Today at 8:30 ET",
+          "summary": "The Bureau of Labor Statistics releases November consumer price data this morning, the first major inflation print after the Fed's hawkish decision. Economists expect headline CPI down 0.1 percent month-over-month from cheaper gasoline, holding 3.7 percent year-over-year, while core is seen up 0.2 percent monthly and 2.9 percent annually. A soft print could ease rate-hike bets and support risk assets, while a hot core would reinforce the Fed's path and weigh on markets. Traders should watch core and shelter closely as the next key test for the 2027 rate outlook and Bitcoin direction.",
           "sentiment": "Neutral",
-          "impact": "GDP drag but signals robust AI investment demand",
+          "impact": "Major volatility catalyst for yields, dollar, stocks and crypto",
           "sources": [
-            "https://www.reuters.com/business/us-trade-deficit-widens-october-imports-surge-record-high-2026-12-08/",
-            "https://helious.io/calendar"
+            "https://helious.io/calendar/2026-12",
+            "https://www.morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated",
+            "https://macrobullseye.com/calendar/2026/12/10/"
           ]
         },
         {
-          "title": "RBNZ hikes 25bp to 3 percent, signals further rises",
-          "summary": "New Zealand's central bank raised its official cash rate by a quarter point to 3.0 percent and flagged more tightening is likely as inflation is expected to peak higher. The move was unanimous and in line with expectations, with the projected peak rate lifted. It fits a broader global shift toward higher rates amid energy and inflation pressures. For crypto this adds to the hawkish central bank backdrop alongside the Fed and others today.",
+          "title": "Existing Home Sales Plunge to 2010 Lows",
+          "summary": "November existing home sales fell 6.2 percent to a 3.49 million annual rate, the weakest since July 2010 and well below the 3.65 million forecast. Higher mortgage rates crushed demand, with sales down across every region and the median price edging down 0.1 percent year-over-year. Inventory tightened slightly but months of supply rose. This signals ongoing housing stress from elevated rates, which can slow growth and consumer spending even as the Fed keeps hiking, a mixed signal for broader risk appetite.",
           "sentiment": "Bearish",
-          "impact": "Reinforces global tightening theme, supportive for USD",
+          "impact": "Weaker housing data points to rate-sensitive slowdown risks",
           "sources": [
-            "https://www.reuters.com/world/asia-pacific/new-zealand-central-bank-raises-cash-rate-25-basis-points-30-flags-further-hikes-2026-12-09/",
-            "https://www.wsj.com/economy/central-banking/reserve-bank-of-new-zealand-raises-rates-points-to-more-on-horizon-4b75a8f2",
-            "https://www.rbnz.govt.nz/monetary-policy/official-cash-rate"
+            "https://tradingeconomics.com/united-states/existing-home-sales/news/608305",
+            "https://helious.io/data/existing-home-sales",
+            "https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales"
           ]
         },
         {
-          "title": "Dollar firm near highs, 10-year yield dips below 5 percent",
-          "summary": "The US dollar index held around 104.7-104.8, close to multi-month peaks, as traders position for the Fed hike and outlook. Treasury yields eased with the 10-year slipping under 5 percent ahead of the decision. Elevated yields and hawkish Fed pricing have underpinned the greenback recently despite the soft jobs data. Crypto often moves inversely with a strong dollar and higher real rates, so the post-Fed reaction here will matter.",
+          "title": "Treasury Yields Fall, Curve Flattens After Fed",
+          "summary": "Despite the rate hike and hawkish dots, the 10-year Treasury yield dropped about seven basis points to around 4.93 percent, with the two-ten curve flattening to its tightest in two years. Markets had largely priced the move, and Warsh's comments on already-tight financial conditions plus a strong dollar helped pull yields lower. Falling long yields reduce pressure on equities and crypto in the near term even as the policy path stays restrictive. Watch whether yields stay soft into today's CPI and the 30-year bond auction.",
           "sentiment": "Neutral",
-          "impact": "Dollar strength typically headwind for Bitcoin until Fed path clarifies",
+          "impact": "Lower yields offer short-term support for risk assets",
           "sources": [
+            "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-09/",
+            "https://www.kitco.com/news/off-the-wire/2026-12-09/us-stocks-and-yields-fall-fed-hikes-signals-more-rate-increases",
+            "https://www.cnbctv18.com/market/fed-rate-hike-a-look-at-how-dow-jones-snp-500-nasdaq-gold-silver-us-dollar-bond-yields-reacted-afterwards-20051809.htm"
+          ]
+        },
+        {
+          "title": "Dollar Whipsaws Near Multi-Month Highs vs Yen",
+          "summary": "The US dollar index spiked toward 105.25 after the Fed announcement then faded to around 104.6-104.75 as Warsh spoke, while dollar-yen pushed above 161 into intervention territory. Hawkish projections initially supported the greenback via rate differentials, but talk of already-tight conditions and a strong economy tempered the rally. A firm dollar typically weighs on Bitcoin and commodities, though the late fade limited the damage. Today's CPI will decide whether the dollar resumes its climb or reverses further.",
+          "sentiment": "Neutral",
+          "impact": "Volatile DXY keeps cross-asset and crypto swings elevated",
+          "sources": [
+            "https://www.livemint.com/market/dollar-whipsawed-as-fed-hikes-signals-more-tightening-is-ahead-11796852769030.html",
             "https://www.reuters.com/business/dollar-near-21-month-high-ahead-fed-decision-kiwi-jumps-after-rbnz-hike-2026-12-09/",
-            "https://www.fxstreet.com/news/us-dollar-index-dxy-consolidates-below-10500-as-bulls-await-fed-rate-decision-202612090440",
-            "https://www.hindustantimes.com/world-news/us-news/us-treasury-yields-fall-as-10-year-slips-below-5-ahead-of-final-fed-rate-decision-of-2026-101796810981102.html"
+            "https://www.bloomberg.com/news/articles/2026-12-09/dollar-gains-as-fed-hikes-traders-bet-on-further-tightening"
+          ]
+        },
+        {
+          "title": "Weekly Jobless Claims Also Due This Morning",
+          "summary": "Initial unemployment claims for the week ending December 5 are released alongside CPI at 8:30 Eastern. The prior reading was a low 181,000 against higher forecasts, showing the labor market still holding up despite the soft November payrolls print of minus 6,000. Claims near or below 190,000 would support the Fed's strong-economy narrative and higher-rate path. Soft claims plus sticky core CPI would be a double negative for rate-cut hopes and risk assets including crypto.",
+          "sentiment": "Neutral",
+          "impact": "Labor data will refine Fed path bets alongside CPI",
+          "sources": [
+            "https://helious.io/data/continuing-jobless-claims",
+            "https://macrobullseye.com/calendar/2026/12/10/",
+            "https://www.fxempire.com/tools/economic-calendar/united-states/initial-jobless-claims"
           ]
         }
       ]
@@ -157,68 +156,68 @@
       "items": [
         {
           "title": "Houthis Hit Riyadh Kingdom Tower, Injure 13",
-          "summary": "Yemen's Iran-aligned Houthis struck Saudi Arabia's iconic Kingdom Tower in central Riyadh early Wednesday after publicly warning people to evacuate it. Thirteen people were hurt and the landmark suffered material damage even as Saudi forces intercepted other missiles. This is the latest in a string of attacks on Riyadh skyscrapers and keeps Middle East escalation high. Traders should watch oil and risk sentiment because further strikes raise the chance of broader Saudi or US responses and supply jitters.",
+          "summary": "Yemen's Iran-backed Houthis struck Saudi Arabia's iconic Kingdom Tower in Riyadh, damaging the landmark and wounding thirteen people after issuing an evacuation warning. It was the third hit on a central Riyadh skyscraper in under a week and part of a wider campaign against Saudi symbols. Traders should care because this keeps Middle East risk premium elevated, supports oil prices near ninety dollars Brent, and raises the odds of broader Gulf energy disruption that hits risk assets.",
           "sentiment": "Bearish",
-          "impact": "Heightens energy and risk-off pressure on markets",
+          "impact": "Higher oil and risk-off pressure on crypto and equities",
           "sources": [
             "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/",
-            "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+            "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
             "https://www.cnn.com/2026/12/08/middleeast/saudi-arabia-kingdom-tower-houthi-attack-intl-hnk"
           ]
         },
         {
-          "title": "Qatar Blames Iran for Hormuz LNG Tanker Strike",
-          "summary": "Qatar accused Iran of hitting its giant LNG carrier Umm Slal with a projectile in the Strait of Hormuz, calling it a dangerous escalation that threatens global energy supplies. The ship caught fire but the crew was unhurt; the GCC also condemned the attack. Iran has not claimed responsibility. For traders this matters because Hormuz is a critical chokepoint for oil and gas, so fresh shipping attacks can spike energy prices and fuel broader risk aversion.",
+          "title": "US Tightens Iran Oil Squeeze; Hormuz Attacks Mount",
+          "summary": "Treasury Secretary Scott Bessent announced fresh sanctions on a global shipping network moving Iranian oil and said Iran now has no oil on the water under the US naval campaign. At the same time tankers and an LNG carrier keep getting hit around the Strait of Hormuz, keeping shipping costs and insurance elevated. For traders this is the core energy shock of the day: sustained supply risk and higher freight keep oil supported while geo tension caps risk appetite for Bitcoin and stocks.",
           "sentiment": "Bearish",
-          "impact": "Raises oil and LNG supply-risk premium",
+          "impact": "Sustained energy risk premium and risk-off for BTC",
+          "sources": [
+            "https://home.treasury.gov/news/press-releases/sb0706",
+            "https://www.reuters.com/world/middle-east/us-issues-fresh-iran-sanctions-2026-12-08/",
+            "https://oilprice.com/Latest-Energy-News/World-News/Brent-Climbs-Back-Above-90-as-Middle-East-Tensions-Rise.html"
+          ]
+        },
+        {
+          "title": "Qatar Blames Iran for Strike on LNG Carrier",
+          "summary": "Qatar formally accused Iran of attacking its LNG tanker Umm Slal in the Strait of Hormuz, calling it a dangerous escalation that threatens global energy supplies. The vessel was hit by a projectile, caught fire, and sustained damage with no crew casualties. LNG and Gulf gas flows matter for European energy prices and overall risk sentiment; another confirmed state-linked hit on a major Qatari cargo raises the chance of further shipping disruption and volatility.",
+          "sentiment": "Bearish",
+          "impact": "LNG and shipping risk lifts energy volatility, weighs on risk assets",
           "sources": [
             "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b",
-            "https://www.intellinews.com/qatar-blames-iran-for-strike-on-its-lng-carrier-umm-slal/",
+            "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm",
             "https://maritime-executive.com/article/lng-carrier-burns-in-strait-of-hormuz"
           ]
         },
         {
           "title": "Trump Threatens Ukraine Aid Cut if Shutdown Hits",
-          "summary": "President Trump warned that a US government shutdown by Friday would force cuts to foreign aid including Ukraine and pull American troops from Europe, Asia and elsewhere. The Pentagon has drafted orders to suspend all Ukraine support and begin redeploying some forces from Europe. Zelensky urged pressure on Russia instead and said he hopes aid continues. Crypto and risk traders should care because a real cutoff would weaken Kyiv, embolden Russia, rattle NATO allies and inject major geopolitical uncertainty into markets.",
+          "summary": "President Trump warned that a US government shutdown would force cuts to foreign aid including Ukraine and possible troop moves from Europe and elsewhere. Secretary of State Rubio backed linking domestic funding fights to overseas military support, while Zelenskyy urged continued pressure on Russia. This injects fresh uncertainty into NATO cohesion and the Ukraine war trajectory right as winter energy strikes bite, which is classic risk-off fuel for markets.",
           "sentiment": "Bearish",
-          "impact": "Elevates Europe/NATO and Ukraine war uncertainty ahead of Friday deadline",
+          "impact": "Europe and Ukraine uncertainty pressures risk sentiment",
           "sources": [
             "https://www.washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/",
-            "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
-            "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"
+            "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the",
+            "https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress"
           ]
         },
         {
-          "title": "US Hits Iran Oil Network with Fresh Sanctions",
-          "summary": "Treasury Secretary Scott Bessent announced new sanctions on a global shipping network accused of moving Iranian oil, targeting individuals, firms and two tankers under Operation Economic Outcast. He said Iran's economy is in an accelerating collapse, with no Iranian oil currently on the water, and vowed a further reckoning. Oil prices had already firmed on Gulf shipping attacks. Markets will watch whether tighter pressure on Tehran raises the odds of further military flare-ups or eventually forces de-escalation talks.",
-          "sentiment": "Neutral",
-          "impact": "Supports oil prices while leaving conflict path unresolved",
+          "title": "Putin Vows Full Capture of Zaporizhzhia Region",
+          "summary": "In a televised meeting Putin said Russia will take the rest of Ukraine's Zaporizhzhia region steadily and that full control of Donetsk remains a priority. His top general claimed troops are near Zaporizhzhia city and preparing to storm it, claims Ukraine and independent maps sharply dispute. Hardline rhetoric and contested battlefield claims keep the war premium alive and complicate any near-term diplomatic off-ramp that markets might price as relief.",
+          "sentiment": "Bearish",
+          "impact": "Prolonged war premium, limited peace-deal optimism",
           "sources": [
-            "https://www.reuters.com/world/middle-east/us-issues-fresh-iran-sanctions-2026-12-08/",
-            "https://apnews.com/article/iran-oil-russia-treasury-bessent-4320ba3cca0e468421aa5a514b46f512",
-            "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions"
+            "https://www.reuters.com/world/putin-says-he-believes-russia-will-take-all-ukraines-zaporizhzhia-donetsk-2026-12-09/",
+            "https://www.themoscowtimes.com/2026/12/09/putin-vows-full-takeover-of-ukraines-zaporizhzhia-region-a812488",
+            "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions"
           ]
         },
         {
-          "title": "AfD Wins First German State Power Since WWII",
-          "summary": "Lawmakers in Saxony-Anhalt elected AfD's Ulrich Siegmund as premier, the first far-right state leader in Germany since 1945, after a secret ballot that drew support beyond his party. Chancellor Merz called it a profound turning point and protests followed. The AfD's rise adds uncertainty to German and EU politics on migration, defense spending and Ukraine policy. Traders should note it as a structural European political shift that could eventually affect fiscal and security coordination.",
+          "title": "AfD Wins First German State Premiership Since WWII",
+          "summary": "Lawmakers in Saxony-Anhalt elected AfD's Ulrich Siegmund as premier, the first far-right state leader in Germany since the Nazi era, after a secret ballot that drew votes from outside his party. Chancellor Merz called it a profound turning point and protests followed. European political fragmentation raises questions about EU cohesion, fiscal policy, and support for Ukraine, adding a medium-term uncertainty layer that risk assets watch closely.",
           "sentiment": "Neutral",
-          "impact": "Longer-term EU political and policy uncertainty",
+          "impact": "European political risk premium; watch EU policy cohesion",
           "sources": [
-            "https://argus.yeomniverse.com/en/archive/2026-12-09/",
-            "https://tickerline.io/last-24-hours-geopolitics-december-9-2026/",
-            "https://www.10things.news/p/10-things-global-news-9th-december-ba1"
-          ]
-        },
-        {
-          "title": "Eisenkot Nears Knesset Vote to Oust Netanyahu",
-          "summary": "Former military chief Gadi Eisenkot is pushing a confidence vote as early as Thursday on a new Israeli government that would replace Benjamin Netanyahu. He is finalizing deals including with ultra-Orthodox parties while Netanyahu calls street protests. The outcome remains tight and could reshape Israel's approach to Gaza, Iran and regional diplomacy. For markets this is a live political catalyst that may alter Middle East risk premium depending on whether the government forms and what policies follow.",
-          "sentiment": "Neutral",
-          "impact": "Unresolved Israeli leadership shift with ME policy implications",
-          "sources": [
-            "https://www.anews.com.tr/middle-east/2026/12/09/israeli-parliament-to-vote-thursday-on-eisenkot-govt-to-end-netanyahu-reign",
-            "https://www.cnbctv18.com/world/netanyahu-calls-for-protests-as-eisenkot-nears-vote-on-new-govt-20051075.htm",
-            "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel"
+            "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests",
+            "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html",
+            "https://www.reuters.com/de/deutschland/afd-politiker-siegmund-wird-ministerprsident-sachsen-anhalt-2026-12-08/"
           ]
         }
       ]
