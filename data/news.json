@@ -1,83 +1,83 @@
 {
-  "generated_at": "2026-12-11T05:47:33+00:00",
+  "generated_at": "2026-12-11T12:05:39+00:00",
   "model": "grok-4.5",
-  "overall_sentiment": "Neutral",
-  "overall_summary": "Crypto is caught in a clear tug-of-war: heavy spot ETF inflows plus finalized 401k and stablecoin rules offer solid structural support, yet the Fed hike, sticky core inflation, and a surging dollar keep near-term pressure on. Bitcoin has already erased its rebound to the mid-forty-sevens while long liquidations run near record pace, which can often mark a washout. Direction next depends on whether institutional demand outweighs the macro and geopolitical headwinds.",
+  "overall_sentiment": "Bearish",
+  "overall_summary": "Crypto faces clear near-term headwinds as the Fed hikes and flags more tightening, the dollar surges, and sticky core inflation keeps pressure on risk assets. Bitcoin’s slide, ETF outflows, and long liquidations reflect that risk-off tone, even if the flush may limit immediate downside. Longer-term positives like bank stablecoin rules and quantum-resistant custody are supportive but secondary to the macro drag.",
   "key_points": [
-    "ETF inflows top $800M across three days",
-    "401k and stablecoin rules are major tailwinds",
-    "Fed hikes 25bps, flags more 2027 tightening",
-    "Dollar hits highs; multi-front geopolitical risk rises",
-    "Record-pace long liquidations hint at possible washout"
+    "Fed hike plus further 2027 tightening signals",
+    "Dollar surge and sticky core CPI hit risk assets",
+    "Bitcoin ETF outflows end recent inflow streak",
+    "Long liquidations flush leverage after the slide",
+    "Stablecoin rules and custody upgrades remain constructive"
   ],
   "categories": [
     {
       "name": "Crypto / Bitcoin",
       "items": [
         {
-          "title": "Bitcoin erases $50k rebound, slides to $47k after Fed hike",
-          "summary": "Bitcoin gave back nearly all of Wednesday's rally above fifty thousand dollars and traded near forty-seven thousand as the Federal Reserve raised rates a quarter point and signaled more tightening into twenty twenty-seven. November CPI came in line at three point seven percent, reinforcing sticky inflation fears. Roughly five to six hundred million dollars in crypto positions, mostly longs, were liquidated in twenty-four hours while stocks sold off hard. Traders should care because the hawkish macro backdrop is keeping risk assets under pressure and testing whether the recent low near forty-one thousand holds as support.",
+          "title": "Bitcoin slides to $46,700 on AI fears and tech selloff",
+          "summary": "Bitcoin dropped nearly five percent into the mid-forty-six thousands on Friday Asian hours, fully erasing Wednesday's brief push above fifty thousand. The move tracked a sharp selloff in Asian tech stocks amid fresh doubts about the AI boom, sticky U.S. inflation at three-point-seven percent, and the aftermath of the Fed's latest rate hike. Thin liquidity amplified the swings and the Fear and Greed Index sat at extreme fear levels near five. Traders should care because this keeps Bitcoin tightly correlated to risk assets and leaves key support levels in play for the weekend.",
           "sentiment": "Bearish",
-          "impact": "Near-term downside pressure and higher volatility until macro clarity improves",
+          "impact": "Near-term downside pressure and higher volatility while risk-off persists",
           "sources": [
-            "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
-            "https://coinmarketcap.com/academy/article/crypto-news-today-dec-10-2026",
-            "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets"
+            "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+            "https://www.bloomberg.com/news/articles/2026-12-11/bitcoin-struggles-in-thin-liquidity-after-short-lived-rebound",
+            "https://cryptonews.com.au/news/bitcoin-falls-back-below-us50000-as-post-crash-recovery-loses-momentum-135808/"
           ]
         },
         {
-          "title": "Spot Bitcoin ETFs pull in over $800M across three days",
-          "summary": "US spot Bitcoin ETFs recorded about eight hundred nine million dollars in net inflows from Monday through Wednesday, the first multi-day streak in weeks, led by Fidelity's FBTC. Thursday saw a modest provisional net outflow around forty-one million as price fell. Institutions kept buying even while Bitcoin dropped six percent and fear hit extreme levels. This divergence matters because sustained ETF demand can absorb selling and signal longer-term conviction amid the leverage flush.",
+          "title": "Spot Bitcoin ETFs post $41 million outflow, end inflow streak",
+          "summary": "U.S. spot Bitcoin ETFs flipped to a net forty-one million dollar outflow on December tenth, snapping a three-day run that had pulled in roughly eight hundred nine million dollars. BlackRock's IBIT still saw solid inflows near forty-one million while Fidelity's FBTC and Grayscale's GBTC led the redemptions. Ether ETFs managed a modest nineteen million inflow the same day. This matters for traders because ETF flows have been one of the clearest institutional demand signals, and a return to outflows removes a key bid just as price is already under pressure.",
+          "sentiment": "Bearish",
+          "impact": "Weaker institutional demand signal that can extend selling into next week",
+          "sources": [
+            "https://mabonchain.com/news/bitcoin-etfs-41m-outflow-december-10-ends-three-day-inflow-streak/",
+            "https://spectreai.io/bitcoin-etf-flows",
+            "https://www.theblock.co/data/etfs/spot-bitcoin-etf-total-net-flow"
+          ]
+        },
+        {
+          "title": "FDIC finalizes GENIUS Act rules for bank stablecoins",
+          "summary": "On December tenth the FDIC board approved its final rule implementing the GENIUS Act, creating a clear pathway for supervised banks to issue payment stablecoins through subsidiaries. The framework sets one-to-one reserve requirements, a two-business-day redemption standard, capital rules, and confirms stablecoins themselves are not FDIC-insured to holders. It takes effect January eighteenth twenty twenty-seven alongside the Act. Traders should watch this because it legitimizes bank-issued stablecoins and could accelerate regulated dollar on-ramps and institutional adoption.",
           "sentiment": "Bullish",
-          "impact": "Supports price floor and potential rebound if inflows continue",
-          "sources": [
-            "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
-            "https://invezz.com/news/2026/12/10/bitcoin-price-today-etfs-add-809m-in-three-days-as-btc-slides-after-fed/",
-            "https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000"
-          ]
-        },
-        {
-          "title": "Coinbase, Upbit race to quantum-resistant Bitcoin custody",
-          "summary": "Coinbase aims to make all its stored Bitcoin quantum-resistant by January nineteenth twenty twenty-seven by migrating to single-use wallets that hide public keys, with eighty-five percent of assets targeted by end of February. Upbit moved roughly eighty-seven thousand to one hundred thousand Bitcoin to fresh cold wallets as a preemptive step. Large on-chain transfers from exchanges reflect industry response to Google quantum research and related FUD. Traders should watch this because it reduces one source of overhang and shows custodians treating the threat seriously without an immediate break of Bitcoin crypto.",
-          "sentiment": "Neutral",
-          "impact": "Eases quantum FUD overhang; limited immediate price effect",
-          "sources": [
-            "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-            "https://bitcoinmagazine.com/news/coinbase-targets-jan-19-to-make-all",
-            "https://unchainedcrypto.com/coinbase-flags-big-wallet-moves-as-it-sets-jan-19-quantum-target-for-custodied-bitcoin/"
-          ]
-        },
-        {
-          "title": "FDIC finalizes bank stablecoin rules under GENIUS Act",
-          "summary": "The FDIC board approved its final rule letting supervised banks issue payment stablecoins through subsidiaries, covering reserves, redemption within two business days, capital, and custody. Stablecoin holders do not get pass-through deposit insurance on reserve deposits. The rule takes effect January eighteenth twenty twenty-seven alongside the GENIUS Act. This clarity for bank-issued dollars is a structural positive for crypto rails and institutional adoption that traders should track for longer-term liquidity and regulatory tailwinds.",
-          "sentiment": "Bullish",
-          "impact": "Supports stablecoin growth and bank crypto involvement",
+          "impact": "Positive structural catalyst for stablecoin growth and crypto banking rails",
           "sources": [
             "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
-            "https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules",
-            "https://coinmarketcap.com/academy/article/fdic-final-genius-act-rule-stablecoin-insurance"
+            "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+            "https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules"
           ]
         },
         {
-          "title": "Labor Dept finalizes 401k rule opening door to crypto",
-          "summary": "The US Department of Labor finalized a safe-harbor rule for four-oh-one-k fiduciaries selecting investments, including actively managed funds with digital asset exposure, private equity, and credit. It uses a six-factor process on performance, fees, liquidity, valuation, benchmarks, and complexity and takes effect about sixty-five days after Federal Register publication, around mid-February twenty twenty-seven. No standalone coin is endorsed, but the path into the multi-trillion retirement market is clearer. Long-term demand potential from retirement flows is why this matters for Bitcoin and major crypto.",
-          "sentiment": "Bullish",
-          "impact": "Long-term structural demand from retirement plans",
-          "sources": [
-            "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261210",
-            "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto",
-            "https://www.altcoinbuzz.io/labor-rule-opens-a-door-to-crypto-in-10-8-trillion-of-401-k-s"
-          ]
-        },
-        {
-          "title": "Bitcoin Q4 long liquidations near $10 billion record pace",
-          "summary": "Bitcoin long liquidations have reached nearly ten billion dollars so far in the fourth quarter, the second-highest quarterly total on record and more than triple the prior quarter. December alone already exceeds the entire third quarter. Combined with the latest multi-hundred-million-dollar flush on the drop below fifty thousand, leverage is being aggressively cleaned out. Extreme Fear readings and this scale of forced selling often mark washed-out conditions that traders monitor for potential stabilization once the selling exhausts.",
+          "title": "Ledger warns of Taproot key risk on older devices",
+          "summary": "A Bitcoin developer flagged that older Ledger firmware and Bitcoin apps before version two-point-six-oh can expose private keys on Taproot addresses after repeated signing. Ledger confirmed the issue in older versions and urged affected users who have spent from those addresses to update immediately and move funds. Galaxy Research estimated roughly twelve hundred BTC potentially exposed across tens of thousands of addresses, with a handful already drained. This adds to the quantum and security narrative that has weighed on sentiment, so traders need to monitor any further on-chain migration or fear spikes.",
           "sentiment": "Neutral",
-          "impact": "Leverage flush may reduce downside cascade risk if selling exhausts",
+          "impact": "Short-term security FUD that could pressure price but is containable with updates",
           "sources": [
-            "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
-            "https://ninjatools.io/tools/crypto-liquidations",
-            "https://coinmarketcap.com/academy/article/crypto-news-today-dec-10-2026"
+            "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+            "https://www.cryptotimes.io/2026/12/11/ledger-taproot-flaw-weak-bitcoin-app-nonces-drain-22-addresses-leave-52000-exposed/",
+            "https://basisdesk.news/crypto-market-today"
+          ]
+        },
+        {
+          "title": "Coinbase targets quantum-resistant Bitcoin custody by January",
+          "summary": "Coinbase laid out a concrete roadmap to make all Bitcoin it holds in cold storage quantum-resistant by about January nineteenth twenty twenty-seven by rotating to single-use wallets that keep public keys hidden until spend. It aims for eighty-five percent of all stored assets by end of February and near-full coverage by end of twenty twenty-seven while working with protocols. Customers need take no action, but large on-chain transfers from Coinbase wallets are expected and normal. This is a confidence-building move by a major custodian amid the broader post-quantum discussion and could reduce systemic custody risk over time.",
+          "sentiment": "Bullish",
+          "impact": "Supports longer-term institutional comfort and may drive visible on-chain activity",
+          "sources": [
+            "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+            "https://www.coinbase.com/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates",
+            "https://bitcoinmagazine.com/news/coinbase-targets-jan-19-to-make-all"
+          ]
+        },
+        {
+          "title": "Hundreds of millions liquidated as longs get flushed",
+          "summary": "Crypto liquidations ran into the hundreds of millions over the past day, with the bulk hitting long positions as Bitcoin slid. Bitcoin-specific liquidations alone totaled well over one hundred million in some tallies, and quarter-to-date long liquidations on Bitcoin futures have approached ten billion dollars, among the highest on record. Open interest also contracted. For traders this washout removes leveraged overhang and can set up cleaner moves once the forced selling exhausts, especially with sentiment already at extreme fear.",
+          "sentiment": "Neutral",
+          "impact": "Potential short-term bottoming signal after leverage flush if support holds",
+          "sources": [
+            "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
+            "https://tokenpost.com/news/investing/73199",
+            "https://liquidation.lol/coin/btc"
           ]
         }
       ]
@@ -86,69 +86,69 @@
       "name": "Macro / Economic",
       "items": [
         {
-          "title": "Fed Hikes 25bps to 4-4.25%, Signals More 2027 Tightening",
-          "summary": "The Federal Reserve unanimously raised the federal funds rate by a quarter point on Wednesday to a 4 to 4.25 percent target range. Chair Kevin Warsh stressed that inflation remains too high and the economy is strong, while the new dot plot points to at least two more hikes next year. Markets are now pricing roughly an 80 percent chance of another move in January. Crypto traders should care because higher-for-longer rates and a hawkish Fed tighten financial conditions and typically pressure risk assets like Bitcoin.",
+          "title": "Fed Hikes 25bps to 4.00-4.25%, Signals More 2027 Tightening",
+          "summary": "The Federal Reserve unanimously raised the federal funds rate by a quarter point on Wednesday to a 4.00 to 4.25 percent target range. Chair Kevin Warsh called inflation too high and the dot plot pointed to at least another half point of hikes next year. This defied calls from the White House for cuts and keeps policy restrictive for longer. Crypto traders should care because higher-for-longer rates and a hawkish Fed typically tighten financial conditions and weigh on risk assets like Bitcoin.",
           "sentiment": "Bearish",
-          "impact": "Higher rates and tighter conditions headwinds for BTC and risk assets",
+          "impact": "Supports stronger dollar and higher real rates, pressure on BTC and equities",
           "sources": [
-            "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
-            "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html",
+            "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
+            "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
             "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
           ]
         },
         {
-          "title": "November CPI Falls 0.1% MoM but Core Stays Sticky at 2.9%",
-          "summary": "Thursday's CPI report showed headline prices down 0.1 percent month-over-month, matching forecasts, thanks mainly to an 8.6 percent drop in gasoline. Year-over-year headline held at 3.7 percent while core rose 0.2 percent on the month and 2.9 percent annually. The data did little to cool expectations for further Fed hikes. Traders need to watch this because sticky core inflation keeps the door open for January tightening and supports a stronger dollar.",
+          "title": "November CPI Falls 0.1% MoM but Core Holds Sticky at 2.9%",
+          "summary": "US consumer prices dropped 0.1 percent month-over-month in November thanks to cheaper energy and gasoline, leaving the yearly rate at 3.7 percent. Core CPI, excluding food and energy, rose 0.2 percent on the month and 2.9 percent year-over-year, matching forecasts but confirming underlying stickiness. Markets sold off hard afterward with stocks down about 3 percent as January hike odds climbed near 80 percent. For traders this keeps the Fed on a tightening path and removes any near-term dovish relief for crypto.",
           "sentiment": "Bearish",
-          "impact": "Reinforces hawkish Fed path, limits relief for risk assets",
+          "impact": "Reinforces hike expectations and risk-off tone across markets",
           "sources": [
-            "https://www.reuters.com/business/lower-gasoline-prices-likely-provided-some-relief-us-inflation-november-2026-12-10/",
-            "https://www.almfirst.com/resources/beyond-the-headlines/december-10-2026-headlines",
+            "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+            "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target",
             "https://helious.io/calendar/2026-12"
           ]
         },
         {
-          "title": "US Dollar Index Surges to Highest Since March 2025",
-          "summary": "The dollar index jumped more than 1 percent on Thursday to around 105.7, its strongest level in about 21 months and biggest daily gain in over a year. Gains came despite the softer headline CPI as markets locked in higher US rate expectations after the Fed decision. A strong dollar is a classic headwind for Bitcoin and other commodities priced in dollars, so crypto desks are watching DXY closely for continuation or reversal.",
+          "title": "US Dollar Index Surges to 21-Month Highs Near 105.7",
+          "summary": "The dollar index jumped more than 1 percent on Thursday to its strongest level since early 2025, posting what looks like a seventh straight weekly gain. Strength came from the hawkish Fed, sticky core inflation, and a flight to safety amid the equity rout. Major peers like the euro and yen weakened sharply. A powerful dollar is classic headwind for Bitcoin and other risk assets priced in dollars or competing for capital.",
           "sentiment": "Bearish",
-          "impact": "Stronger USD pressures BTC and risk-on assets",
+          "impact": "Tightens global liquidity and typically pressures crypto prices",
           "sources": [
-            "https://www.reuters.com/world/africa/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-2026-12-10/",
-            "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10",
-            "https://www.marketwatch.com/investing/index/dxy/download-data"
+            "https://www.reuters.com/world/africa/king-dollar-reigns-ai-trade-turns-sour-2026-12-11/",
+            "https://www.fxstreet.com/news/us-dollar-index-dxy-eases-from-21-month-top-holds-above-10550-as-bulls-retain-control-202612110241",
+            "https://www.fxstreet.com/analysis/us-dollar-hits-fresh-21-month-record-high-as-17-of-18-fed-officials-see-more-hikes-202612101701"
           ]
         },
         {
-          "title": "Treasury Yields Ease on Safe-Haven Bid Amid Equity Selloff",
-          "summary": "The 10-year Treasury yield drifted lower toward 4.89-4.92 percent on Thursday after briefly spiking post-CPI, as investors bought bonds for safety while stocks plunged. The 2-year held near 4.78 percent, keeping the curve flat. Falling long yields can offer some offset to rate-hike fears, but the move reflects risk aversion rather than dovish repricing. For traders this signals caution and potential volatility if yields reverse higher on further hawkish Fed speak.",
-          "sentiment": "Neutral",
-          "impact": "Mixed signal; flight-to-safety may cushion but not reverse risk-off tone",
+          "title": "Bank of Canada Hikes to 2.75%, Joins Global Tightening Wave",
+          "summary": "The Bank of Canada raised its overnight rate 25 basis points to 2.75 percent on Wednesday, its second consecutive hike, saying the economy is stronger than thought and inflation risks remain. Officials described policy as now in the neutral zone. The Reserve Bank of New Zealand also hiked in the same window. Synchronized central-bank tightening abroad adds to the global higher-rate backdrop that can drain liquidity from crypto markets.",
+          "sentiment": "Bearish",
+          "impact": "Supports broader risk-off and stronger USD complex",
           "sources": [
-            "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10",
-            "https://tradingeconomics.com/united-states/government-bond-yield",
-            "https://www.cnbc.com/2026/12/10/treasury-yields-bonds-fed.html"
+            "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+            "https://www.reuters.com/business/finance/global-markets-central-banks-graphic-2026-12-10/",
+            "https://www.reuters.com/markets/us/bank-canada-hikes-rates-says-it-is-well-placed-manage-risks-2026-12-09/"
           ]
         },
         {
-          "title": "Congress Races to Pass Funding Bill Before Midnight Deadline",
-          "summary": "Federal funding expires at 11:59 p.m. ET Friday under the current continuing resolution. The House already passed a stopgap extending most funding through mid-March, and the Senate is expected to take it up today after its broader package failed. A shutdown is looking less likely but still possible if votes slip. Crypto traders should note this because a lapse could delay economic data releases and add short-term uncertainty to markets.",
+          "title": "US 10-Year Yield Holds Near 4.9% Amid Mixed Post-Data Moves",
+          "summary": "Treasury yields saw choppy trading after the Fed decision and CPI. The 10-year finished around 4.90 to 4.93 percent, with some safe-haven buying offsetting the hawkish rate path. Front-end yields stayed elevated on higher January hike odds. Stable-to-firm long rates keep discount rates high for growth assets. Crypto traders watch this closely because rising or sticky yields raise the opportunity cost of holding non-yielding Bitcoin.",
           "sentiment": "Neutral",
-          "impact": "Avoided shutdown would remove near-term political risk; failure adds volatility",
+          "impact": "Limits aggressive risk-on rebound until yields ease further",
           "sources": [
-            "https://www.pbs.org/newshour/show/congress-races-to-avert-government-shutdown-as-friday-deadline-looms",
-            "https://governmentshutdowntracker.com/funding-deadline/",
-            "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html"
+            "https://countryeconomy.com/bonds/usa",
+            "https://www.fxstreet.com/analysis/the-greenback-gained-against-every-single-g10-peer-and-in-a-decisive-manner-202612110757",
+            "https://diurnafinance.xyz/brief/2026-12-10/"
           ]
         },
         {
-          "title": "Initial Jobless Claims Rise to 193k; Labor Market Still Tight",
-          "summary": "Weekly initial jobless claims climbed 12,000 to 193,000 for the week ending December 5, slightly above some forecasts but still near historic lows. Continuing claims fell to 1.66 million. The data fits the low-hire, low-fire pattern and shows no sharp deterioration after the weak November payrolls print. Soft but not collapsing labor data gives the Fed room to stay focused on inflation rather than cutting, which matters for the rate path crypto is pricing.",
+          "title": "UK October GDP Flat at 0.0% MoM, Misses Expectations",
+          "summary": "British monthly GDP showed no growth in October after a 0.2 percent rise the prior month, coming in below the 0.1 percent forecast. Three-month growth held at a solid 0.6 percent and the yearly rate was 2.2 percent. Services slipped while production and construction rose. Soft UK data is a minor global growth signal but secondary to the dominant US Fed and dollar story for crypto markets today.",
           "sentiment": "Neutral",
-          "impact": "Supports resilient economy narrative without forcing dovish pivot",
+          "impact": "Mildly softer global growth tone, limited direct BTC effect",
           "sources": [
-            "https://www.reuters.com/business/lower-gasoline-prices-likely-provided-some-relief-us-inflation-november-2026-12-10/",
-            "https://www.fxstreet.com/news/us-initial-jobless-claims-rose-to-193k-last-week-202612101336",
-            "https://triblive.com/news/world/u-s-jobless-claims-tick-up-to-193000-but-layoffs-remain-rare/"
+            "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026",
+            "https://www.gov.uk/government/statistics/gdp-monthly-estimate-uk-october-2026",
+            "https://tradingeconomics.com/united-kingdom/monthly-gdp-mom"
           ]
         }
       ]
@@ -157,69 +157,69 @@
       "name": "Geopolitics / Major News",
       "items": [
         {
-          "title": "Eisenkot ousts Netanyahu, sworn in as Israeli PM",
-          "summary": "Israel's Knesset approved former military chief Gadi Eisenkot as prime minister by 58 to 50 on Thursday, ending Benjamin Netanyahu's long hold on power with a fragile minority government. Eisenkot pledged a new chapter, including a state probe into October 7, action on settler violence, full implementation of Trump's Gaza plan, and blocking Iran's nuclear path. Trump congratulated him. Traders should watch for any shift in Middle East risk premium, oil, and Iran-related escalation odds under the new coalition that depends on Arab-party abstentions.",
-          "sentiment": "Neutral",
-          "impact": "ME policy uncertainty; possible modest de-risking if diplomacy opens",
+          "title": "Eisenkot ousts Netanyahu; oil plunges on Iran de-escalation hopes",
+          "summary": "Former army chief Gadi Eisenkot was sworn in as Israel's prime minister after a narrow 58-50 Knesset vote, ending Netanyahu's long run. The same day the US House passed another war-powers resolution seeking to curb the Iran conflict without Congress approval. Oil dropped several percent, with Brent hitting multi-month lows, as markets priced a lower chance of fresh major strikes and some easing of the Hormuz risk premium. Traders should care because cheaper energy and fading Middle East escalation risk can support risk assets including crypto, even if physical shipping risks remain.",
+          "sentiment": "Bullish",
+          "impact": "Lower geo premium and oil prices support risk-on flows",
           "sources": [
-            "https://www.reuters.com/",
+            "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
             "https://tickerline.io/last-24-hours-geopolitics-december-11-2026/",
-            "https://www.afp.com/en/eisenkot-ousts-netanyahu-pm-promising-new-chapter-israel"
+            "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
           ]
         },
         {
-          "title": "House passes war powers bill to end US Iran war",
-          "summary": "The US House voted 213-208 Thursday for a resolution directing Trump to withdraw forces from hostilities with Iran unless Congress authorizes them, with four Republicans joining Democrats. It is the fourth such House passage and the first since midterm losses; the measure is largely symbolic and non-binding. Trump rejected pullout calls, saying the US is winning and Iran must never get a nuke. This keeps Hormuz and oil volatility in focus while Democrats prepare to cut war funding after January.",
-          "sentiment": "Neutral",
-          "impact": "Elevates Iran-war endgame uncertainty and oil risk premium",
-          "sources": [
-            "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
-            "https://www.reuters.com/world/us/us-house-backs-resolution-seeking-end-iran-war-2026-12-10/",
-            "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
-          ]
-        },
-        {
-          "title": "Putin: Donetsk takeover inevitable; missiles hit Kyiv",
-          "summary": "In his marathon year-end press conference, Vladimir Putin said full Russian control of Ukraine's Donetsk region is inevitable, gave no timeline to end the war, boasted of nuclear capabilities, and vowed to reinforce Kaliningrad. Hours later Russia fired ballistic missiles at Kyiv and other cities, hitting infrastructure including a bridge, disrupting power, water and metro service; Zelenskyy said 16 ballistic missiles hit Kyiv and Dnipro in under an hour. Hardline messaging and winter infrastructure strikes keep European energy and risk-off pressure alive.",
+          "title": "Putin calls Donetsk capture inevitable; missiles hit Kyiv",
+          "summary": "At his marathon year-end press conference Putin said full Russian control of Ukraine's Donetsk region is inevitable, gave no end date for the war, and vowed to strengthen forces in Kaliningrad on NATO's doorstep. Hours later ballistic missiles struck Kyiv infrastructure, including a bridge, with further reports of strikes elsewhere. This keeps the Ukraine war firmly open-ended and raises European security tension. Crypto traders watch it as a persistent risk-off overhang for global markets and energy security.",
           "sentiment": "Bearish",
-          "impact": "Prolongs Ukraine war risk and energy-market stress",
+          "impact": "Prolonged war and NATO tension weigh on risk appetite",
           "sources": [
             "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin",
-            "https://www.reuters.com/world/russian-ballistic-missiles-attack-kyiv-hit-infrastructure-target-mayor-says-2026-12-10/",
-            "https://tickerline.io/last-24-hours-geopolitics-december-11-2026/"
+            "https://tickerline.io/last-24-hours-geopolitics-december-11-2026/",
+            "https://www.cbsnews.com/news/putin-touts-nuclear-arsenal-success-in-ukraine-year-end-press-conference/"
           ]
         },
         {
-          "title": "Houthis hit Riyadh Kingdom Tower; Saudi retaliation",
-          "summary": "Yemen's Houthis struck Riyadh's iconic Kingdom Tower, injuring at least 13 people in an attack on a major landmark, part of a recent campaign against Saudi sites. The Saudi-led coalition responded with strikes on Houthi areas including Sanaa and Hodeidah. Even without direct hits on oil facilities, attacks deep in the Saudi capital raise the risk of wider Middle East spillover and keep a risk premium in crude as global supply routes already face strain from the Iran conflict.",
-          "sentiment": "Bearish",
-          "impact": "Supports oil risk premium and broader ME escalation fears",
+          "title": "Xi confirms G20 Miami trip; Trump signals China trade truce extension",
+          "summary": "China confirmed President Xi Jinping will attend next week's G20 summit in Florida and deliver a growth speech, setting up another Trump-Xi meeting. Trump said the US-China trade truce expiring in January will be extended, with more Chinese soybean and farm buys expected. Beijing stayed non-committal on the exact extension. A continued pause reduces tariff shock risk and is a near-term positive for global risk assets and crypto.",
+          "sentiment": "Bullish",
+          "impact": "Trade calm reduces tariff risk for markets",
           "sources": [
-            "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-            "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/",
-            "https://argus.yeomniverse.com/en/archive/2026-12-11/"
+            "https://www.anews.com.tr/asia/2026/12/11/china-says-xi-to-attend-g20-mum-on-trade-truce-extension",
+            "https://www.wral.com/news/ap/94e89-china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us-will-be-extended/",
+            "https://www.japantimes.co.jp/business/2026/12/11/markets/trump-china-trade-truce/"
           ]
         },
         {
-          "title": "US faces Friday night funding cliff, shutdown risk",
-          "summary": "Federal funding under the current continuing resolution expires late Friday December 11 unless the Senate clears a House-passed stopgap extending money into March. After a broader package stalled, leaders teed up the narrower bill; Trump said he expects to avert a shutdown. Democrats have linked leverage to Iran-war limits. A lapse would be a classic risk-off event for equities and crypto even if brief; passage would remove a near-term overhang.",
+          "title": "US funding deadline hits tonight as Senate races on stopgap",
+          "summary": "Federal funding under the current continuing resolution expires at the end of Friday unless Congress acts. The House already passed a stopgap extending money into March; the Senate is moving on that bill after a broader package failed. A brief lapse is possible over the weekend if procedure stalls. Markets usually treat short shutdown threats as noise, but failure would add volatility into the weekend for risk assets.",
           "sentiment": "Neutral",
-          "impact": "Binary near-term risk-off if lapse; relief if CR passes",
+          "impact": "Deadline risk; likely short-lived if averted",
           "sources": [
-            "https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill/",
-            "https://governmentshutdowntracker.com/status/",
-            "https://tickerline.io/last-24-hours-geopolitics-december-11-2026/"
+            "https://tickerline.io/last-24-hours-geopolitics-december-11-2026/",
+            "https://aaae.org/uscta-alerts/house-passes-stopgap-funding-bill-as-senate-postpones-vote-on-cr-papa-provision-text-released",
+            "https://www.meritalk.com/articles/senate-turns-to-house-passed-funding-bill-as-shutdown-deadline-looms/"
           ]
         },
         {
-          "title": "North Korea fires missiles two days running",
-          "summary": "North Korea launched multiple short-range ballistic missiles on Thursday, a day after similar firings, with projectiles flying hundreds of kilometers into the East Sea. Seoul and Tokyo heightened surveillance and shared intel with the US; the tests came ahead of the G20 gathering in Miami. While not an immediate market mover like oil shocks, back-to-back launches raise Asia security noise and remind traders of multi-front geopolitical stress.",
+          "title": "North Korea fires ballistic missiles two days running",
+          "summary": "South Korea said North Korea launched multiple short-range ballistic missiles from the Pyongyang area into the East Sea, the second straight day of tests. Missiles flew hundreds of kilometers; Japan also detected the activity. The launches come just ahead of the G20 summit hosting Trump and Xi. They keep Northeast Asia tension elevated but are unlikely alone to drive a major crypto move unless they escalate further.",
           "sentiment": "Neutral",
-          "impact": "Contained Asia tension; limited direct crypto catalyst",
+          "impact": "Regional tension; limited immediate market catalyst",
           "sources": [
             "https://www.reuters.com/world/asia-pacific/north-korea-fires-suspected-ballistic-missile-japans-coast-guard-says-2026-12-10/",
-            "https://en.yna.co.kr/view/AEN20261210009953315",
-            "https://tickerline.io/last-24-hours-geopolitics-december-11-2026/"
+            "https://en.yna.co.kr/view/AEN20261210009952315",
+            "https://asia.nikkei.com/politics/international-relations/north-korea-fires-ballistic-missiles-for-second-straight-day"
+          ]
+        },
+        {
+          "title": "Japan deploys long-range missiles in Hokkaido near Russia",
+          "summary": "Japan's defense ministry said Type-25 hyper-velocity gliding projectiles began operations at Camp Kamifurano in Hokkaido. Russia had protested the planned deployment as unacceptable and vowed countermeasures. The move is part of Japan's counterstrike buildup and sits close to disputed islands. It adds another friction point with Moscow on top of the Ukraine war and is a mild negative for regional risk sentiment.",
+          "sentiment": "Neutral",
+          "impact": "Adds Japan-Russia tension without immediate shock",
+          "sources": [
+            "https://www.theguardian.com/world/2026/dec/11/japan-deploys-long-range-missiles-near-russia-amid-rising-tensions-with-moscow",
+            "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
+            "https://english.kyodonews.net/articles/-/93386"
           ]
         }
       ]
