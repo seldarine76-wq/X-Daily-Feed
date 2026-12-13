@@ -1,83 +1,83 @@
 {
-  "generated_at": "2026-12-12T12:04:46+00:00",
+  "generated_at": "2026-12-13T04:19:30+00:00",
   "model": "grok-4.5",
-  "overall_sentiment": "Bearish",
-  "overall_summary": "Bitcoin faces clear headwinds from nearly two hundred million in spot ETF outflows, sticky CPI keeping the Fed hawkish, and a strong dollar. Miner hashprice at record lows plus quantum and Ledger security fears add selling pressure, even as small holders accumulate and some geopolitical de-escalation cools oil. Overall tone stays cautious for crypto until macro data softens.",
+  "overall_sentiment": "Bullish",
+  "overall_summary": "Bitcoin is supported by solid spot ETF inflows and a rebound toward forty-eight thousand, while oil’s sharp drop and ceasefire hopes add a risk-on backdrop. Hawkish Fed talk and a firm dollar are the main offsets, but they look secondary today. Net tone for crypto leans constructive.",
   "key_points": [
-    "Spot Bitcoin ETFs see $197M outflows",
-    "Sticky CPI and hawkish Fed lift DXY",
-    "Miner hashprice hits record low near $21",
-    "Small holders buy fastest since FTX",
-    "Oil drop and ceasefire hopes offer limited offset"
+    "Spot Bitcoin ETFs post $571M weekly inflows",
+    "BTC rebounds toward $48K on flows",
+    "Oil plunges 6% on de-escalation hopes",
+    "Fed speakers flag sticky inflation path",
+    "DXY holds near multi-month highs"
   ],
   "categories": [
     {
       "name": "Crypto / Bitcoin",
       "items": [
         {
-          "title": "Quantum Fears Drive $30B BTC Migration From Vulnerable Addresses",
-          "summary": "Chainalysis reports more than thirty billion dollars of bitcoin left quantum-vulnerable addresses in about a week after U.S. agency warnings, cutting the vulnerable share of supply. Standard Chartered and others flag roughly two million self-custodied coins, including about 1.1 million tied to Satoshi, as hard to migrate if post-quantum changes come. Traders should care because this FUD has weighed on price and keeps institutional caution elevated until clearer upgrade paths emerge.",
-          "sentiment": "Bearish",
-          "impact": "Sustains risk-off pressure and delays fresh institutional bids",
-          "sources": [
-            "https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/",
-            "https://www.tokenpost.com/news/technology/73718",
-            "https://coinmarketcap.com/academy/article/chainalysis-30b-quantum-vulnerable-bitcoin-moved"
-          ]
-        },
-        {
-          "title": "US Spot Bitcoin ETFs See $197 Million Outflow on Dec 11",
-          "summary": "U.S. spot bitcoin ETFs recorded roughly one hundred ninety-seven million dollars in net outflows on December 11, led by Fidelity’s FBTC and BlackRock’s IBIT. That followed stronger inflows earlier in the week that still left the week net positive overall. Traders should watch because consecutive outflows signal fragile institutional demand right as bitcoin fights to hold the mid-forty-thousands.",
-          "sentiment": "Bearish",
-          "impact": "Removes a key bid and reinforces near-term supply overhang",
-          "sources": [
-            "https://ninjatools.io/tools/bitcoin-etf-flows",
-            "https://bykaranteli.com/etf/btc",
-            "https://econotimes.com/Bitcoin-Holds-Above-47-500-as-Spot-Buying-Increases-Despite-ETF-Outflows-1785914"
-          ]
-        },
-        {
-          "title": "Ledger Confirms Taproot Flaw, Urges Users to Move Funds",
-          "summary": "Ledger confirmed older Bitcoin app versions could expose private keys on heavily reused Taproot addresses and told affected users to update and move coins today. Galaxy estimates about twelve hundred BTC potentially exposed, with roughly one BTC already drained in matching patterns. Recovery phrases and non-Taproot addresses are safe, but the scare hits hardware-wallet confidence at a sensitive moment for the market.",
-          "sentiment": "Neutral",
-          "impact": "Contained security hit; limited direct sell pressure if users simply migrate",
-          "sources": [
-            "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
-            "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-            "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin"
-          ]
-        },
-        {
-          "title": "Small Holders Buy Fastest Since FTX as BTC Leaves Exchanges",
-          "summary": "Wallets holding under one bitcoin added about seventeen thousand four hundred BTC in two weeks, the quickest pace since the late-2022 FTX bottom, per Glassnode. Exchanges have also seen roughly twenty-eight thousand BTC in net outflows since the December fifth low. This on-chain accumulation amid extreme fear is a classic signal traders watch for potential base-building even while price stays heavy.",
+          "title": "Spot Bitcoin ETFs Post $571M Weekly Inflows",
+          "summary": "U.S. spot Bitcoin ETFs took in about five hundred seventy-one million dollars net last week, ending a six-week outflow streak that had drained billions. Fidelity’s fund alone pulled in over six hundred million, more than offsetting late-week redemptions including one hundred ninety-seven million dollars out on Friday. Traders should care because this is the clearest sign of returning institutional demand after heavy November selling, even if one positive week does not yet confirm a lasting trend reversal.",
           "sentiment": "Bullish",
-          "impact": "Supports a floor narrative if retail and cold storage keep absorbing supply",
+          "impact": "Supports dip-buying and reduces near-term selling pressure from funds",
           "sources": [
-            "https://coincentral.com/bitcoin-btc-price-climbs-14-as-small-holders-buy-most-since-ftx-crash/",
-            "https://cryptobriefing.com/small-bitcoin-holders-add-17000-btc-glassnode/",
-            "https://crypto.news/bitcoin-retail-buying-exchange-outflows-december-2026/"
+            "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+            "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
+            "https://www.bitcoininsider.org/article/bitcoin-etfs-571-million-weekly-inflow-ends-six-week-outflow-run"
           ]
         },
         {
-          "title": "Bitcoin Miner Hashprice Hits Record Low Near $21 per PH/s",
-          "summary": "Glassnode data show seven-day average miner revenue fell to about twenty-one dollars per petahash per second, sixty-three percent below the 2022 bear-market trough. Thin margins raise the odds that higher-cost operators sell treasury bitcoin or newly mined coins to cover power and debt. A difficulty cut around seven percent is offering some relief, but forced miner selling remains a live downside risk traders need to track.",
-          "sentiment": "Bearish",
-          "impact": "Adds potential supply from distressed miners if price stays depressed",
+          "title": "Bitcoin Rebounds Toward $48K, Eyes Nine-Week Streak End",
+          "summary": "Bitcoin climbed more than two percent to the high forty-sevens and briefly above forty-eight thousand, recovering over two thousand dollars from Friday’s lows. Derivatives buying on major perpetual markets led the move and more than offset Friday’s ETF outflows. A Sunday close above roughly forty-six thousand four hundred ninety-two would snap a nine-week losing streak that erased nearly half its value, so the weekly candle is the key level traders are watching right now.",
+          "sentiment": "Bullish",
+          "impact": "Relief rally and short-covering lift; weekly close decides streak break",
           "sources": [
-            "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-            "https://www.tokenpost.com/news/investing/73499",
-            "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebounds-above-47k-miner-061507294.html"
+            "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+            "https://www.bitcoininsider.org/article/crypto-market-weekend-december-12-bitcoin-48000-extreme-fear",
+            "https://en.bloomingbit.io/feed/news/126471"
           ]
         },
         {
-          "title": "Scaramucci Warns Bitcoin Could Slide Into Low $30,000s",
-          "summary": "SkyBridge founder Anthony Scaramucci told Bloomberg the current selloff could deepen into the low thirty-thousands if historical peak-to-trough patterns and panic selling repeat. Bitcoin is already more than fifty percent off its October 2025 high near one hundred twenty-six thousand and trades around forty-seven thousand. He remains long with a low cost basis, yet the public downside call feeds fear just as the market sits in extreme-fear territory.",
-          "sentiment": "Bearish",
-          "impact": "Amplifies downside narrative and may encourage further de-risking",
+          "title": "Binance Moves Tens of Thousands of BTC in Wallet Reorg",
+          "summary": "Binance co-founder Yi He confirmed that large transfers, including a flagged twenty thousand Bitcoin move worth about nine hundred fifty million dollars, were part of a phased internal wallet reorganization into previously disclosed cold-storage addresses. The exchange is also advancing longer-term quantum-resistance work in parallel. Traders should note this was not a customer outflow or sale, which calms whale-alert fear but keeps quantum-security headlines in the mix.",
+          "sentiment": "Neutral",
+          "impact": "Removes sell-side scare from large on-chain moves; no direct price catalyst",
           "sources": [
-            "https://www.bloomberg.com/news/articles/2026-12-11/scaramucci-says-bitcoin-rout-may-deepen-into-the-low-30-000s",
-            "https://news.bitcoin.com/market-updates/bitcoin-price-47k-scaramucci-low-30000s-td-cowen-104k/",
-            "https://www.livemint.com/market/scaramucci-says-bitcoin-rout-may-deepen-into-the-low-30000s-11797026274759.html"
+            "https://thecryptobasic.com/2026/12/12/tcb-daily-edition-what-happened-in-crypto-on-december-12-2026/",
+            "https://www.tokenpost.com/news/business/73945",
+            "https://u.today/20000-btc-shift-explained-binance-cofounder-reveals-wallet-reorganization"
+          ]
+        },
+        {
+          "title": "Bitcoin Mining Difficulty Drops 7.18 Percent",
+          "summary": "At block nine hundred seventy-nine thousand seven hundred seventy-six the network cut mining difficulty by seven point one eight percent to about one hundred thirty-four point six eight trillion. The adjustment follows slower blocks and gives remaining miners roughly seven to eight percent more expected revenue per unit of hashpower at the same price. With hashprice recently at record lows and some operators already selling output, the relief may ease forced miner selling into the market.",
+          "sentiment": "Bullish",
+          "impact": "Modest reduction in miner sell pressure and better margins for survivors",
+          "sources": [
+            "https://thecryptobasic.com/2026/12/12/tcb-daily-edition-what-happened-in-crypto-on-december-12-2026/",
+            "https://cryptobriefing.com/bitcoin-mining-difficulty-falls-hashprice-low/",
+            "https://www.bitcoininsider.org/article/bitcoin-mining-difficulty-falls-7-percent-december-12"
+          ]
+        },
+        {
+          "title": "Ledger Flags Taproot Flaw, Urges Users to Move Funds",
+          "summary": "Ledger confirmed a vulnerability in older Bitcoin app versions before two point six point zero that could expose Taproot private keys after enough signatures. The firm told affected users who sent from bc1p addresses to treat the account as at risk and move funds immediately; seed phrases themselves are not compromised. Galaxy estimated roughly twelve hundred Bitcoin potentially exposed, with some addresses already drained, adding to security jitters already fueled by quantum and AI cryptography concerns.",
+          "sentiment": "Bearish",
+          "impact": "Hits hardware-wallet confidence and reinforces broader crypto security fears",
+          "sources": [
+            "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+            "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+            "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+          ]
+        },
+        {
+          "title": "Babylon Staking Deposits Plunge 92 Percent as Kraken Exits",
+          "summary": "Bitcoin locked in Babylon staking collapsed more than ninety percent since late November, with staked coins falling from roughly forty-one thousand six hundred to around five thousand four hundred in days. On-chain analysts estimate Kraken withdrew about thirty-three thousand Bitcoin before ending its Babylon-powered staking service. The unwind frees previously locked coins and highlights the rapid exit from BTC yield products as the protocol pivots toward other products.",
+          "sentiment": "Neutral",
+          "impact": "Large BTC unlocked from staking; limited direct spot selling signal so far",
+          "sources": [
+            "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+            "https://procoinnews.com/babylon-bitcoin-deposits-collapse-kraken-pulls-33000-btc/",
+            "https://crypto.ro/en/news/kraken-ended-bitcoin-staking-via-babylon-on-december-10-2026/"
           ]
         }
       ]
@@ -86,10 +86,10 @@
       "name": "Macro / Economic",
       "items": [
         {
-          "title": "Fed officials flag inflation risks, more hikes possible",
-          "summary": "On Friday, Chicago Fed President Austan Goolsbee warned that inflation progress has stalled and may be getting worse in services, saying it could warrant more aggressive rate hikes. Governor Christopher Waller backed this week's quarter-point increase because the projections already signal two to three more hikes in 2027. Richmond Fed's Barkin favored a slow-and-steady path. Traders should care because these comments from incoming voters keep the door open for January tightening, supporting a stronger dollar and tighter financial conditions that typically pressure Bitcoin and risk assets.",
+          "title": "Fed Speakers Flag Sticky Inflation, Steeper Hike Path",
+          "summary": "Chicago Fed's Goolsbee warned Friday that inflation progress has stalled and services prices look borderline disturbing, saying the Fed may need more aggressiveness and could be falling behind. Waller backed the quarter-point hike for its hawkish 2027 signal of further rises, while Barkin favored slow-and-steady moves but saw businesses ready to pass on broad cost pressures. Traders should care because this locks in high odds of a January hike and keeps financial conditions tight, which typically weighs on risk assets including Bitcoin.",
           "sentiment": "Bearish",
-          "impact": "Higher rate-path odds and USD strength weigh on crypto and equities",
+          "impact": "Supports higher-for-longer rates and stronger dollar pressure on crypto",
           "sources": [
             "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/",
             "https://www.reuters.com/business/fed-may-need-get-more-aggressive-if-inflation-worsens-goolsbee-says-2026-12-11/",
@@ -97,58 +97,58 @@
           ]
         },
         {
-          "title": "Oil plunges 6% on Iran de-escalation hopes",
-          "summary": "Brent crude fell about 6% and WTI nearly 6% on Friday to multi-month lows after a US House vote aiming to curb the Iran conflict and the ousting of Israel's Netanyahu raised hopes of easing supply risks. Lower energy prices directly ease near-term inflation pressure after gasoline already drove November CPI lower. For crypto traders this matters because cheaper oil can cool inflation expectations, potentially softening the Fed's hike path and supporting risk appetite even as the dollar stays firm.",
+          "title": "US Dollar Index Holds Near Multi-Month Highs at 105.5",
+          "summary": "The DXY closed Friday around 105.50, extending its rally after the Fed's hike and hawkish dots, hitting levels last seen many months ago. Strong dollar momentum reflects higher US rate differentials and safe-haven flows amid equity volatility. Crypto traders watch this closely because a firm DXY often correlates with weaker Bitcoin and altcoin prices as global liquidity tightens in dollar terms.",
+          "sentiment": "Bearish",
+          "impact": "Dollar strength typically headwind for BTC and risk assets",
+          "sources": [
+            "https://hyeongeonnoil.com/en/market/dxy",
+            "https://primexbt.com/news/dollar-index-extends-rally-to-105-493-as-fed-path-firms-and-ai-skepticism-deepen/",
+            "https://fxnx.com/en/analysis/dxy"
+          ]
+        },
+        {
+          "title": "10-Year Treasury Yield Eases to 4.88% on Oil Drop",
+          "summary": "The US 10-year yield fell about 5 basis points Friday to around 4.88 percent, posting its first weekly decline in three weeks even after the Fed hike. Much of the move came from lower inflation breakevens as oil plunged roughly 6 percent, while real yields stayed elevated near 2.8 percent. This mixed signal matters for traders: softer nominal yields can ease some pressure on equities and crypto, but still-high real rates and hawkish Fed keep the overall backdrop restrictive.",
           "sentiment": "Neutral",
-          "impact": "Eases inflation fears and pulls yields lower, mixed for risk assets",
+          "impact": "Mild relief on yields offset by elevated real rates and Fed path",
           "sources": [
-            "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
-            "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-            "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+            "https://wisewallet.eu/news/us-10-year-treasury-yield-first-weekly-fall-in-three-weeks-dec-11-2026",
+            "https://www.goodman-macro.com/en/articles/20261212-main/",
+            "https://theedgemalaysia.com/node/829438"
           ]
         },
         {
-          "title": "Treasury yields slip as oil drop offsets Fed hawkishness",
-          "summary": "The 10-year Treasury yield fell about 5 basis points on Friday to around 4.88% and the 2-year to 4.74%, helped by the sharp oil decline that reduced inflation compensation. This came even after the Fed's Wednesday hike to 4.00-4.25% and sticky CPI. Yields moving lower can loosen financial conditions and support Bitcoin if the move continues, but the curve remains flat and real yields elevated, so the relief may prove temporary without softer data.",
+          "title": "Government Shutdown Averted as Trump Signs Funding Bill",
+          "summary": "President Trump signed a continuing resolution Saturday that funds most of the government through March 19, after the Senate passed it late Friday just ahead of the deadline. Full-year funding was locked in for veterans affairs, military construction, and Congress itself. This removes a near-term political risk that could have disrupted data releases, markets, and sentiment, giving traders a cleaner week ahead focused on economic numbers rather than fiscal drama.",
           "sentiment": "Neutral",
-          "impact": "Lower yields offer limited support for risk assets amid still-tight policy",
+          "impact": "Removes downside tail risk, mildly supportive for risk appetite",
           "sources": [
-            "https://treasuryratewatch.com/daily/",
-            "https://helious.io/rates",
-            "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a"
+            "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
+            "https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039",
+            "https://www.thepinknews.com/2026/12/12/trump-stopgap-funding-2026/"
           ]
         },
         {
-          "title": "November CPI sticky at 3.7% after Fed hike",
-          "summary": "Thursday's CPI showed headline prices down 0.1% month-over-month thanks to gasoline, but the annual rate held at 3.7% and core rose 0.2% to 2.9% year-over-year. Markets sold off hard with the S&P down nearly 3% as the data did little to change the Fed's hawkish outlook for more 2027 hikes. Crypto traders need to watch this because persistent core inflation keeps rate-cut hopes off the table and sustains dollar strength that has historically capped Bitcoin rallies.",
-          "sentiment": "Bearish",
-          "impact": "Reinforces higher-for-longer rates and risk-off pressure",
+          "title": "NY Fed Restarts $10 Billion Reserve-Management T-Bill Buys",
+          "summary": "The New York Fed announced Friday it will conduct about 10 billion dollars in reserve management purchases of Treasury bills from December 14 through mid-January, plus 12.4 billion in reinvestments, ending a multi-month pause. The technical operations aim to keep bank reserves ample and head off year-end funding stress. Crypto traders note this adds a modest liquidity backstop even as the Fed hikes rates, potentially cushioning money markets without changing the hawkish policy stance.",
+          "sentiment": "Neutral",
+          "impact": "Modest liquidity support separate from rate policy",
           "sources": [
-            "https://www.reuters.com/markets/us/view-soft-inflation-report-does-little-reduce-inflation-concerns-2026-12-10/",
-            "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-            "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
+            "https://www.reuters.com/business/ny-fed-restart-reserve-management-purchases-2026-12-11/",
+            "https://www.bloomberg.com/news/articles/2026-12-11/fed-starts-reserve-management-buying-for-first-time-since-august",
+            "https://econotimes.com/New-York-Fed-Plans-About-10-Billion-in-Treasury-Bill-Purchases-From-Dec-14-1785893"
           ]
         },
         {
-          "title": "DXY holds near multi-month highs post-Fed and CPI",
-          "summary": "The US dollar index remains elevated around 105.5 after climbing to 21-month highs following the Fed's hike and the inflation report, though it eased slightly on Friday with lower oil and yields. A strong dollar tightens global financial conditions and often correlates with pressure on Bitcoin and other risk assets priced in dollars. With no major US data this weekend and PPI due Tuesday, dollar direction will hinge on next week's central-bank decisions and any further Fed speak.",
-          "sentiment": "Bearish",
-          "impact": "Strong USD continues to headwind crypto and EM risk",
+          "title": "No Major US Data Today; PPI and Retail Sales Next",
+          "summary": "Sunday brings no scheduled high-impact US economic releases after this week's Fed decision and CPI. Markets turn to Tuesday's Producer Price Index for November and Wednesday's retail sales, which will test whether cooling energy prices are feeding through and how holiday spending is holding up. Traders should position carefully because another soft PPI could reinforce disinflation hopes, while hot numbers would cement January hike bets and keep pressure on Bitcoin.",
+          "sentiment": "Neutral",
+          "impact": "Data vacuum today; next catalysts set tone for year-end positioning",
           "sources": [
-            "https://www.fxstreet.com/analysis/the-market-preferred-to-wait-for-us-inflation-to-move-202612111014",
-            "https://www.marketpulse.com/markets/fed-raises-interest-rates-as-inflation-persists/",
-            "https://journalarta.com/en/markets/dollar-index/"
-          ]
-        },
-        {
-          "title": "ECB, BoE and BoJ set for hikes next week",
-          "summary": "After the Fed's move, markets expect the European Central Bank, Bank of England and Bank of Japan to deliver rate increases on December 17-18, continuing a global tightening wave against sticky inflation. The BoE and ECB are priced for 25 basis points each, with BoJ also likely hiking. Coordinated higher rates abroad can further support the dollar or create volatility in FX and bonds that spills into crypto, so traders should size positions carefully into that cluster of decisions.",
-          "sentiment": "Bearish",
-          "impact": "Global tightening reinforces higher rates and potential risk-off",
-          "sources": [
-            "https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905",
-            "https://www.reuters.com/business/finance/global-markets-central-banks-graphic-2026-12-10/",
-            "https://www.financecalendar.com/central-banks/"
+            "https://helious.io/calendar/2026-12",
+            "https://www.morningstar.com/markets/whats-happening-markets-this-week-36",
+            "https://dipsonar.com/economic-calendar/"
           ]
         }
       ]
@@ -157,69 +157,69 @@
       "name": "Geopolitics / Major News",
       "items": [
         {
-          "title": "Trump says Putin agrees Ukraine holiday ceasefires, big prisoner swap",
-          "summary": "After a call with Putin, Trump announced short ceasefires over New Year and Orthodox Christmas, with Zelensky backing the idea and a third Christmas window under discussion. They also finalized a swap of over three thousand prisoners. Traders should care because even temporary pauses cut the war risk premium that has weighed on risk assets, though deadly strikes the same day show how fragile any deal remains.",
+          "title": "Trump announces Putin-backed Ukraine holiday ceasefires",
+          "summary": "After calls with Putin and Zelensky, Trump said Russia agreed to short truces from December 31 to January 2 and January 6 to 8, covering New Year and Orthodox Christmas. A record prisoner swap of about 3,400 people is also set, and Kyiv signaled support even as Russian strikes killed dozens on buses in Zaporizhzhia and a car bomb hit a general in Kyiv. Traders should watch this as a rare de-escalation signal that could lower geopolitical risk premiums if it holds and builds toward broader talks.",
           "sentiment": "Bullish",
-          "impact": "Lower geopolitical risk premium supports risk-on assets including Bitcoin",
+          "impact": "Reduced war risk could support risk assets including crypto",
           "sources": [
-            "https://www.politico.com/news/2026/12/11/trump-putin-holiday-cease-fire-russia-ukraine-01206976",
-            "https://tickerline.io/last-24-hours-geopolitics-december-12-2026/",
-            "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+            "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/",
+            "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+            "https://tickerline.io/last-24-hours-geopolitics-december-12-2026/"
           ]
         },
         {
-          "title": "Oil crashes 6% to four-month lows on Iran de-escalation hopes",
-          "summary": "Brent settled near eighty-five dollars after plunging on hopes the new Israeli government under Eisenkot and a US House war-powers vote will cool the Iran conflict. Markets are stripping out some of the huge risk premium built since the war began. For crypto traders this matters because cheaper energy eases inflation fears and often fuels broader risk appetite, even as Hormuz threats linger.",
+          "title": "Oil plunges 6% to four-month lows on Iran de-escalation hopes",
+          "summary": "Brent settled around 85 dollars and WTI near 77 after the biggest drop in months, as markets priced lower risk of further Middle East escalation. Drivers included Gadi Eisenkot replacing Netanyahu as Israeli prime minister and a narrow US House vote seeking to curb the Iran war without congressional authorization. Lower energy prices ease inflation pressure and often favor risk-on flows into equities and crypto, though shipping risks in the Gulf remain.",
           "sentiment": "Bullish",
-          "impact": "Reduced energy shock and inflation pressure favors risk assets",
+          "impact": "Lower oil supports risk appetite and reduces inflation headwinds",
           "sources": [
-            "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018",
-            "https://tickerline.io/last-24-hours-geopolitics-december-12-2026/",
+            "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
+            "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
             "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
           ]
         },
         {
-          "title": "US Senate averts shutdown with stopgap funding to March",
-          "summary": "The Senate passed an eighty-two to fourteen stopgap bill hours before the deadline, funding most of government through mid-March and sending it to Trump. It avoids another disruptive shutdown just as Democrats prepare to take Congress. Markets hate funding chaos, so this removes a near-term overhang for equities, dollar assets and crypto correlated to risk.",
-          "sentiment": "Bullish",
-          "impact": "Removes fiscal cliff risk and supports market stability",
+          "title": "Iran bars ships calling at Israeli ports from Hormuz",
+          "summary": "Iran’s Strait authority said vessels that dock at Israeli ports from January 1 will be banned from the Strait of Hormuz for 24 months, expanding existing restrictions. The IRGC also claimed tankers hit mines, while the US blockade continues to squeeze Iranian oil revenue. This keeps a key chokepoint under threat and could reintroduce shipping delays or insurance spikes even as other headlines point to cooler tensions.",
+          "sentiment": "Bearish",
+          "impact": "Renewed energy supply and shipping risk premium",
           "sources": [
-            "https://www.reuters.com/legal/government/us-senate-poised-pass-spending-bill-avert-government-shutdown-2026-12-11/",
-            "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
-            "https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039"
+            "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+            "https://maritime-executive.com/article/iran-escalates-hormuz-threat-to-include-ships-calling-at-israeli-ports",
+            "https://www.turkiyetoday.com/region/strait-of-hormuz-traffic-plunges-80-as-iran-bans-israel-linked-ships-3234359"
           ]
         },
         {
-          "title": "EU ambassadors green-light 22nd Russia sanctions package",
-          "summary": "EU envoys agreed a new package extending economic sanctions for thirty-six months, hitting more banks, crypto platforms used for evasion, the shadow fleet, and banning Russian athletes and combatants from visas or events. Formal approval is due Monday. This keeps pressure on Moscow’s war economy and closes crypto workarounds, relevant for any Russia-linked flows or energy markets.",
+          "title": "Canada and India seal major trade deal cutting most tariffs",
+          "summary": "During Modi’s visit, Canada and India concluded talks on a comprehensive economic partnership that would reduce or eliminate tariffs on about 95 percent of bilateral trade. It includes better access for Canadian pulses, potash and aerospace goods plus investment pledges, aiming to more than double trade. This is a concrete diversification win away from US-centric risks and a positive signal for global trade flows.",
+          "sentiment": "Bullish",
+          "impact": "Trade liberalization supports growth and risk sentiment",
+          "sources": [
+            "https://www.reuters.com/world/americas/canada-concludes-trade-deal-talks-with-india-carney-says-2026-12-12/",
+            "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282",
+            "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says"
+          ]
+        },
+        {
+          "title": "EU ambassadors agree 22nd Russia sanctions package",
+          "summary": "EU envoys locked in a new sanctions package that extends economic measures for 36 months, activates visa bans for combatants, targets more shadow fleet ships and banks, and restricts Russian athletes and cultural officials. Foreign ministers are due to formalize it Monday. It keeps pressure on Moscow’s war economy and energy revenues even as holiday truce talk emerges, a mixed signal for European energy and financial markets.",
           "sentiment": "Neutral",
-          "impact": "Sustained pressure on Russia but limited fresh shock to global risk assets",
+          "impact": "Continued Russia pressure without fresh shock catalyst",
           "sources": [
             "https://www.reuters.com/world/eu-envoys-agree-new-russia-sanctions-banning-russian-combatants-athletes-2026-12-11/",
-            "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/",
-            "https://www.eurointegration.com.ua/eng/news/2026/12/11/7251954/"
+            "https://www.kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/",
+            "https://euneighbourseast.eu/news/latest-news/eu-permanent-representatives-agree-on-22nd-package-of-sanctions-against-russia/"
           ]
         },
         {
-          "title": "Kyiv car bomb kills Ukrainian general; bus strikes kill dozens",
-          "summary": "A car bomb in central Kyiv killed Brigadier General Serhii Sirchenko and three others, while Russian strikes on buses in Zaporizhzhia killed at least twenty-five civilians the same day truce talks advanced. Zelensky called the bus attack insane. These attacks underline that the war remains hot and any holiday pause is untested, keeping a floor under geopolitical caution for markets.",
-          "sentiment": "Bearish",
-          "impact": "Fresh escalation risk offsets truce optimism and supports defensive positioning",
-          "sources": [
-            "https://tickerline.io/last-24-hours-geopolitics-december-12-2026/",
-            "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
-            "https://www.timesofisrael.com/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-finalized-prisoner-exchange/"
-          ]
-        },
-        {
-          "title": "Iran claims Hormuz tanker mines; bars Israel-port ships",
-          "summary": "Iran’s Revolutionary Guards said tankers hit mines in the Strait of Hormuz and announced ships that call at Israeli ports will be barred from the waterway from January. Combined with Iran’s own gas shortages forcing office and school shutdowns, this keeps supply-route risk alive even as oil prices fell on peace hopes. Energy volatility still feeds into broader market nerves and inflation pricing.",
+          "title": "Serbia explosives plant blasts kill 11, injure over 1,700",
+          "summary": "A series of explosions at the state-linked Prva Iskra factory near Belgrade leveled parts of the site and damaged a residential area, forcing thousands to evacuate. Officials have not ruled out sabotage while investigating, and three days of national mourning were declared. It is a dramatic industrial disaster with possible security angles in the Balkans but limited direct read-through for global risk assets so far.",
           "sentiment": "Neutral",
-          "impact": "Persistent Strait risk caps how far oil and risk premium can fall",
+          "impact": "Localized shock; watch for sabotage confirmation",
           "sources": [
-            "https://tickerline.io/last-24-hours-geopolitics-december-12-2026/",
-            "https://geopolitiqs.com/tn/",
-            "https://www.al-monitor.com/russia"
+            "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/",
+            "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+            "https://www.cnn.com/2026/12/12/world/live-news/serbia-explosions-factory-baric-intl"
           ]
         }
       ]
