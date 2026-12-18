@@ -1,83 +1,83 @@
 {
-  "generated_at": "2026-12-17T12:04:07+00:00",
+  "generated_at": "2026-12-18T12:05:42+00:00",
   "model": "grok-4.5",
   "overall_sentiment": "Bearish",
-  "overall_summary": "Bitcoin faces clear macro headwinds as the dollar hits a 21-month high, yields climb toward 5%, and spot ETF outflows top a billion dollars. Hawkish Fed commentary and an oil spike on Hormuz tanker claims add risk-off pressure. Offset comes from heavy exchange outflows and Coinbase launching tokenized BlackRock ETFs, but the near-term tone stays cautious.",
+  "overall_summary": "Crypto faces a heavy bearish tone as spot Bitcoin ETFs extend outflows near one-point-one-five billion and Bitcoin stays stuck near forty-five thousand amid extreme fear. Global central banks are tightening, with the Bank of Japan at a thirty-one-year high and the ECB hiking again while U.S. yields near five percent. Geopolitical risks from Iran tanker attacks and renewed Ukraine-Russia escalation add further pressure on risk assets.",
   "key_points": [
-    "Spot Bitcoin ETFs post $1.06B five-day outflows",
-    "Dollar and 10-year yields hit multi-month highs",
-    "Bitcoin exchange outflows reach one-year high",
-    "Oil jumps 3.6% on Hormuz tanker claims",
-    "Coinbase lists tokenized BlackRock ETFs on Base"
+    "Bitcoin ETFs see sixth day of heavy outflows",
+    "BoJ and ECB hike rates; U.S. yields near 5%",
+    "Bitcoin stuck near 45k with extreme fear",
+    "Iran hits record eight oil tankers in a day",
+    "Fed officials flag more hikes needed into 2027"
   ],
   "categories": [
     {
       "name": "Crypto / Bitcoin",
       "items": [
         {
-          "title": "Spot Bitcoin ETFs See $1.06B Outflows Over Five Days",
-          "summary": "US spot Bitcoin ETFs recorded a fifth straight session of net outflows, totaling about one point zero six billion dollars through December sixteenth, with two hundred eighty-one million leaving on that day alone. Fidelity's FBTC and BlackRock's IBIT led the redemptions. This erases the prior week's inflows and removes a key source of institutional spot demand, which traders should watch closely for any stabilization signal as it directly pressures available buying power.",
+          "title": "Spot Bitcoin ETFs Log Sixth Day of Outflows Near $1.15B",
+          "summary": "US spot Bitcoin ETFs saw about 89 million dollars in net outflows on December 17, extending the streak to six sessions and bringing the multi-day total near 1.15 billion dollars. BlackRock IBIT, Fidelity FBTC and Grayscale GBTC led the redemptions, though Grayscale's cheaper mini trust took some inflows. Traders should care because persistent institutional outflows remove a key bid and have kept pressure on price even after short-covering bounces.",
           "sentiment": "Bearish",
-          "impact": "Sustained selling pressure and weaker institutional bid",
+          "impact": "Sustained selling pressure and weaker institutional demand near current levels",
           "sources": [
-            "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
-            "https://catapult.trade/data/news/bitcoin-rebounds-6-7-to-45-363-as-etf-outflows-reach-1-06-billion-in-five-days-389265",
-            "https://btc-pulse.com/bitcoin/bitcoin-etf-flows-december-2026/"
+            "https://www.cryptotimes.io/2026/12/18/bitcoin-price-today-btc-drops-below-45k-amid-extreme-fear-in-the-crypto-market/",
+            "https://bykaranteli.com/etf/btc",
+            "https://pluang.com/en/news-feed/harga-bitcoin-tertekan-saat-arus-keluar-etf-berlanjut-dan-jepang-naikkan-suku"
           ]
         },
         {
-          "title": "Bitcoin Reclaims $45K on Tech Rally and Chip Optimism",
-          "summary": "Bitcoin bounced from Wednesday lows near forty-two thousand five hundred dollars back above forty-five thousand, tracking a rebound in technology stocks after reports of US willingness to ease some semiconductor exports to China. Short liquidations and derivatives covering helped fuel the move, though the Fear and Greed Index stayed stuck in extreme fear around eight. Traders should care because this is a relief bounce inside a broader downtrend, with central bank decisions still ahead and no confirmed break of key levels yet.",
-          "sentiment": "Neutral",
-          "impact": "Short-term relief rally, unresolved directional bias",
-          "sources": [
-            "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-            "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
-            "https://cryptoticker.io/en/bitcoin-rally-crypto-news-45500-dollars/"
-          ]
-        },
-        {
-          "title": "Strategy Wallets Move 26,967 BTC Worth $1.18 Billion",
-          "summary": "Wallets labeled to Strategy, the largest corporate Bitcoin holder formerly known as MicroStrategy, transferred roughly twenty-six thousand nine hundred sixty-seven BTC valued at one point one eight billion dollars to new addresses on December sixteenth. On-chain data showed no confirmed deposits to exchanges, pointing to a likely custody or security reshuffle rather than a sale, though it sparked speculation and weighed on the stock. Traders watch these moves closely because any confirmed selling from this stack would add heavy supply overhang in a fragile market.",
-          "sentiment": "Neutral",
-          "impact": "Speculation risk but no confirmed sale pressure",
-          "sources": [
-            "https://crypto-economy.com/wallets-linked-to-strategy-transfer-26967-btc-worth-1-18-billion/",
-            "https://www.cryptotimes.io/2026/12/16/michael-saylors-strategy-moves-nearly-27000-bitcoin-in-large-on-chain-transfer/",
-            "https://www.aicoin.com/en/article/563243"
-          ]
-        },
-        {
-          "title": "Bitcoin Exchange Outflows Hit One-Year High at 46,601 BTC",
-          "summary": "CryptoQuant data showed net Bitcoin withdrawals from centralized exchanges totaling about forty-six thousand six hundred BTC between December ninth and fifteenth, the largest seven-day outflow in a year, with over twenty-one thousand leaving on the fifteenth alone. Futures open interest also dropped sharply to yearly lows. This reduces coins available for immediate sale on exchanges, which can ease downside pressure if the coins are moving to longer-term storage, giving traders a potential accumulation signal amid the selloff.",
-          "sentiment": "Bullish",
-          "impact": "Lower immediate sell-side supply, possible bottoming support",
-          "sources": [
-            "https://catapult.trade/data/news/bitcoin-rebounds-6-7-to-45-363-as-etf-outflows-reach-1-06-billion-in-five-days-389265",
-            "https://blockonomi.com/bitcoin-exchange-outflows-hit-2-1b-as-btc-drops-6-5-in-a-week/",
-            "https://www.techflowpost.com/en-US/newsletter/150131/cryptoquant-46601-55eedc6bde618d7af609"
-          ]
-        },
-        {
-          "title": "Tether USDT Overtakes Ethereum by Market Capitalization",
-          "summary": "Tether's USDT market cap climbed above Ethereum's, reaching around one hundred seventy-one point five billion dollars versus ETH near one hundred sixty-five billion, even as USDT supply itself contracted slightly. The flip was driven mainly by Ethereum's sharp price decline rather than stablecoin expansion. This underscores broad risk-off conditions and weakness in the second-largest crypto, which often leads altcoin performance and can dampen overall market sentiment for traders.",
+          "title": "Bank of Japan Hikes to 1.5 Percent, Highest in 31 Years",
+          "summary": "The Bank of Japan raised its policy rate by 25 basis points to around 1.5 percent in a 7-2 vote, the highest level since 1995, with the change effective December 21. Bitcoin held near 44,800 dollars with little immediate reaction after a prior bounce above 46,000. This matters because higher Japanese rates raise the cost of yen carry trades that have funded risk assets including crypto, adding to global tightening already seen from the Fed and others.",
           "sentiment": "Bearish",
-          "impact": "Highlights ETH and risk-asset weakness",
+          "impact": "Potential further liquidity drain and risk-asset headwind if yen strengthens",
           "sources": [
-            "https://bitkan.com/news/tether-usdt-overtakes-ethereum-as-second-largest-crypto-by-market-cap-even-as-supply-falls-75250",
-            "https://coinmarketcap.com/academy/article/tether-overtakes-ethereum-second-largest-crypto",
-            "https://cryptoslate.com/tether-overtakes-ethereum-as-bloomberg-strategist-warns-bitcoin-could-be-next/"
+            "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+            "https://crypto.news/bank-of-japan-raises-rates-to-1-5-as-bitcoin-slips-below-45000/",
+            "https://cryptoticker.io/en/etf-outflows-japan-rate-hike-bitcoin-price-44800/"
           ]
         },
         {
-          "title": "Coinbase Launches Tokenized BlackRock ETFs on Base",
-          "summary": "Coinbase introduced eleven tokens backed by BlackRock iShares ETFs on its Base network, including exposure to the IBIT Bitcoin ETF, S and P five hundred, gold, and others. Each token is supported by a real ETF share held in custody and can trade around the clock in self-custody wallets for eligible non-US users via DeFi apps. This expands onchain access to traditional assets and Bitcoin ETF exposure, a constructive step for real-world asset adoption that traders should note as a longer-term institutional bridge.",
-          "sentiment": "Bullish",
-          "impact": "Positive for onchain TradFi and Bitcoin accessibility",
+          "title": "Bitcoin Developers Release Revised Waystone Quantum Proposal",
+          "summary": "Bitcoin Core developers including Pieter Wuille published a revised Waystone proposal for post-quantum cryptography, dropping the controversial Tripwire forced-disabling mechanism after community pushback. It introduces a new P2MR address type supporting stronger P-521 signatures, hash-based SHRINCS, or hybrids, while keeping adoption voluntary for now. Quantum fears have weighed heavily on sentiment this month, so progress on defenses is relevant even though this remains an early draft without activation timeline.",
+          "sentiment": "Neutral",
+          "impact": "Could ease some quantum-driven selling if adoption path clarifies, but no immediate protocol change",
           "sources": [
-            "https://unchainedcrypto.com/coinbase-puts-sp-500-gold-and-bitcoin-etf-exposure-on-base-with-tokens-tied-to-11-ishares-etfs/",
-            "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-            "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714"
+            "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+            "https://www.theblock.co/post/bitcoin-developers-publish-revised-waystone-quantum-upgrade-proposal-following-community-pushback",
+            "https://www.tftc.io/waystone-bitcoin-post-quantum-upgrade-wuille-shrincs"
+          ]
+        },
+        {
+          "title": "Bitcoin Stuck Near 45k as Extreme Fear and Liquidations Persist",
+          "summary": "Bitcoin traded around 44,400 to 44,700 dollars on Friday, giving back most of Thursday's rebound toward 46,500 and closing below 45,000 for a third straight day. Fear and Greed stayed in Extreme Fear territory near single digits, while roughly 486 million dollars in crypto positions were liquidated in 24 hours with shorts taking a larger share. Traders care because the market is testing support after a 20-plus percent December drop, with mixed signals from leverage flushes and thin buying.",
+          "sentiment": "Neutral",
+          "impact": "Range-bound pressure until ETF flows or macro clarity resolve the level",
+          "sources": [
+            "https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-struggles-near-45-000-as-traders-brace-for-another-drop",
+            "https://www.cryptotimes.io/2026/12/18/bitcoin-price-today-btc-drops-below-45k-amid-extreme-fear-in-the-crypto-market/",
+            "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
+          ]
+        },
+        {
+          "title": "Four Decade-Dormant Bitcoin Addresses Move Nearly 92 Million",
+          "summary": "Four Bitcoin addresses that had been inactive for more than a decade transferred a combined 2,038 BTC worth about 92 million dollars over roughly eight hours into Thursday night and Friday. The oldest held 500 BTC since 2011; none of the coins went to exchanges and funds moved to new self-custody addresses. This fits a broader wave of long-dormant coins activating amid quantum and security concerns, so watch for any follow-on selling or further consolidation signals.",
+          "sentiment": "Neutral",
+          "impact": "On-chain repositioning without immediate exchange supply pressure",
+          "sources": [
+            "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+            "https://cryptobriefing.com/four-dormant-bitcoin-addresses-move-92-million/",
+            "https://btcwires.com/crypto-news/four-dormant-bitcoin-wallets-92m-btc-moves-explained/"
+          ]
+        },
+        {
+          "title": "Block Agrees to 964 Million Penalty Over Cash App AML Failures",
+          "summary": "Jack Dorsey's Block Inc. entered a deferred prosecution agreement and will pay 964 million dollars in penalties and forfeiture after admitting willful Bank Secrecy Act violations on Cash App from 2019 to 2023. Prosecutors highlighted weak controls that enabled illicit activity, including significant Bitcoin peer-to-peer flows tied to suspended accounts. This is relevant as a major Bitcoin on-ramp and payments firm faces a large regulatory hit, reinforcing AML scrutiny across crypto-linked finance.",
+          "sentiment": "Bearish",
+          "impact": "Negative regulatory signal for crypto payment rails and potential compliance costs",
+          "sources": [
+            "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
+            "https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/",
+            "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures"
           ]
         }
       ]
@@ -86,69 +86,69 @@
       "name": "Macro / Economic",
       "items": [
         {
-          "title": "US Retail Sales Flat in November; Core Spending Firm",
-          "summary": "November retail sales came in unchanged at zero percent month over month, matching forecasts, as a sharp drop in gasoline station sales offset gains elsewhere. The control group, which feeds into GDP, rose a solid zero point seven percent. This shows the US consumer is still hanging in there heading into the holidays, even if headline numbers look soft. Traders should care because resilient spending keeps the Fed biased toward higher rates for longer, supporting the dollar and yields while pressuring risk assets.",
+          "title": "Bank of Japan Hikes Rate to 1.5%, Highest Since 1995",
+          "summary": "The Bank of Japan raised its policy rate by 25 basis points to 1.5 percent on Friday, the third hike of 2026 and the first time it has tightened three times in one year since 1989. The 7-2 vote signals more increases ahead as officials fight inflation pressures from energy and a weak yen. Crypto traders should watch this because further BOJ tightening can strengthen the yen, tighten global liquidity, and pressure risk assets including Bitcoin.",
           "sentiment": "Bearish",
-          "impact": "Supports higher-for-longer rates, headwind for Bitcoin",
+          "impact": "Tighter global liquidity and potential yen strength weigh on risk assets",
           "sources": [
-            "https://www.census.gov/retail/sales.html",
-            "https://www.factiq.com/updates/us-november-2026-retail-sales-flat-at-0-0-as-gas-station-sales-fall-5-3-1989",
-            "https://www.fxstreet.com/news/united-states-retail-sales-virtually-unchanged-at-7487-billion-in-november-202612161336"
+            "https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989",
+            "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
+            "https://www.wsj.com/pro/central-banking/bank-of-japan-raises-rates-to-highest-since-1995-7b52bff1"
           ]
         },
         {
-          "title": "US Dollar Hits 21-Month High Near 106.65",
-          "summary": "The dollar index climbed to its strongest level in about twenty-one months around one hundred six point six five before pulling back slightly toward one hundred six point three. The move reflects bets on further Fed tightening after last week's hike and solidish US data. A strong dollar tightens global financial conditions and often weighs on crypto and other risk assets. Watch for reactions to today's European central bank decisions that could reverse or extend the rally.",
+          "title": "Fed Officials Signal More Rate Hikes Needed in 2027",
+          "summary": "Cleveland Fed President Beth Hammack said Thursday the Fed will need to raise rates a few more times in 2027 to bring inflation back to target. Chicago Fed's Austan Goolsbee warned that AI data-center demand is turning inflation more demand-driven and persistent, while New York Fed's John Williams also backed further tightening. This keeps January hike odds elevated near 80 percent and supports higher-for-longer rates, which typically pressures Bitcoin and other risk assets.",
           "sentiment": "Bearish",
-          "impact": "Strong DXY pressures risk assets including Bitcoin",
+          "impact": "Reinforces higher-for-longer rates and elevated real yields",
           "sources": [
-            "https://www.fxstreet.com/news/united-states-dollar-index-pulls-back-after-reaching-fresh-21-month-highs-202612170236",
-            "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-holds-106-38-as-eur-usd-gbp-usd-wait-on-ecb-and-boe-1653087",
-            "https://tradingeconomics.com/dxy:cur"
+            "https://www.reuters.com/markets/us/feds-hammack-says-a-few-more-rate-hikes-needed-2026-12-17/",
+            "https://www.fxstreet.com/news/united-states-dollar-index-eases-despite-of-expected-further-fed-tightening-next-year-202612180236",
+            "https://www.moneycontrol.com/news/markets/global-markets/fed-s-hammack-says-a-few-more-rate-hikes-needed-in-2027-14106468.html"
           ]
         },
         {
-          "title": "Treasury Yields Climb; 10-Year Near 4.95 Percent",
-          "summary": "The ten-year Treasury yield pushed higher to around four point nine four to four point nine five percent as stocks rebounded and oil rose, reducing haven demand for bonds. Two-year yields also firmed. Higher yields raise discount rates for equities and crypto while signaling sticky rate expectations. This keeps financial conditions tighter and is a near-term drag on Bitcoin until yields stabilize or reverse.",
+          "title": "ECB Raises Rates 25bps as Energy Inflation Persists",
+          "summary": "The European Central Bank hiked its key rates by 25 basis points on Thursday, lifting the deposit rate to 2.75 percent, its third increase of 2026. Staff raised inflation forecasts to 3.1 percent for both 2026 and 2027, citing a lasting energy shock, while leaving the door open to further moves on a meeting-by-meeting basis. Synchronized major-central-bank tightening reduces global liquidity and can dampen appetite for crypto.",
           "sentiment": "Bearish",
-          "impact": "Higher yields tighten conditions, bearish for crypto",
+          "impact": "Adds to synchronized global tightening pressure on risk assets",
           "sources": [
-            "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
-            "https://www.mt.co.kr/en/stock/2026/12/17/2026121715432693752",
-            "https://tradingeconomics.com/united-states/government-bond-yield"
+            "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+            "https://www.reuters.com/markets/europe/view-ecb-raises-rates-third-time-this-year-2026-12-17/",
+            "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
           ]
         },
         {
-          "title": "Fed's Bowman: Inflation Persistent, Policy Not Preset",
-          "summary": "Vice Chair Michelle Bowman said inflation remains elevated and more persistent than expected, with core PCE around three point four percent. She stressed monetary policy is not on a preset course and she will watch whether falling energy prices unwind cost pressures. Bowman also noted some labor market nuances that may overstate strength. Her comments reinforce the hawkish post-hike stance and keep January rate-hike odds elevated, which is unfriendly for risk assets.",
-          "sentiment": "Bearish",
-          "impact": "Hawkish Fed lean supports higher rates, weighs on BTC",
-          "sources": [
-            "https://www.bis.org/speeches/20261217-cross-currents-us-economy-and-outlook-monetary-policy",
-            "https://www.reuters.com/markets/us/feds-bowman-says-closely-watching-inflation-clues-next-rate-move-2026-12-16/",
-            "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams"
-          ]
-        },
-        {
-          "title": "ECB Widely Expected to Hike Deposit Rate to 2.75%",
-          "summary": "The European Central Bank is set to raise its deposit facility rate by twenty-five basis points to two point seven five percent today, the third hike this year, driven by war-related energy inflation still running near double the two percent target. Markets are fully pricing the move; the real focus is Lagarde's guidance on whether more hikes follow in twenty twenty-seven. A delivered hike with hawkish tone could support the euro and temper dollar strength, while dovish surprises might do the opposite. Crypto traders watch the euro-dollar reaction for broader risk sentiment.",
+          "title": "US Jobless Claims Hit Multi-Decade Low; Housing Weakens",
+          "summary": "Initial jobless claims fell to 181,000 last week, matching 2026 lows and levels last seen in the late 1960s, though cyberattacks on state systems may have distorted the drop. At the same time November housing starts sank 7.1 percent to 1.191 million and single-family starts hit a multi-year low. A still-tight labor market supports the Fed's hawkish path while soft housing flags growth cooling, creating mixed but overall rate-supportive signals for markets.",
           "sentiment": "Neutral",
-          "impact": "Priced-in hike; guidance will drive EUR and risk tone",
+          "impact": "Tight labor keeps hike odds high; weak housing caps growth optimism",
           "sources": [
-            "https://www.bloomberg.com/news/articles/2026-12-17/ecb-interest-rates-iran-war-inflation-decision-guide",
-            "https://www.reuters.com/world/ecb-hike-rates-december-17-again-next-quarter-economists-say-2026-12-09/",
-            "https://www.fxstreet.com/news/european-central-bank-set-to-hike-interest-rates-to-275-202612170800"
+            "https://www.reuters.com/business/us-weekly-jobless-claims-back-more-than-57-year-lows-2026-12-17/",
+            "https://abcnews.com/US/wireStory/us-applications-jobless-benefits-fall-181000-matching-2026-139002252",
+            "https://bifu.co/news/detail/u-s-jobless-claims-drop-to-181-000-housing-starts-sag-bitcoin-breaks-46k"
           ]
         },
         {
-          "title": "Bank of England Expected to Raise Rate to 4.25%",
-          "summary": "The Bank of England is likely to hike Bank Rate by twenty-five basis points to four point two five percent today, its second increase in six weeks, even as some growth and inflation data softened. Markets price high odds of the move, though the MPC vote could be close. Soft UK CPI at three point six percent has introduced some doubt. Delivery as expected is largely neutral; any hold or very hawkish guidance would move sterling and global yields, feeding into dollar and crypto volatility.",
-          "sentiment": "Neutral",
-          "impact": "Expected hike; vote and guidance key for GBP and yields",
+          "title": "US 10-Year Yield Nears 5% as Equities Rally",
+          "summary": "The US 10-year Treasury yield climbed toward 4.98-5.00 percent on Thursday and held near those levels Friday after rising for consecutive sessions. Higher oil prices, equity risk-on flows, and Fed hike expectations reduced safe-haven demand for bonds. Rising yields raise discount rates and borrowing costs, which can challenge leveraged risk assets like Bitcoin even when stocks bounce.",
+          "sentiment": "Bearish",
+          "impact": "Higher real yields pressure valuations of risk assets including crypto",
           "sources": [
-            "https://www.reuters.com/world/uk/bank-england-set-raise-rates-even-slowdown-signs-gather-2026-12-17/",
-            "https://www.reuters.com/world/boe-hike-rates-425-december-17-majority-view-flips-hold-2026-12-11/",
-            "https://m.economictimes.com/markets/us-stocks/news/bank-of-england-set-to-raise-interest-rates-again-despite-signs-of-economic-slowdown/articleshow/136809489.cms"
+            "https://tradingeconomics.com/united-states/government-bond-yield/news/610889",
+            "https://www.livemint.com/market/us-treasuries-plunge-as-haven-demand-wanes-and-stocks-climb-11797543024697.html",
+            "https://www.riotimesonline.com/global-economy-briefing-december-18-2026/"
+          ]
+        },
+        {
+          "title": "Import Prices Jump 0.8%; Michigan Sentiment Due Today",
+          "summary": "US import prices rose 0.8 percent in November versus expectations of a 0.4 percent drop, driven by capital goods, computers and semiconductors, with the yearly gain hitting 9.7 percent. The final University of Michigan consumer sentiment reading for December is scheduled for 10 a.m. ET today, with the preliminary at 55.7 and consensus near 55.8; inflation expectations will be closely watched. Hotter import prices feed pipeline inflation concerns while the sentiment print can swing rate and dollar expectations into the weekend.",
+          "sentiment": "Neutral",
+          "impact": "Import-price heat supports hawkish Fed bets; sentiment is a live catalyst",
+          "sources": [
+            "https://www.bls.gov/mxp/",
+            "https://www.ttnews.com/articles/import-prices-rise-november",
+            "https://helious.io/data/michigan-sentiment"
           ]
         }
       ]
@@ -157,69 +157,69 @@
       "name": "Geopolitics / Major News",
       "items": [
         {
-          "title": "Iran claims four Hormuz tankers ablaze; oil jumps 3.6%",
-          "summary": "Iran's Revolutionary Guards say four oil tankers caught fire near the Strait of Hormuz after mines and attacks, and they announced a new phase of control over the waterway. Separate drone hits were reported on tankers near Iraq's Basra. Brent settled up about three point six percent near eighty-six dollars as supply fears returned even though overall Gulf flows have held up. Traders should watch this because energy shocks lift inflation expectations and can flip risk assets risk-off fast.",
+          "title": "Iran Hits Record Eight Oil Tankers in One Day",
+          "summary": "Maritime security sources report Iran struck at least eight oil tankers across the Middle East in a 24-hour period, the highest single-day tally since the US-Israeli war with Iran began in February. Six were carrying crude, with attacks near Basra, Fujairah, and in the Strait of Hormuz as Tehran declares a new phase of traffic control and mines. Traders should care because this reignites supply fears through a key chokepoint, already lifting oil prices for a strong weekly gain and feeding inflation pressure that hits risk assets hard.",
           "sentiment": "Bearish",
-          "impact": "Higher oil and shipping risk premiums pressure risk assets",
+          "impact": "Higher oil and energy volatility pressure risk assets and crypto",
           "sources": [
-            "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/",
-            "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
-            "https://tickerline.io/last-24-hours-geopolitics-december-17-2026/"
+            "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
+            "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+            "https://www.cnbcafrica.com/2026/brent-oil-holds-near-90-as-iranian-tanker-attacks-spread-beyond-strait-of-hormuz"
           ]
         },
         {
-          "title": "Largest Ukraine-Russia POW swap under US envoys",
-          "summary": "Russia and Ukraine swapped about five hundred two prisoners each on Wednesday, bringing the two-day total over two thousand in the war's biggest exchange. Trump envoys Jared Kushner and Steve Witkoff watched in Belarus and discussed holiday truce policing, with more swaps planned before year-end. Trump said Putin wants a deal while Zelensky does not; Zelensky and Macron pushed back. This is the clearest de-escalation signal in months and can ease the geopolitical risk premium on markets.",
-          "sentiment": "Bullish",
-          "impact": "Peace progress reduces war risk premium on risk assets",
+          "title": "Ukraine Strikes Crimean Kerch Bridge Again",
+          "summary": "Ukraine launched another overnight attack on the Kerch Bridge linking Russia to annexed Crimea, suspending road and rail traffic according to the Russian-installed Crimea head. Russia claimed it intercepted 341 drones in a massive wave while reports suggest hits on the remaining railway arch. This matters for traders as it disrupts a critical Russian logistics route, raises retaliation risks, and keeps the Ukraine war as a live geopolitical premium on markets.",
+          "sentiment": "Bearish",
+          "impact": "War escalation risk keeps risk-off bid alive",
           "sources": [
-            "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/",
-            "https://www.bbc.com/news/articles/cwdr18prkzj2o",
-            "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch"
+            "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea",
+            "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+            "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/"
           ]
         },
         {
-          "title": "EU and India sign landmark free trade deal",
-          "summary": "After nearly two decades of talks, India and the European Union signed their free trade agreement in Brussels with Modi and EU leaders present. It covers roughly two billion people and a quarter of global GDP, with deep tariff cuts on most bilateral trade expected to start in twenty twenty-seven after ratification. Officials call it the mother of all deals. For traders this is a rare positive globalization headline that supports trade-sensitive risk appetite.",
-          "sentiment": "Bullish",
-          "impact": "Trade liberalization boost supports global risk sentiment",
-          "sources": [
-            "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece",
-            "https://www.intellinews.com/india-and-eu-sign-free-trade-deal-with-tariff-cuts-expected-by-mid-2027/",
-            "https://tickerline.io/last-24-hours-geopolitics-december-17-2026/"
-          ]
-        },
-        {
-          "title": "Trump-Xi dinner: more chips offered, no trade truce deal",
-          "summary": "Trump and Xi dined for over two hours after the G20 with no announced extension of the US-China trade truce that expires January tenth. Chinese state media said Trump offered more semiconductor exports and cooperation on chips while restating Taiwan policy. Chip stocks reacted positively to the export talk. Markets now face January uncertainty on tariffs even as tech supply-chain relief is possible.",
+          "title": "Eight Nations Meet in Berlin on Shipping Security",
+          "summary": "Foreign ministers from Germany, France, Britain, Italy, Egypt, Pakistan, Saudi Arabia and Turkey gathered in Berlin Friday to seek diplomatic ways to protect vital sea lanes in the Black Sea, Strait of Hormuz and Red Sea. The talks come amid Iranian tanker attacks, Russian grain ship hits and Houthi threats that are driving up energy and food prices. Crypto traders should watch because any de-escalation progress could ease oil spikes and inflation fears, while failure keeps the risk premium elevated.",
           "sentiment": "Neutral",
-          "impact": "Mixed: chip relief vs unresolved tariff deadline risk",
+          "impact": "Diplomacy attempt; unresolved outcome leaves oil risk intact",
           "sources": [
-            "https://argus.yeomniverse.com/en/archive/2026-12-17/",
-            "https://asiatimes.com/2026/12/trump-xi-meal-signals-calm-but-us-china-tensions-havent-gone-away/",
-            "https://tickerline.io/last-24-hours-geopolitics-december-17-2026/"
+            "https://www.al-monitor.com/originals/2026/12/eight-nations-discuss-shipping-security-berlin",
+            "https://english.alarabiya.net/News/world/2026/12/18/eight-nations-meet-in-berlin-for-talks-on-securing-vital-global-shipping-routes",
+            "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261218-930-168172/"
           ]
         },
         {
-          "title": "Israeli shell kills four UN peacekeepers in Syria",
-          "summary": "An Israeli artillery shell struck a UN Disengagement Observer Force position in the Golan Heights area of southern Syria, killing four Nepalese peacekeepers and wounding others. Israel called it inadvertent, ordered an investigation, and helped evacuate wounded. The incident raises fresh Middle East friction just as the UNDOF mandate comes up for renewal. It adds another flashpoint but is not a deliberate major escalation so far.",
+          "title": "Japan Approves Major Defense Overhaul, Eyes Nuclear Subs",
+          "summary": "Japan's cabinet revised its three key security documents Friday, planning a decision by fiscal 2027 on nuclear-powered submarines and a massive defense spend of about 410 billion dollars over five years. North Korea immediately condemned the move as turning Japan into a war state and threatened expanded targeting. This is relevant because it signals accelerating Asia arms race dynamics with China and North Korea that can spill into broader risk sentiment and supply-chain jitters.",
           "sentiment": "Neutral",
-          "impact": "Localized ME tension; limited broad market move unless it widens",
+          "impact": "Longer-term Asia tension premium; limited immediate market move",
           "sources": [
-            "https://www.reuters.com/world/middle-east/israeli-military-strike-kills-two-un-peacekeepers-un-facility-syria-israeli-2026-12-16/",
-            "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
-            "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+            "https://www.reuters.com/business/aerospace-defense/north-korea-says-japan-readying-become-war-state-with-nuclear-powered-subs-2026-12-18/",
+            "https://jen.jiji.com/japan/politics/2026121800983/",
+            "https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut/"
           ]
         },
         {
-          "title": "North Korea fires ballistic missiles into Yellow Sea",
-          "summary": "South Korea reported North Korea launched several short-range ballistic missiles from its west coast into the Yellow Sea on Wednesday, the latest in a recent string of tests. It comes ahead of a Lee-Trump meeting and after Pyongyang talked up its nuclear posture. Launches violate UN resolutions but these were short-range and not an ICBM. Regional risk ticked up without immediate global market shock.",
-          "sentiment": "Neutral",
-          "impact": "Routine peninsula tension; limited spillover unless tests escalate",
+          "title": "Putin Vows Full Ukraine Aims and Military Buildup",
+          "summary": "At a year-end defense meeting, President Putin pledged Russia will achieve all its war aims in Ukraine, claimed major territorial gains this year, and ordered expansion of nuclear forces, new missiles, submarines, bombers plus more AI on the battlefield. He said Russia is ready to repel any aggression while expanding infrastructure near NATO borders. Traders care because it points to a prolonged conflict with no quick peace, sustaining energy and defense spending pressures plus broader geopolitical risk.",
+          "sentiment": "Bearish",
+          "impact": "Signals extended Ukraine war, supporting risk-off tone",
           "sources": [
-            "https://www.reuters.com/world/asia-pacific/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says-2026-12-16/",
-            "https://en.yna.co.kr/view/AEN20261209009151315",
-            "https://asia.nikkei.com/politics/defense/north-korea-fires-ballistic-missiles-for-second-straight-week"
+            "https://www.theguardian.com/world/2026/dec/18/ukraine-war-briefing-russia-ai-battlefield-new-submarines-bombers",
+            "https://timesofindia.indiatimes.com/india/india-international-breaking-news-today-december-18/liveblog/136831797.cms",
+            "https://thedefensepost.com/category/war/"
+          ]
+        },
+        {
+          "title": "Lee-Trump Mar-a-Lago Summit on Nuclear Subs Today",
+          "summary": "South Korean President Lee Jae Myung meets President Trump at Mar-a-Lago Friday to push nuclear-powered submarine development, uranium enrichment rights, wartime OPCON transfer and possible North Korea dialogue. The summit follows recent G20 talks and comes as Japan also eyes nuclear subs, heightening peninsula tensions. Outcome could ease or tighten alliance friction and North Korea risks that feed into Asian market and crypto volatility.",
+          "sentiment": "Neutral",
+          "impact": "Pending talks; alliance and NK developments key for Asia risk",
+          "sources": [
+            "https://en.yna.co.kr/view/AEN20261218000500315",
+            "https://www.reuters.com/world/asia-pacific/south-koreas-lee-hold-summit-with-trump-friday-blue-house-says-2026-12-16/",
+            "https://www.koreatimes.co.kr/southkorea/politics/20261218/lee-to-seek-progress-on-nuclear-sub-opcon-transfer-nk-issues-in-trump-summit"
           ]
         }
       ]
