@@ -1,81 +1,83 @@
 {
-  "generated_at": "2026-12-23T12:06:35+00:00",
+  "generated_at": "2026-12-24T12:04:24+00:00",
   "model": "grok-4.5",
-  "overall_sentiment": "Bearish",
-  "overall_summary": "Crypto stays under pressure from a second day of Bitcoin ETF outflows, a strong dollar, yields above five percent, and markets pricing high odds of a January Fed hike. Geopolitical heat from China, Iran, and the Gulf adds risk-off tone ahead of today's PCE print. Short liquidations and CFTC perpetual-futures progress offer only limited offsets.",
+  "overall_sentiment": "Neutral",
+  "overall_summary": "Bitcoin is caught between supportive crypto flows and a clearly hawkish macro backdrop. ETF inflows, the US-China trade truce extension, and fresh exchange access help sentiment, but hotter PCE, firm hike odds, a strong dollar, and a treasury dump keep the tone cautious into the large options expiry. Net effect is mixed with no clean directional edge yet.",
   "key_points": [
-    "Bitcoin ETF outflows extend into second day",
-    "Markets price ~83% odds of January Fed hike",
-    "Strong dollar and 10-year yield above 5% weigh",
-    "PCE inflation data due with elevated event risk",
-    "CFTC advances crypto perpetual futures rules"
+    "Hotter PCE lifts January rate-hike odds",
+    "Spot Bitcoin ETFs flip to net inflows",
+    "US-China trade truce extended six months",
+    "Bitmax dumps 551 BTC treasury at a loss",
+    "Dollar firm near 106; yields stay elevated"
   ],
   "categories": [
     {
       "name": "Crypto / Bitcoin",
       "items": [
         {
-          "title": "Bitcoin Rallies to $49K on Anthropic Quantum Notes",
-          "summary": "Bitcoin jumped as much as seven to ten percent, briefly clearing forty-nine thousand dollars, after Anthropic published a batch of Claude-generated cryptography research notes on GitHub. The notes reviewed a proposed Bitcoin wallet upgrade for quantum resistance and also highlighted Zcash cryptography, easing recent quantum-computing fears that had weighed on the market. Short covering amplified the move, though price later pared back toward forty-seven thousand. Traders should care because quantum FUD had been a major overhang, and this AI-lab validation provided a clear short-term sentiment catalyst into thin holiday liquidity.",
-          "sentiment": "Bullish",
-          "impact": "Short-term relief rally and short squeeze risk higher",
-          "sources": [
-            "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-anthropic-research-quantum-055708069.html",
-            "https://www.coindesk.com/markets",
-            "https://coinpedia.org/news/why-is-bitcoin-price-up-today-btc-jumps-5-as-short-sellers-lose-198-million/"
-          ]
-        },
-        {
-          "title": "US Bitcoin ETFs See Second Day of Outflows",
-          "summary": "US spot Bitcoin ETFs recorded a net outflow of roughly seventy-seven million dollars on December twenty-second, following more than two hundred sixteen million the prior session. BlackRock's IBIT saw a small inflow while other funds including Bitwise led the redemptions. This continues a broader December outflow trend even as price rebounded overnight. Traders should watch flows closely because persistent institutional selling can cap upside and signal lingering risk-off positioning ahead of year-end and the PCE print.",
-          "sentiment": "Bearish",
-          "impact": "Ongoing institutional selling pressure on BTC",
-          "sources": [
-            "https://cryptonews.mobile/bitcoin-etf-flows",
-            "https://defillama.com/etfs",
-            "https://bykaranteli.com/etf/btc"
-          ]
-        },
-        {
-          "title": "Hundreds of Millions in Shorts Liquidated",
-          "summary": "The sharp Bitcoin rebound triggered roughly two hundred to four hundred million dollars in short liquidations across crypto markets within hours, with Bitcoin shorts making up the bulk. Open interest and funding reflected the squeeze as leveraged bears were forced out. This mechanical buying helped extend the bounce from the Anthropic news. For traders, large liquidation cascades often create overshoots and can set up either continuation or sharp mean-reversion once the forced flows end.",
-          "sentiment": "Bullish",
-          "impact": "Forced covering adds upside fuel short-term",
-          "sources": [
-            "https://coinpedia.org/news/why-is-bitcoin-price-up-today-btc-jumps-5-as-short-sellers-lose-198-million/",
-            "https://coinstats.app/news/2706e9583d9e575dba784acf2b2b9fa81a3b2773518f5a7c63900f0bbbf8ee0d_Bitcoin-Holds-Above-47000-After-405-Million-Short-Squeeze/",
-            "https://catapult.trade/data/news/btcusd-bitcoin-surges-past-49-000-as-anthropic-offers-hope-against-quantum-threa-c7bf71"
-          ]
-        },
-        {
-          "title": "$10.6 Billion Crypto Options Expire Christmas Day",
-          "summary": "About ten point six billion dollars in Bitcoin and Ether options are set to expire on Deribit on December twenty-fifth, representing a large share of open interest. Bitcoin positioning shows heavy put hedges down at forty-five, forty and thirty-five thousand while many high-strike calls from earlier in the year look set to expire worthless. Max pain sits well above spot near sixty thousand. Traders need to know this because the large expiry into holiday-thinned books can drive pinning, volatility spikes, or post-expiry positioning resets.",
+          "title": "Bitcoin braces for $9B Christmas options expiry",
+          "summary": "About nine billion dollars in Bitcoin options, mostly on Deribit, expire on Christmas Day into holiday-thin liquidity while Wall Street is closed. Puts are stacked at lower strikes around forty to thirty-five thousand, and dealers hedging could amplify swings either way. Traders should care because reduced participation means even modest flows can move price sharply right after the bounce.",
           "sentiment": "Neutral",
-          "impact": "Potential volatility and pinning around expiry",
+          "impact": "Heightened short-term volatility risk into and through expiry",
           "sources": [
-            "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-            "https://www.tokenpost.com/news/investing/80952"
+            "https://www.bloomberg.com/news/articles/2026-12-23/battered-bitcoin-braces-for-9-billion-christmas-options-expiry",
+            "https://www.altcoinbuzz.io/bitcoin-holds-45k-etf-outflows-pce-data",
+            "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/"
           ]
         },
         {
-          "title": "China Draft Expands Mining Ban to Rig Production",
-          "summary": "China's National Development and Reform Commission released a draft notice redefining crypto mining to include manufacturing, import, sale, storage, repair of mining rigs, plus pool operations and mining software. Comments are open until January twenty-first twenty twenty-seven. China already banned mining years ago yet still holds meaningful hashrate, and Chinese firms dominate hardware supply. This matters for miners and network security because tighter hardware rules could further squeeze remaining domestic activity and global rig supply chains.",
-          "sentiment": "Bearish",
-          "impact": "Potential further hashrate and hardware supply pressure",
-          "sources": [
-            "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
-            "https://www.bitcoininsider.org/article/china-ndrc-proposes-crypto-mining-ban-cover-mining-rig-production-mining-pools-comment-january-21"
-          ]
-        },
-        {
-          "title": "CFTC Chair Advances Crypto Perpetual Futures Rules",
-          "summary": "CFTC Chairman Michael Selig directed staff to develop regulations for crypto perpetual futures and tokenized collateral using existing authority, aiming to bring more of that business onshore to regulated US exchanges. This builds on earlier Bitcoin perpetual approvals and prediction-market rule work. No new legislation is required for the effort. Traders should care because clearer US rules for high-volume perps could improve liquidity, reduce offshore risk, and support institutional participation over time.",
+          "title": "Spot Bitcoin ETFs flip to $19.8M net inflow",
+          "summary": "US spot Bitcoin ETFs recorded a net nineteen point eight million dollars in inflows on December twenty-three, ending a multi-day outflow streak. BlackRock’s IBIT led with nearly fifty-nine million in, while Grayscale’s GBTC continued to bleed. It is a small print after heavy December redemptions, but the direction change matters for whether institutions re-engage before year-end.",
           "sentiment": "Bullish",
-          "impact": "Positive for US market structure and onshoring",
+          "impact": "Eases selling pressure and supports near-term bid",
           "sources": [
-            "https://cryptobriefing.com/cftc-clear-rules-crypto-perpetual-futures/",
-            "https://www.tokenpost.com/news/regulation/80889",
-            "https://www.gate.com/news/detail/gate-crypto-daily-market-report-dec-23-2026-26439998"
+            "https://www.tokenpost.com/news/investing/81715",
+            "https://ninjatools.io/tools/bitcoin-etf-flows",
+            "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/"
+          ]
+        },
+        {
+          "title": "US-China trade truce extended, Bitcoin rises",
+          "summary": "The United States and China extended their trade truce by six months to July ten twenty twenty-seven, calming tariff fears. Bitcoin climbed above forty-seven thousand and tracked gains in Asian equities and chip stocks. Traders should watch this macro relief because it reduces one source of risk-off pressure heading into the holiday period.",
+          "sentiment": "Bullish",
+          "impact": "Supportive risk-on tone for BTC and broader markets",
+          "sources": [
+            "https://www.morningstar.com/news/dow-jones/20261224565/bitcoin-rises-above-47000-ahead-of-holiday-trading",
+            "https://crypto-economy.com/bitcoin-asian-stocks-us-china-trade-truce/",
+            "https://www.lcx.com/en/cryptonews/bitcoin-asian-stocks-find-christmas-cheer-in-us-china-trade-truce"
+          ]
+        },
+        {
+          "title": "Sberbank opens Bitcoin and Ether trading",
+          "summary": "Russia’s largest bank Sberbank has opened Bitcoin and Ethereum buy-and-sell for all clients through its Android app and web banking, after more than forty thousand wallet applications. Non-qualified investors face annual limits and external transfers come later in twenty twenty-seven. This is real retail on-ramp scale in a major market and signals regulated access expanding even under sanctions.",
+          "sentiment": "Bullish",
+          "impact": "Positive adoption signal, potential incremental demand",
+          "sources": [
+            "https://cryptobriefing.com/sberbank-launches-crypto-trading-app/",
+            "https://www.cropty.io/wallets/bitcoin-wallet/news/sberbank-opens-bitcoin-ether-trading-to-all-clients",
+            "https://finance.biggo.com/news/0e1bf2eb-a440-48b8-9e77-74176f5b1d6f"
+          ]
+        },
+        {
+          "title": "Bitmax dumps entire 551 BTC treasury at half cost",
+          "summary": "South Korea’s largest listed corporate Bitcoin holder Bitmax sold all roughly five hundred fifty-one Bitcoin for Tether, locking in about a fifty percent loss on its purchase cost. The company cited price weakness, quantum and AI security worries, and tighter US policy. Corporate treasuries turning into sellers after two years of accumulation is a clear sentiment negative for the institutional narrative.",
+          "sentiment": "Bearish",
+          "impact": "Adds to corporate selling pressure and weakens treasury narrative",
+          "sources": [
+            "https://99bitcoins.com/news/bitmax-sells-551-5-btc-treasury-loss/",
+            "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all",
+            "https://www.morningstar.com/news/dow-jones/20261224565/bitcoin-rises-above-47000-ahead-of-holiday-trading"
+          ]
+        },
+        {
+          "title": "Whale pulls $87M BTC off OKX despite paper losses",
+          "summary": "A large wallet withdrew another several hundred Bitcoin from OKX, bringing five-day withdrawals to about eighty-seven million dollars and two-month totals near sixty-eight hundred coins. It sits on substantial unrealized losses at current prices yet keeps moving coins into self-custody. Off-exchange accumulation by big holders often reduces immediate sellable supply even in a weak market.",
+          "sentiment": "Neutral",
+          "impact": "Mildly supportive of supply dynamics if accumulation continues",
+          "sources": [
+            "https://crypto.news/bitcoin-whale-87m-okx-withdrawals-128m-loss/",
+            "https://www.ainvest.com/news/a-bitcoin-whales-128-million-paper-loss-rests-on-a-withdrawal-price-2612/",
+            "https://stalkchain.com/news/bitmax-south-korea-sells-all-551-btc-stock-surges-30-percent"
           ]
         }
       ]
@@ -84,69 +86,65 @@
       "name": "Macro / Economic",
       "items": [
         {
-          "title": "PCE Inflation and Final Q3 GDP Due Today",
-          "summary": "The Bureau of Economic Analysis releases November personal income and outlays, including the Fed's preferred core PCE inflation gauge, alongside the third estimate of third-quarter GDP, all at 8:30 AM Eastern. Economists expect headline PCE around 0.1 percent month-over-month and 3.7 percent year-over-year, with core at 0.2 percent monthly and possibly 3.3 to 3.4 percent annually, while GDP is seen holding near the prior 4.3 percent annualized pace. Durable goods orders are also out at the same time. This is the last major US data print of 2026 in thin holiday trading, and it will heavily influence January Fed hike odds already sitting near 83 percent. Traders should watch closely because a hotter core reading would cement more tightening into 2027 and pressure risk assets, while a cooler one could spark a relief bounce.",
+          "title": "Hotter Core PCE Hits 3.4%, Lifts January Hike Odds",
+          "summary": "November core PCE inflation rose to 3.4 percent year over year, the highest since late 2023 and above the 3.3 percent expectation, while headline PCE came in at 3.8 percent. Monthly core was 0.2 percent. This is the Fed's preferred gauge and the last major inflation reading before the late-January meeting. Traders should care because it pushed January 25-basis-point hike odds to around 85 percent, pointing to tighter policy ahead.",
+          "sentiment": "Bearish",
+          "impact": "Supports higher-for-longer rates, pressure on risk assets and Bitcoin",
+          "sources": [
+            "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
+            "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+            "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+          ]
+        },
+        {
+          "title": "Q3 GDP Confirmed Strong at 4.3 Percent Annualized",
+          "summary": "The third estimate of third-quarter GDP held at a robust 4.3 percent annualized pace, matching prior readings and well above the second-quarter slowdown. Personal spending remained resilient even as some other components mixed. Crypto traders should note this underscores an economy still running hot enough to keep the Fed focused on inflation rather than cuts.",
+          "sentiment": "Bearish",
+          "impact": "Reinforces case for further rate hikes into 2027",
+          "sources": [
+            "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
+            "https://helious.io/calendar/2026-12"
+          ]
+        },
+        {
+          "title": "US and China Extend Trade Truce by Six Months",
+          "summary": "The US and China agreed to push their trade truce out to July 10 2027, keeping tariffs lower and rare-earth flows open for now. Treasury Secretary Bessent called it a way to avoid disruption while talks continue. This risk-on development eased some geopolitical premium just as markets head into the holiday, offering a counterweight to the hawkish data.",
+          "sentiment": "Bullish",
+          "impact": "Supports risk appetite and could limit dollar and yield upside short-term",
+          "sources": [
+            "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061",
+            "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+            "https://www.morningstar.com/news/dow-jones/20261224996/treasury-yields-fall-eurozone-yields-steady-after-us-china-trade-truce"
+          ]
+        },
+        {
+          "title": "Treasury Yields Ease Slightly but Stay Near 5 Percent",
+          "summary": "The 10-year Treasury yield slipped about 1.5 basis points to around 5.01 percent on Christmas Eve, with the 2-year near 4.85 percent, after rising on the hot PCE. Thin holiday trading and the China truce helped the mild pullback. Elevated yields still signal restrictive conditions that crypto traders watch closely for liquidity and discount-rate effects.",
           "sentiment": "Neutral",
-          "impact": "High volatility catalyst for rates, dollar, stocks and Bitcoin depending on surprise",
+          "impact": "High yields remain a headwind; small dip offers limited relief",
           "sources": [
-            "https://helious.io/calendar",
-            "https://www.reuters.com/world/africa/dollar-steadies-near-21-month-high-us-inflation-test-looms-2026-12-23/",
-            "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+            "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+            "https://www.morningstar.com/news/dow-jones/20261224996/treasury-yields-fall-eurozone-yields-steady-after-us-china-trade-truce"
           ]
         },
         {
-          "title": "Dollar Steadies Near 21-Month High Ahead of PCE",
-          "summary": "The US dollar index held near 106.1 to 106.3, close to its highest level since March 2025, in holiday-thinned trading as investors await the November PCE report. The greenback is up roughly 8 percent year-to-date and on track for its strongest quarter since late 2024, supported by rate-hike expectations, solid growth and safe-haven flows. Markets price an over 80 percent chance of a 25-basis-point Fed increase in late January. A hotter inflation print could extend the rally and tighten financial conditions further, while a soft one might prompt profit-taking. Crypto traders care because a stronger dollar and higher US yields typically weigh on Bitcoin and other risk assets.",
+          "title": "Jobless Claims Hold at Multi-Decade Lows Near 181K",
+          "summary": "Initial jobless claims stayed unchanged at 181,000 for the latest week, well below the 190,000 forecast and near 57-year lows, with the four-week average also soft. Continuing claims dropped further. A still-tight labor market gives the Fed little reason to pause its hiking path, which matters for rate expectations heading into January.",
           "sentiment": "Bearish",
-          "impact": "Supports higher yields and tighter liquidity that often pressure crypto",
+          "impact": "Hawkish labor signal keeps pressure on for tighter policy",
           "sources": [
-            "https://www.reuters.com/world/africa/dollar-steadies-near-21-month-high-us-inflation-test-looms-2026-12-23/",
-            "https://finance.yahoo.com/markets/currencies/articles/dollar-steadies-near-21-month-014351486.html",
-            "https://www.fxstreet.com/news/forex-today-us-dollar-gathers-strength-as-pce-inflation-data-takes-centre-stage-202612230649"
+            "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/",
+            "https://www.fxstreet.com/news/us-initial-jobless-claims-were-unchanged-at-181k-last-week-202612231352"
           ]
         },
         {
-          "title": "US 10-Year Yield Holds Above 5% Before Inflation Data",
-          "summary": "Treasury yields were little changed with the 10-year note around 5.02 percent, near a two-week high, and the 2-year near 4.85 percent as markets waited on PCE. Elevated yields reflect expectations the Fed will keep tightening into 2027 after already hiking to a 4.00-4.25 percent funds range earlier this month. Consumer confidence weakness provided some offset but energy prices and growth resilience kept the curve firm. Higher real rates raise discount rates on risk assets and increase the opportunity cost of holding non-yielding crypto. Watch for the data reaction as any upside surprise in core PCE would likely push yields higher still.",
+          "title": "Dollar Index Holds Near 106 as Hike Bets Stay Firm",
+          "summary": "The DXY traded around 106.2 to 106.3, slightly softer on the day after PCE-driven gains, still near multi-month highs on resilient growth and rate expectations. Holiday-thinned volumes and the trade truce capped further strength. A firm dollar typically weighs on crypto via tighter global liquidity and risk sentiment.",
           "sentiment": "Bearish",
-          "impact": "Elevated yields tighten financial conditions and typically weigh on Bitcoin",
+          "impact": "Strong dollar remains a drag on Bitcoin and risk assets",
           "sources": [
-            "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-            "https://www.reuters.com/world/africa/dollar-steadies-near-21-month-high-us-inflation-test-looms-2026-12-23/",
-            "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data"
-          ]
-        },
-        {
-          "title": "Consumer Confidence Plunges 10 Points to 92.2",
-          "summary": "The Conference Board's December consumer confidence index tumbled to 92.2 from a revised 102.4 in November, far below the roughly 102 expected, wiping out most of the post-midterm bounce. Both present situation and expectations indexes fell sharply, with the labor market differential narrowing and the expectations gauge dropping below the 80 level often flagged for recession risk. Economists linked the drop to stock-market losses, higher-rate signals from the Fed, sticky inflation and softer job perceptions after November's weak payrolls. Falling gas prices offered only limited relief. Weaker confidence can signal slower future spending, which matters for growth forecasts and risk appetite heading into the new year.",
-          "sentiment": "Bearish",
-          "impact": "Raises downside risks to consumption and growth, potentially dampening risk assets",
-          "sources": [
-            "https://www.reuters.com/markets/wealth/us-consumer-confidence-falls-december-amid-stock-market-selloff-2026-12-22/",
-            "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
-            "https://www.axios.com/2026/12/22/consumer-confidence-index-independents"
-          ]
-        },
-        {
-          "title": "BOJ Minutes Show Board Backing Further Rate Hikes",
-          "summary": "Minutes from the Bank of Japan's October meeting revealed broad agreement on the need to keep raising rates, with some members calling for a relatively swift move toward neutral levels after underlying inflation hit the 2 percent target. The BOJ later hiked to 1.5 percent in December, its third increase of 2026 and the highest policy rate since 1995. Officials flagged upside inflation risks from a weak yen and AI-related demand while noting financial conditions remain accommodative. This reinforces a global theme of tighter policy outside the US. For traders it supports a firmer yen and reduces the relative attractiveness of dollar funding trades that can spill into broader risk markets.",
-          "sentiment": "Neutral",
-          "impact": "Supports yen strength and global higher-for-longer rates narrative",
-          "sources": [
-            "https://www.reuters.com/markets/us/boj-board-agreed-keep-hiking-rates-october-minutes-show-2026-12-23/",
-            "https://tradingeconomics.com/japan/interest-rate/news/611937",
-            "https://jen.jiji.com/business/economy/2026122300538/"
-          ]
-        },
-        {
-          "title": "Markets Price ~83% Odds of January Fed Rate Hike",
-          "summary": "Fed funds futures continue to imply roughly an 82 to 85 percent probability of a 25-basis-point increase at the January 26-27 FOMC meeting, taking the target range to 4.25-4.50 percent, with additional tightening still priced for later in 2027. This follows the December hike to 4.00-4.25 percent and hawkish projections. Today's PCE print is viewed as the final major 2026 inflation signal that could lock in or modestly adjust those odds. Strong growth and sticky core inflation have kept the path higher. Crypto markets remain sensitive because confirmed additional hikes extend the higher-for-longer regime that has historically constrained liquidity and valuations for Bitcoin.",
-          "sentiment": "Bearish",
-          "impact": "Sustains restrictive policy expectations that limit risk-asset upside",
-          "sources": [
-            "https://www.reuters.com/world/africa/dollar-steadies-near-21-month-high-us-inflation-test-looms-2026-12-23/",
-            "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-            "https://www.fxstreet.com/news/forex-today-us-dollar-gathers-strength-as-pce-inflation-data-takes-centre-stage-202612230649"
+            "https://www.fxstreet.com/news/united-states-dollar-index-declines-to-near-10600-despite-rising-fed-hike-bets-202612240246",
+            "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
           ]
         }
       ]
@@ -155,69 +153,69 @@
       "name": "Geopolitics / Major News",
       "items": [
         {
-          "title": "China Weighs Rare Earth Export Ban Over US Chip Bill",
-          "summary": "Beijing is considering broader rare earth export curbs, possibly including an outright ban, plus controls on foreign chipmaking gear that uses Chinese minerals, in retaliation for Congress’s sweeping AI chip export bill. Trump has not committed to signing and warned it could spark a serious trade war and hit chip stocks. Traders should care because rare earths underpin magnets, defense, EVs, wind, and advanced semis—any crunch would hit tech, AI, and global supply chains and could drive broad risk-off pressure, including crypto.",
-          "sentiment": "Bearish",
-          "impact": "Trade-war and supply-chain shock risk for tech and risk assets",
-          "sources": [
-            "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
-            "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
-            "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
-          ]
-        },
-        {
-          "title": "Trump: No Immediate Iran Strikes After Eisenkot Meeting",
-          "summary": "After his first face-to-face with Israel’s new Prime Minister Gadi Eisenkot at Mar-a-Lago, President Trump said there is no immediate plan for fresh joint military action against Iran, while warning Tehran must “behave” or face a decision later. Oil dropped more than two percent as the war-risk premium eased, though tanker attacks and blockade enforcement continue. For traders this is a short-term de-escalation signal that can support risk assets and ease inflation fears via softer energy prices, even if the underlying Iran conflict remains unresolved.",
+          "title": "US and China Extend Trade Truce Six Months to July 2027",
+          "summary": "The United States and China have agreed to extend their trade truce by six months until July 10, 2027, keeping tariffs lower and holding off on some rare-earth and export controls. Treasury Secretary Scott Bessent said it avoids unnecessary economic disruption while both sides work on critical industries. Markets welcomed the news with Asian and European shares climbing, and it reduces near-term tariff shock risk for global supply chains that crypto and risk assets often track. Traders should care because it lowers the chance of a fresh trade war spike right into the new year.",
           "sentiment": "Bullish",
-          "impact": "Lower oil risk premium supports risk-on and crypto sentiment",
+          "impact": "Supports risk-on sentiment and equities via reduced tariff uncertainty",
           "sources": [
-            "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/",
-            "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-            "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+            "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
+            "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061",
+            "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
           ]
         },
         {
-          "title": "Russia Pounds Ukraine Hours Before Christmas Ceasefire",
-          "summary": "Russia launched heavy ballistic missile and drone barrages on Kyiv, Zaporizhzhia and other cities, killing at least around ten to fourteen people and hitting energy and residential targets just hours before the first US-brokered 48-hour Christmas truce. Zelenskyy condemned the timing as pure evil while Russia claimed strikes on military-industrial and infrastructure sites. This keeps European energy and security risk elevated and undercuts hopes that holiday pauses could build diplomatic momentum—relevant for broader risk sentiment and any sanctions or aid flows that affect global liquidity.",
-          "sentiment": "Bearish",
-          "impact": "Sustains geopolitical risk premium into holiday thin markets",
-          "sources": [
-            "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/",
-            "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-            "https://www.rferl.org/a/russia-ballistic-missile-attack-ukraine-christmas-ceasefire/33926273.html"
-          ]
-        },
-        {
-          "title": "Gulf Tanker Attacks and Houthi Strikes Lift Oil Risk",
-          "summary": "Iran-linked and Houthi activity hit shipping and energy sites: claims of multiple tankers ablaze or mined near the Strait of Hormuz and off the UAE and Iraq, plus Houthi claims of strikes on Saudi ports and Aramco-related facilities. Brent had jumped over three percent on Tuesday on those fears before Trump’s Iran comments reversed some of the move. Crypto and risk traders watch this closely because any lasting disruption to Hormuz flows quickly feeds inflation, higher rates expectations, and risk-off across equities and digital assets.",
-          "sentiment": "Bearish",
-          "impact": "Oil supply shock risk keeps energy volatility elevated",
-          "sources": [
-            "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/",
-            "https://www.reuters.com/world/middle-east/most-gulf-bourses-ease-shipping-risks-regional-tensions-weigh-2026-12-23/",
-            "https://www.nationthailand.com/news/world/40074950"
-          ]
-        },
-        {
-          "title": "Iran Vows Revenge After Iraq Strike Kills Iranians",
-          "summary": "Iran promised painful revenge after a US-linked drone strike in southern Iraq killed three Iranians and an Iraqi militant linked to Kataib Hezbollah. Tehran blamed Washington for terrorism and a sovereignty violation; Iraq opened an inquiry and condemned the attack. Combined with ongoing Gulf shipping incidents, this raises the chance of tit-for-tat escalation that could again spike oil and hit risk appetite even after Trump’s “no immediate plan” comments.",
-          "sentiment": "Bearish",
-          "impact": "Heightens Middle East escalation and oil volatility risk",
-          "sources": [
-            "https://globetv.app/news/world-news-24-hours-december-23-2026",
-            "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418",
-            "https://www.reuters.com/world/middle-east/most-gulf-bourses-ease-shipping-risks-regional-tensions-weigh-2026-12-23/"
-          ]
-        },
-        {
-          "title": "Congress Passes AI Chip Curbs; Trump Hesitates on Signing",
-          "summary": "The US House and Senate unanimously passed the Export Controls Modernization package restricting advanced AI chips and pressuring allies on equipment sales to China, sending it to Trump. He has said “we’ll see,” warning it could drive chip stocks down substantially and risk a larger trade war, while China has already threatened countermeasures. This is pure macro catalyst for semis, AI names, and risk assets—uncertainty over the signature and Beijing’s response will keep volatility high into year-end.",
+          "title": "Russia-Ukraine Christmas Ceasefire Starts After Deadly Barrage",
+          "summary": "A US-brokered 48-hour Christmas ceasefire between Russia and Ukraine took effect after Russia launched heavy missile and drone strikes that killed at least 17 people hours earlier. Both sides have pledged to hold fire through Christmas Day, with further short pauses planned for New Year and Orthodox Christmas, though each is already accusing the other of violations. Zelenskyy is pushing to extend the quiet into a longer pause. For traders this matters because any durable de-escalation in Europe’s biggest war can ease safe-haven flows and support risk assets, but the pre-truce attack and fragile history keep the outlook uncertain.",
           "sentiment": "Neutral",
-          "impact": "Binary trade-war catalyst hanging on Trump’s decision",
+          "impact": "Temporary risk reduction if it holds; quick reversal possible on violations",
           "sources": [
-            "https://www.ft.com/world",
-            "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
-            "https://unbiasedheadlines.com/archive/2026/12"
+            "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
+            "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+            "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
+          ]
+        },
+        {
+          "title": "Trump Signals No Immediate Iran Strikes After Eisenkot Talks",
+          "summary": "After meeting new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, President Trump said the US has no immediate plan for further military action against Iran, describing Tehran as weakened economically and militarily. Oil prices dropped more than three percent on the comments even as shipping risks persist. The pair discussed Iran’s weapons programs and regional issues. Crypto and risk traders should watch this closely because lower immediate war-escalation odds and softer oil reduce inflation pressure and geopolitical risk premiums that often weigh on Bitcoin and equities.",
+          "sentiment": "Bullish",
+          "impact": "Eases energy and war-risk premium, supportive for risk assets",
+          "sources": [
+            "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran",
+            "https://www.politico.com/news/2026/12/22/eisenkot-israel-trump-iran-01225707",
+            "https://gulfnews.com/business/energy/oil-prices-slide-despite-gulf-tensions-what-uae-residents-need-to-know-today-dec-24-2026-1.500794794"
+          ]
+        },
+        {
+          "title": "Drone Attacks Hit Multiple Oil Tankers Near Basra and Gulf",
+          "summary": "Three oil tankers were struck by drones in Iraqi waters south of Basra, with additional incidents reported around the Gulf and claims of vessels hitting mines near the Strait of Hormuz. Iraq said exports continued in some accounts while others reported disruptions, and no major casualties were noted. These attacks come amid the broader Iran conflict and US naval presence. Energy traders and crypto desks care because repeated hits on tankers keep a supply-risk premium in oil and can spill into broader risk-off moves if shipping insurance costs or flows deteriorate further.",
+          "sentiment": "Bearish",
+          "impact": "Sustains oil supply uncertainty and geopolitical risk premium",
+          "sources": [
+            "https://www.reuters.com/business/energy/two-oil-tankers-attacked-off-iraqs-basra-port-2026-12-23/",
+            "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+            "https://en.irna.ir/news/86357858/More-tankers-catch-fire-after-striking-sea-mines-in-Strait-of"
+          ]
+        },
+        {
+          "title": "Houthis Claim Strikes on Saudi Energy Sites; Saudis Intercept",
+          "summary": "Yemen’s Houthis claimed attacks on Saudi energy infrastructure including a Riyadh power station and refinery, the Yanbu refinery, and a gas plant in the Eastern Province. The Saudi-led coalition reported intercepting a ballistic missile and several drones with no injuries from debris. Cross-border fighting has intensified as part of the wider regional conflict. This keeps pressure on one of the world’s top oil producers and shipping routes, so any confirmed damage or escalation could quickly lift energy prices and hit risk appetite.",
+          "sentiment": "Bearish",
+          "impact": "Raises threat to Saudi oil infrastructure and regional energy flows",
+          "sources": [
+            "https://www.reuters.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-2026-12-24/",
+            "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+            "https://english.alarabiya.net/News/middle-east/2026/12/24/saudi-air-defenses-intercept-houthi-ballistic-missile-four-drones"
+          ]
+        },
+        {
+          "title": "Oil Retreats on De-escalation Signals Despite Persistent Gulf Attacks",
+          "summary": "Brent crude fell roughly three and a half percent to around ninety dollars a barrel after Trump’s no-immediate-strike comments outweighed fresh tanker incidents and Houthi claims. Flows through Hormuz remain constrained compared with pre-war levels even as some workarounds keep volumes moving. Thin holiday trading amplified the move. For a crypto trader this is key because softer oil can ease inflation fears and support broader risk assets, but the underlying Hormuz and Iran risks mean the calm could reverse fast on any major hit or policy shift.",
+          "sentiment": "Neutral",
+          "impact": "Short-term relief for risk assets via lower oil; structural supply risks remain",
+          "sources": [
+            "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+            "https://www.cnbctv18.com/market/commodities/crude-oil-prices-brent-wti-us-iran-war-hormuz-shipping-attacks-west-asia-trump-israel-eissenkot-tanker-supply-20059907.htm",
+            "https://www.channelnewsasia.com/business/oil-steadies-trump-eases-iran-fears-amid-tanker-attacks-6735236"
           ]
         }
       ]
