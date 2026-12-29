@@ -1,82 +1,82 @@
 {
-  "generated_at": "2026-12-28T12:05:11+00:00",
+  "generated_at": "2026-12-29T12:03:49+00:00",
   "model": "grok-4.5",
   "overall_sentiment": "Bearish",
-  "overall_summary": "Crypto faces a heavy bearish tape as geopolitics and hawkish macro collide. Mt. Gox supply risk, a stronger dollar, and elevated yields keep pressure on Bitcoin near recent lows. Holiday liquidity is thin, so risk stays skewed to the downside until catalysts clear.",
+  "overall_summary": "Crypto faces a risk-off tone as rising yields, a strong dollar, and fresh geopolitical strikes outweigh solid Bitcoin ETF inflows. MicroStrategy pausing buys removes a steady bid while Mt. Gox wallet moves keep distribution risk in view. Traders stay cautious ahead of FOMC minutes with macro pressure still dominant.",
   "key_points": [
-    "Mt. Gox unlocks large BTC supply overhang",
-    "Geopolitical shocks hit risk assets hard",
-    "Markets price January Fed hike odds high",
-    "Dollar and yields climb, pressuring crypto",
-    "Thin holiday week leaves downside open"
+    "ETF inflows strong at $449M over three days",
+    "Yields climb toward 5.1% after weak auction",
+    "Dollar holds near 21-month highs",
+    "Strategy pauses Bitcoin purchases for buybacks",
+    "Geopolitical strikes and Hormuz tensions lift risk-off"
   ],
   "categories": [
     {
       "name": "Crypto / Bitcoin",
       "items": [
         {
-          "title": "Mt. Gox Moves $1.66B BTC After Six-Month Pause",
-          "summary": "Wallets tied to the defunct Mt. Gox exchange transferred about 34,358 bitcoin, worth roughly 1.66 billion dollars, to fresh unmarked addresses early Monday. It is the first major move since June, and the coins were split into several large lots with no confirmed exchange deposits yet. Traders should care because past Mt. Gox activity has sometimes preceded creditor distributions or selling overhang that can pressure spot prices in thin holiday liquidity.",
-          "sentiment": "Bearish",
-          "impact": "Potential supply overhang and short-term selling fear",
+          "title": "Bitcoin ETFs Log $449M Inflows Over Three Days",
+          "summary": "US spot Bitcoin ETFs pulled in about 148 million dollars on Monday, extending a three-session streak to roughly 449 million dollars. BlackRock's IBIT and Fidelity's FBTC led the buying. Traders should care because fresh institutional demand is returning after heavy December outflows and provides real spot support near current levels even as the year ends in net red for the products.",
+          "sentiment": "Bullish",
+          "impact": "Supports price floor and recovery attempts toward 50k",
           "sources": [
-            "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-            "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
-            "https://99bitcoins.com/news/bitcoin-btc/mt-gox-34358-btc-moved-creditors/"
+            "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day",
+            "https://crypto.news/bitcoin-etfs-draw-449-3m-in-three-days-as-fidelity-recovers-10b-milestone/",
+            "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/"
           ]
         },
         {
-          "title": "US Strikes Cuba; Bitcoin Slides Below $48K",
-          "summary": "President Trump announced a precision US strike on a Havana military facility and naval shipyard tied to drone and missile programs, calling it successful and warning of more force if Cuba retaliates. Bitcoin quickly fell as low as about 47,600 to 47,700 dollars before a partial bounce, with gold also softer. Traders should watch because fresh geopolitical risk hit thin year-end markets and triggered long liquidations across crypto.",
-          "sentiment": "Bearish",
-          "impact": "Risk-off shock and amplified downside volatility",
-          "sources": [
-            "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
-            "https://www.bloomberg.com/news/articles/2026-12-28/bitcoin-btc-50-000-china-chip-curbs-dent-appetite-cryptocurrency",
-            "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
-          ]
-        },
-        {
-          "title": "Trump Lets China AI Chip Curbs Become Law",
-          "summary": "Trump said he will allow the Export Controls Modernization Act tightening US AI chip exports and tracking to China to take effect without his signature, reversing an earlier sign signal. Asian tech shares slipped and Bitcoin lost the 50,000 level, trading near the mid-to-high 48,000s in early Monday action. Traders should care because weaker chip and risk appetite often spills straight into Bitcoin and other high-beta crypto.",
-          "sentiment": "Bearish",
-          "impact": "Broader risk-asset pressure weighing on BTC",
-          "sources": [
-            "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
-            "https://www.bloomberg.com/news/articles/2026-12-28/bitcoin-btc-50-000-china-chip-curbs-dent-appetite-cryptocurrency",
-            "https://catapult.trade/data/news/bitcoin-slips-to-48-5k-as-christmas-rally-loses-steam-again-b2bd56"
-          ]
-        },
-        {
-          "title": "Bitcoin Mining Difficulty Heads for First Annual Drop",
-          "summary": "Sunday’s adjustment cut mining difficulty by about 5.94 percent to roughly 126.67 trillion, leaving it about 14.6 percent below the start of 2026. With no further retarget expected before year-end, 2026 is set to be the first calendar year of net difficulty decline since Bitcoin launched. Traders should note this as clear evidence of miner stress after a rough price year, while surviving hash gets a modest per-unit revenue lift.",
+          "title": "BTC Drops to 47.6k Then Rebounds After US Cuba Strike",
+          "summary": "Bitcoin slid as low as about 47,650 dollars early Monday after President Trump announced a US military strike on Cuban military targets in Havana, amplifying risk-off selling already underway. It has since reclaimed most losses and traded near 49,000 dollars. Hundreds of millions in leveraged positions were liquidated. Traders should watch because geopolitical shocks can trigger fast liquidations and test key supports in thin year-end liquidity.",
           "sentiment": "Neutral",
-          "impact": "Miner capitulation signal; mild relief for remaining operators",
+          "impact": "Event-driven volatility faded; levels around 48-50k remain key",
+          "sources": [
+            "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+            "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
+            "https://www.cryptotimes.io/2026/12/29/bitcoin-price-today-btc-reclaims-49k-after-trumps-cuba-attack-futures-bets-hit-14-month-high/"
+          ]
+        },
+        {
+          "title": "Mt. Gox Wallets Move 34,358 BTC Worth 1.66 Billion",
+          "summary": "Wallets linked to the defunct Mt. Gox exchange transferred about 34,358 Bitcoin, valued at roughly 1.66 billion dollars, to new unlabeled addresses late Sunday into Monday. It was the first major movement since June and leaves very little in the previously tracked wallets if the coins left estate control. No sale or creditor payout has been confirmed yet. Traders care because large dormant supply moving can create overhang fears even without immediate dumps.",
+          "sentiment": "Neutral",
+          "impact": "Potential selling pressure risk if coins reach exchanges",
+          "sources": [
+            "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+            "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+            "https://unchainedcrypto.com/1-66-billion-bitcoin-transfer-tied-to-mt-gox-shows-no-sign-of-a-sale-so-far/"
+          ]
+        },
+        {
+          "title": "Strategy Pauses Bitcoin Buys for Preferred Stock Buybacks",
+          "summary": "Strategy, the largest corporate Bitcoin holder, bought zero BTC in the week of December 21 to 27, ending an eight-week purchasing streak. It raised 300 million dollars selling stock and spent 242.6 million on STRC preferred share buybacks while holding its stack steady at 855,000 Bitcoin. This matters because the biggest public treasury buyer stepping back removes a consistent bid and raises questions about near-term corporate demand.",
+          "sentiment": "Bearish",
+          "impact": "Removes a steady institutional buyer at a sensitive price level",
+          "sources": [
+            "https://unchainedcrypto.com/strategy-ends-eight-week-bitcoin-buying-streak-puts-242-6-million-into-strc-buybacks/",
+            "https://news.bitcoin.com/finance/strategy-skips-bitcoin-buys-spends-242-6m-on-strc-buyback/",
+            "https://btctimes.com/strategy-repurchases-243-million-of-strc-as-holdings-stay-at-855-000-bitcoin"
+          ]
+        },
+        {
+          "title": "Bitcoin Mining Difficulty Posts First Annual Drop Ever",
+          "summary": "Bitcoin mining difficulty fell 5.94 percent on Sunday to 126.67 trillion, locking in the first calendar-year decline since the network launched in 2009. It now sits about 14.6 percent below the end-2025 level after multiple cuts this year amid lower hashrate. Surviving miners get relief on rewards difficulty, but the drop signals ongoing pressure from weak prices and costs. Traders should note it as a structural signal of miner stress that can precede capitulation or later supply dynamics.",
+          "sentiment": "Neutral",
+          "impact": "Eases miner economics short-term; reflects hashrate retreat",
           "sources": [
             "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
-            "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880"
+            "https://bitcoinlive.org/2026/12/bitcoin-faces-first-annual-mining-difficulty-drop-since-2009/",
+            "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/"
           ]
         },
         {
-          "title": "BTC ETFs Edge Positive Christmas Week, Still Face Outflow Year",
-          "summary": "US spot Bitcoin ETFs posted about 282 million dollars of inflows on Christmas Eve and finished the short holiday week roughly 7.4 million dollars positive, the first Christmas-week net gain since launch. Year-to-date outflows still sit near 7.5 billion dollars, putting the products on track for their first annual net outflow year. Traders should care because institutional flow remains the key demand gauge as markets reopen for the final sessions of 2026.",
+          "title": "Bitcoin Futures Open Interest Hits 14-Month High",
+          "summary": "Bitcoin futures open interest climbed to about 539,000 BTC, its highest reading since October 2025 according to Glassnode. Funding remains modest, meaning large positions are being held without expensive premiums. Combined with price sitting near realized price and extreme fear readings, the market is loaded for a sizable move either way. Traders need to size risk carefully because elevated leverage amplifies breakouts or breakdowns from current ranges.",
           "sentiment": "Neutral",
-          "impact": "Tiny weekly support vs still-weak annual demand backdrop",
+          "impact": "Heightens volatility risk around key levels into year-end",
           "sources": [
-            "https://www.tradingview.com/news/the_block:7d6759f26094b:0-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcash-s-fund-takes-the-crown/",
-            "https://catapult.trade/data/news/u-s-spot-bitcoin-etfs-post-7-4-million-weekly-inflow-first-christmas-week-gain-s-75a390",
-            "https://maxbit.cc/news/bitcoin-etfs-first-positive-christmas-week-7-4-million"
-          ]
-        },
-        {
-          "title": "Long Liquidations Spike as Christmas Rally Unwinds",
-          "summary": "Bitcoin gave back the push above 50,000 dollars and traded near 48,000 to 48,500 after the weekend high, with crypto liquidations running into the low-to-mid hundreds of millions of dollars over 24 hours and longs taking the bulk of the pain. Fear and Greed sat in extreme fear around 13 amid thin holiday books. Traders should watch whether the flush clears leverage for a bounce or simply opens the door to another leg lower if macro headlines keep hitting.",
-          "sentiment": "Neutral",
-          "impact": "Leverage washout; direction depends on follow-through selling",
-          "sources": [
-            "https://catapult.trade/data/news/bitcoin-slips-to-48-5k-as-christmas-rally-loses-steam-again-b2bd56",
-            "https://www.thecoinrepublic.com/2026/12/28/why-is-bitcoin-price-down-today-after-weekend-rally/",
-            "https://cryptonews.mobile/"
+            "https://www.cryptotimes.io/2026/12/29/bitcoin-price-today-btc-reclaims-49k-after-trumps-cuba-attack-futures-bets-hit-14-month-high/",
+            "https://catapult.trade/data/news/bitcoin-futures-open-interest-hits-14-month-high-as-traders-brace-for-a-big-pric-cbba1f"
           ]
         }
       ]
@@ -85,69 +85,67 @@
       "name": "Macro / Economic",
       "items": [
         {
-          "title": "Sticky core PCE hits 3.4%, highest in three years",
-          "summary": "The Fed's preferred inflation gauge showed core PCE rising to 3.4 percent year over year in November, the highest in three years, while headline PCE held at 3.8 percent. Monthly core rose 0.2 percent. This data, released just before the holiday, has traders locking in high odds of further rate hikes because underlying price pressures are not cooling as hoped. Crypto traders should care because persistent inflation means tighter policy for longer, which usually pressures risk assets including Bitcoin through higher real yields and a stronger dollar.",
+          "title": "10-Year Yields Climb Toward 5.1%, Year-End Above 5%",
+          "summary": "The US 10-year Treasury yield pushed toward 5.1 percent Tuesday, its highest in weeks, and looks set to close 2026 above 5 percent for the first time since 2001. Drivers include sticky inflation, expectations of further Fed hikes, heavy Treasury supply, and some risk-on moves lifting oil. Crypto traders should care because higher long-term yields raise the opportunity cost of holding non-yielding assets like Bitcoin and tighten financial conditions overall.",
           "sentiment": "Bearish",
-          "impact": "Supports higher-for-longer rates, weighing on BTC and risk assets",
+          "impact": "Higher yields pressure risk assets and crypto valuations",
           "sources": [
-            "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
-            "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-            "https://www.reuters.com/markets/stocks/traders-bet-further-fed-rate-hikes-2027-2026-12-23/"
+            "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+            "https://tradingeconomics.com/united-states/government-bond-yield/news/613167",
+            "https://www.wsj.com/finance/jgbs-decline-amid-mild-risk-on-sentiment-3a9e0f32"
           ]
         },
         {
-          "title": "Markets price 85% odds of January Fed rate hike",
-          "summary": "After the December quarter-point hike to a 4.00 to 4.25 percent range and the hot PCE print, futures now price roughly 85 percent chance of another hike at the late-January meeting, with more tightening expected in 2027. The December FOMC minutes drop Wednesday and will be scanned for any pushback or appetite for faster moves. For a crypto trader this matters because each additional hike or hawkish signal tightens financial conditions and historically correlates with softer Bitcoin prices in the near term.",
+          "title": "Dollar Index Holds Near 21-Month Highs on Hike Bets",
+          "summary": "The US Dollar Index hovered near 106.50, close to multi-month peaks, supported by over 80 percent odds of a January Fed rate hike and safe-haven flows from geopolitical tensions. Persistent core inflation readings have cemented the hawkish backdrop after the December hike to 4.00-4.25 percent. A strong dollar typically weighs on Bitcoin and other risk assets priced in dollars, so traders need to watch for any breakout or reversal ahead of the minutes.",
           "sentiment": "Bearish",
-          "impact": "Hawkish Fed path keeps pressure on risk assets and crypto",
+          "impact": "Strong DXY headwind for crypto and commodities",
           "sources": [
-            "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
-            "https://www.reuters.com/markets/stocks/traders-bet-further-fed-rate-hikes-2027-2026-12-23/",
-            "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+            "https://www.fxstreet.com/news/us-dollar-index-dxy-hovers-around-10650-near-21-month-top-as-bulls-await-fomc-minutes-202612290802",
+            "https://www.cnbc.com/2026/12/29/dollar-price-today-euro-federal-reserve.html",
+            "https://tradingeconomics.com/united-states/currency/news/613011"
           ]
         },
         {
-          "title": "US dollar climbs near 106.4 on hike bets and Cuba strike",
-          "summary": "The dollar index is trading around 106.3 to 106.4, up on the day and near recent highs, supported by firm rate-hike expectations plus safe-haven flows after the reported US precision strike on Cuba. A strong greenback makes dollar-priced assets more expensive for foreign buyers and often coincides with capital flowing out of risk markets. Bitcoin traders watch DXY closely because sustained dollar strength has been a headwind for crypto rallies.",
-          "sentiment": "Bearish",
-          "impact": "Strong DXY typically negative for Bitcoin and commodities",
-          "sources": [
-            "https://tradingeconomics.com/united-states/currency",
-            "https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand",
-            "https://fxnx.com/en/analysis/dxy"
-          ]
-        },
-        {
-          "title": "10-year Treasury yield holds near 5 percent",
-          "summary": "The benchmark 10-year yield is hovering just above 5 percent, slightly softer as traders return from the holiday but still on pace for its biggest annual rise in years. Elevated yields raise the discount rate on future cash flows and make non-yielding assets less attractive. Crypto desks should note that real yields remaining high keep a lid on speculative risk appetite until the Fed path softens.",
-          "sentiment": "Bearish",
-          "impact": "High yields compete with risk assets and support dollar strength",
-          "sources": [
-            "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
-            "https://tradingeconomics.com/united-states/government-bond-yield",
-            "https://www.wsj.com/market-data/quotes/bond/BX/TMUBMUSD10Y"
-          ]
-        },
-        {
-          "title": "FOMC minutes due Wednesday in thin holiday week",
-          "summary": "With little major data until jobless claims on Thursday, the December FOMC minutes on Wednesday become the main event. Markets will parse the discussion around the unanimous hike and the hawkish dots that pointed to more 2027 increases. In low-liquidity year-end trading any surprise tone can move yields, the dollar, and crypto more than usual, so position sizing matters.",
+          "title": "Markets Brace for FOMC Minutes Release Wednesday",
+          "summary": "The minutes from the Federal Reserve's December 8-9 meeting drop Wednesday at 2 p.m. Eastern. That session delivered a unanimous quarter-point hike to 4.00-4.25 percent and a hawkish dot plot pointing to more tightening in 2027. Traders will parse any debate on the pace of future hikes or inflation risks; a more hawkish tone could lift yields and the dollar further while a softer read might ease pressure on risk assets.",
           "sentiment": "Neutral",
-          "impact": "Potential volatility catalyst for rates, dollar, and BTC",
+          "impact": "Key catalyst for rates, dollar, and risk sentiment",
           "sources": [
-            "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
-            "https://www.tokenpost.com/news/investing/82907",
-            "https://www.metatradingclub.com/sunday-setup-dec-28-2026-fomc-minutes-last-week-of-2026/"
+            "https://prime-terminal.com/news/2026/12/fed-minutes-december-2026",
+            "https://www.bitrue.com/blog/december-fomc-minutes-bitcoin-impact",
+            "https://helious.io/calendar"
           ]
         },
         {
-          "title": "Light US data and Treasury auctions today",
-          "summary": "Monday brings the advance goods trade balance and wholesale inventories for November plus Dallas Fed manufacturing, alongside large 2-year and 5-year note auctions. None are top-tier like CPI or NFP, but in a holiday-thinned market they can still nudge the dollar and yields. Crypto traders should treat the session as low-conviction until the minutes later in the week.",
-          "sentiment": "Neutral",
-          "impact": "Limited direct move expected; watch for auction demand signals",
+          "title": "Weak Treasury Auction Demand Lifts Yields Further",
+          "summary": "Monday's 2-year and 5-year note auctions saw soft bid-to-cover ratios and tails, with stop-out yields higher than expected, totaling 139 billion dollars. Today's 7-year note auction of 44 billion is the next test of demand amid heavy supply. Poor auction results reinforce the rise in yields and signal investor caution on US debt, which can spill into higher borrowing costs across markets and keep pressure on equities and crypto.",
+          "sentiment": "Bearish",
+          "impact": "Soft demand sustains upward pressure on yields",
           "sources": [
-            "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
-            "https://us.econoday.com/byevent?fid=671241",
-            "https://xoomar.com/markets/calendar"
+            "https://econotimes.com/U-S-Treasury-Plans-44-Billion-Seven-Year-Note-Auction-1790388",
+            "https://global.newspim.com/news/view/20261229000027",
+            "https://helious.io/auctions"
+          ]
+        },
+        {
+          "title": "US Housing Price Data Due Today Amid High Rates",
+          "summary": "S&P Case-Shiller home price indices and the FHFA House Price Index for October are scheduled for release this morning, with Case-Shiller 20-city year-over-year growth expected to slow to around 2.4 percent from 2.6 percent. Elevated mortgage rates near 7 percent have already crushed sales volumes to multi-year lows. Soft housing prints would underscore the drag from high rates on the consumer and economy, potentially feeding into Fed calculations, though they rarely move markets dramatically on their own.",
+          "sentiment": "Neutral",
+          "impact": "Soft data may highlight rate-sensitive sector weakness",
+          "sources": [
+            "https://helious.io/calendar",
+            "https://www.xtb.com/cy/market-analysis/news-and-research/economic-calendar-us-housing-market-data-in-focus-29-12-2026",
+            "https://admiralmarkets.com/analytics/traders-blog/us-home-prices-case-shiller-29-december-2026"
+          ]
+        },
+        {
+          "title": "Fed Independence Holds as Political Pressure Continues",
+          "summary": "A Reuters analysis notes the Federal Reserve has largely won its battle for operational independence after resisting White House calls for easier policy, even under Chair Kevin Warsh, and delivering a unanimous December hike. Midterm results further limited scope for new political appointees. This credibility has helped drive the dollar's strong 2026 performance, but ongoing criticism from the administration keeps some uncertainty alive for the path of rates into 2027.",
+          "sentiment": "Neutral",
+          "impact": "Supports dollar strength but adds political noise",
+          "sources": [
+            "https://www.reuters.com/commentary/reuters-open-interest/fed-wins-war-independence-brickbats-keep-coming-mike-dolan-2026-12-29/"
           ]
         }
       ]
@@ -156,69 +154,65 @@
       "name": "Geopolitics / Major News",
       "items": [
         {
-          "title": "US Airstrikes Hit Cuban Military Sites in Havana",
-          "summary": "President Trump confirmed US F-35 precision strikes destroyed a military facility and naval shipyard in Havana's port early Monday, saying they eliminated Cuba's offensive drone and missile program that could threaten America. Cuba called it illegal aggression, with Russia and others condemning the move and warning of wider fallout. This is a major new flashpoint ninety miles from Florida on top of existing wars, and traders should care because it drove a brief oil spike and risk-off pressure that hit crypto and equities on fresh geopolitical uncertainty and retaliation fears.",
+          "title": "US Launches Precision Strikes on Havana Military Sites",
+          "summary": "President Trump ordered F-35 strikes dropping dozens of precision bombs on a Havana naval shipyard and military facility early Monday, saying it destroyed Cuba's alleged offensive drone and missile program that threatened the US homeland. Cuba cut diplomatic ties, expelled US personnel, called it a sovereignty violation, and reported one injury. Global condemnation poured in from China, Russia, Brazil, Europe and others; the UN Security Council holds an emergency meeting today. Traders should watch for wider escalation risk, flight cancellations, and any follow-on action that could spike volatility in risk assets.",
           "sentiment": "Bearish",
-          "impact": "Risk-off volatility across equities, crypto, and commodities",
+          "impact": "Elevates geopolitical risk premium and short-term risk-off pressure",
           "sources": [
-            "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
-            "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
-            "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
+            "https://www.reuters.com/world/americas/us-strikes-cuba-what-we-know-so-far-2026-12-28/",
+            "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026",
+            "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
           ]
         },
         {
-          "title": "Israel Kills Hezbollah Chief of Staff Near Beirut",
-          "summary": "An Israeli airstrike killed Hezbollah's military chief of staff Mohammad Ali Sharaf, also known as Bilal Abu Issa, at a hideout south of Beirut, the group's first major leadership loss under Israel's new government. Israel then launched further strikes on Hezbollah sites in eastern Lebanon's Bekaa Valley after evacuation warnings. This escalates Middle East fighting amid the broader Iran conflict, so traders should watch for higher oil risk premiums and broader caution in risk assets if Hezbollah or Iran-backed groups respond.",
+          "title": "Hormuz Tanker Hits and Iran Rejects US Talks",
+          "summary": "Multiple tankers were struck by projectiles or mines near the Strait of Hormuz, and US forces destroyed a suspected Iranian mine-laying sea drone. Iran ruled out direct talks with Washington unless sanctions are lifted and the US naval blockade ends. Oil prices rose about one percent, with Brent pushing above ninety-one dollars amid the supply fears. This keeps a live energy shock premium in markets that can pressure risk assets including crypto through higher inflation and growth worries.",
           "sentiment": "Bearish",
-          "impact": "Elevated energy prices and Middle East risk premium",
+          "impact": "Sustains oil risk premium and broader risk-off pressure",
           "sources": [
-            "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
-            "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/",
-            "https://globetv.app/news/world-news-24-hours-december-28-2026"
+            "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/",
+            "https://www.energyconnects.com/news/oil/2026/december/oil-advances-as-ship-strikes-drag-on-with-diplomacy-in-deadlock/"
           ]
         },
         {
-          "title": "Trump Lets AI Chip Export Bill Advance Without Signing",
-          "summary": "President Trump said he will not sign the Export Controls Modernization Act tightening AI chip sales to China, calling it unnecessary and damaging to relations, but will allow it to become law. He referred to Taiwan as part of China in posts and private messages warning the bill could make a Chinese attack on Taiwan inevitable, prompting Taipei to reject the remarks. Semiconductor supply chains and US-China tech tensions are central here, so crypto and tech-heavy risk assets face pressure from potential retaliation or further Taiwan friction.",
+          "title": "Russian Strikes Kill Dozens Ahead of New Year Ukraine Truce",
+          "summary": "Russian attacks killed several people and caused blackouts in Kyiv and other areas just days before a planned US-brokered New Year holiday truce. Zelensky warned intelligence points to a massive missile barrage, possibly around seventy missiles, aimed at energy infrastructure to undermine the pause. Both sides accused each other of thousands of violations in the prior Christmas truce. Persistent war intensity keeps European energy and security risks elevated for global markets.",
           "sentiment": "Bearish",
-          "impact": "Pressure on tech stocks and higher Taiwan/China geopolitical risk",
+          "impact": "Maintains war premium and energy infrastructure risk",
+          "sources": [
+            "https://apnews.com/article/russia-ukraine-war-strikes-blackouts",
+            "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/"
+          ]
+        },
+        {
+          "title": "Putin Admits Russian Missile Entered Finnish Airspace",
+          "summary": "In a rare move, Vladimir Putin acknowledged a Russian Kh-101 cruise missile crossed into Finland last week due to a technical malfunction and apologized in a call with Finland's president. Finnish jets had shot it down; Putin also confirmed a brief Russian plane airspace violation. He pledged an investigation to prevent repeats. This highlights NATO-Russia friction but the admission may slightly ease immediate escalation fears.",
+          "sentiment": "Neutral",
+          "impact": "Flags NATO border risks without immediate fresh catalyst",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+            "https://www.reuters.com/business/aerospace-defense/presidents-finland-ukraine-discuss-russian-cruise-missile-incident-2026-12-28/",
+            "https://apnews.com/article/russia-finland-putin-missile-0a3806f570d0c4b0e739ba77d751c082"
+          ]
+        },
+        {
+          "title": "Trump Lets Strict China AI Chip Export Bill Become Law",
+          "summary": "President Trump said he will neither sign nor veto the Export Controls Modernization Act, allowing tighter restrictions on advanced AI chips and equipment to China to take effect around January first. The bill requires tracking, limits licenses, and pressures allies. Beijing has warned of countermeasures. This deepens US-China tech decoupling and could hit semiconductor supply chains and related risk sentiment.",
+          "sentiment": "Bearish",
+          "impact": "Raises tech trade tensions and supply-chain uncertainty",
           "sources": [
             "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
-            "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
-            "https://www.bbc.com/news/articles/cr4ggw79p2qvo"
+            "https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill"
           ]
         },
         {
-          "title": "Russia Resumes Strikes as Lavrov Rejects Permanent Truce",
-          "summary": "Russian attacks after the Christmas ceasefire killed at least a dozen people across Ukraine and caused blackouts in Kyiv, while Ukraine claimed its first strikes on Russian territory using only domestically produced ballistic missiles. Foreign Minister Lavrov said Moscow will not accept a permanent ceasefire without a settlement recognizing military and territorial realities. The war grinds on with more holiday truces planned, so European energy security and defense spending stay in focus without a clear near-term de-escalation catalyst for markets.",
+          "title": "Gaza Death Toll Hits 75,000 Amid Fragile Ceasefire",
+          "summary": "Gaza's Health Ministry said the Palestinian death toll from the Israel-Hamas war reached seventy-five thousand, excluding indirect deaths from cold, hunger or disease. Over eighteen hundred have died since the October twenty twenty-five ceasefire, with continued Israeli operations under the new government. The milestone keeps Middle East instability in focus even without a fresh major offensive. Traders note lingering regional risk that can spill into oil and broader sentiment.",
           "sentiment": "Neutral",
-          "impact": "Ongoing European security and energy uncertainty without fresh directional shock",
+          "impact": "Sustains background Middle East risk without new shock",
           "sources": [
-            "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ballistic-missile-truce-b3108967.html",
-            "https://globetv.app/news/world-news-24-hours-december-28-2026",
-            "https://world-geopolitics.com/news/archive/2026-12-28/"
-          ]
-        },
-        {
-          "title": "Hormuz Tanker Attacks Meet US Push for Iran Talks",
-          "summary": "Tankers were hit by projectiles and mines near the Strait of Hormuz over the weekend, with Iran claiming vessels caught fire while trying unauthorized channels. At the same time a US proposal for direct talks led by Vice President Vance is circulating, though Tehran insists on sanctions relief and lifting the naval blockade first. Oil hovered near ninety dollars Brent with mixed moves, so the net effect for risk assets is wait-and-see as supply disruption fears battle de-escalation hopes.",
-          "sentiment": "Neutral",
-          "impact": "Choppy oil prices with limited broad market direction until Iran responds",
-          "sources": [
-            "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/",
-            "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/",
-            "https://www.energyconnects.com/news/oil/2026/december/oil-steadies-as-vessel-attacks-and-mideast-tensions-set-the-tone/"
-          ]
-        },
-        {
-          "title": "Student-Backed Candidate Wins Serbia Presidency Landslide",
-          "summary": "Chemistry professor Radomir Saičić, backed by Serbia's student movement, declared victory with over eighty percent in preliminary results after the main ruling party boycotted. The win follows the movement's earlier parliamentary gains and comes amid EU integration hopes. It is a notable European political shift that could smooth Balkan stability and accession talks, though it carries little immediate punch for global risk assets or crypto compared with the bigger military headlines.",
-          "sentiment": "Neutral",
-          "impact": "Mild support for regional European political stability outlook",
-          "sources": [
-            "https://globetv.app/news/world-news-24-hours-december-28-2026",
-            "https://www.sharpe.ai/news/geopolitics",
-            "https://earlybulletin.com/"
+            "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+            "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
           ]
         }
       ]
