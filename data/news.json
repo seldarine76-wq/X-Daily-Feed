@@ -1,80 +1,78 @@
 {
-  "generated_at": "2026-12-31T12:04:29+00:00",
+  "generated_at": "2027-01-01T12:05:13+00:00",
   "model": "grok-4.5",
-  "overall_sentiment": "Neutral",
-  "overall_summary": "Bitcoin is holding firm near fifty-one thousand on ETF inflows, exchange withdrawals, and a short squeeze, but the broader tape is mixed. Hawkish Fed signals, rising yields, a strong dollar, and fresh Middle East oil risks are capping risk appetite. Crypto internals look constructive while macro and geopolitics keep the next move uncertain.",
+  "overall_sentiment": "Bearish",
+  "overall_summary": "Crypto faces a clearly risk-off session as Iran strike fears and an oil spike drive liquidations and keep Bitcoin under pressure below fifty thousand. Hawkish Fed signals, rising yields, a strong dollar, and fresh tariffs add macro headwinds that outweigh limited bright spots like quantum-upgrade progress and easier New York stablecoin rules. Until geopolitical tension eases, the forward tone for Bitcoin stays defensive.",
   "key_points": [
-    "BTC firm on ETFs, withdrawals, short squeeze",
-    "Hawkish Fed and yields above 5.1% weigh",
-    "Oil and Iran-Hormuz risks lift safe-haven pressure",
-    "Strong dollar remains a headwind for crypto",
-    "Privacy coins outperform; TAO hack contained"
+    "Iran strike fears and oil spike fuel risk-off",
+    "Hawkish Fed, 5.21% yields, strong dollar weigh",
+    "Bitcoin pressured below $50K after liquidations",
+    "Quantum upgrade and NY stablecoin easing help little",
+    "Tariffs and inflation concerns add further drag"
   ],
   "categories": [
     {
       "name": "Crypto / Bitcoin",
       "items": [
         {
-          "title": "Bitcoin Tops $51K on Waystone Quantum Deal, Short Squeeze",
-          "summary": "Bitcoin jumped as much as about six to seven percent and briefly cleared fifty-one thousand six hundred dollars on the final day of twenty twenty-six. The move followed Bitcoin developer Matt Corallo's compromise on the Waystone post-quantum upgrade, which now allows standalone use of the existing secp two five six k one curve and narrows the gap with the rival Hashstone proposal. Roughly three hundred fifty million dollars or more in Bitcoin shorts were liquidated, with shorts making up over eighty percent of the day's Bitcoin liquidations, amplifying the rally even as hawkish Fed minutes pointed to further rate hikes. Traders should care because this eases quantum-security FUD that weighed on the market, forced short covering added fuel, and price briefly cleared a noted resistance zone—though holding above fifty-one thousand remains the key test.",
-          "sentiment": "Bullish",
-          "impact": "Near-term upside and short-covering fuel if $51K holds",
+          "title": "Bitcoin Drops Below $50K on Iran Fears and Long Liquidations",
+          "summary": "Bitcoin opened 2027 under pressure, sliding roughly 3 to 4 percent to the low 49,000s after reports that President Trump is weighing possible strikes on Iran. Oil prices jumped, the 10-year Treasury yield closed 2026 near 5.21 percent, and more than 90 million dollars in Bitcoin long futures were liquidated. Traders should care because holiday-thin liquidity plus leverage turned geopolitical risk-off into a sharp flush, with extreme fear readings leaving the market vulnerable to further downside or a sharp bounce if tensions ease.",
+          "sentiment": "Bearish",
+          "impact": "Near-term downside pressure and elevated volatility for BTC and risk assets",
           "sources": [
-            "https://www.bloomberg.com/news/articles/2026-12-31/bitcoin-reclaims-50-000-on-signs-of-consensus-on-new-security",
-            "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
-            "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+            "https://crypto.news/why-bitcoin-price-down-today-january-1/",
+            "https://www.borsatek.com/en/bitcoin-50-bin-dolarin-altina-geriledi/",
+            "https://structurelens.com/column/2027-01-01"
           ]
         },
         {
-          "title": "Spot Bitcoin ETFs Post $53M Inflows on Dec 30",
-          "summary": "US spot Bitcoin ETFs recorded roughly fifty-three million dollars in net inflows on the penultimate trading day of the year, led by Fidelity's FBTC with about fifty-six point seven million. BlackRock's IBIT saw modest outflows while other funds were mixed to flat. The products remain on track for their first calendar year of net outflows since the twenty twenty-four launch, with about seven point three billion dollars withdrawn year-to-date, though December outflows slowed sharply from November's record. Traders should watch this because even small positive flows after heavy selling can signal stabilizing institutional demand heading into the new year and the final session.",
+          "title": "Bitcoin Devs Advance Quantum-Resistant Upgrade Consensus",
+          "summary": "Bitcoin developers revised the Waystone post-quantum proposal to optionally allow existing signatures, narrowing gaps with rival designs, with formal drafts targeted by end of January. The progress sparked a brief rally above 51,000 dollars on December 31 that later faded. Traders should watch because clearing quantum FUD removes a major overhang that weighed on price in December and could support a more durable recovery if consensus solidifies.",
           "sentiment": "Bullish",
-          "impact": "Supports price stability and possible year-end flow continuation",
+          "impact": "Reduces long-term security overhang and supports positive sentiment",
           "sources": [
-            "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026",
-            "https://crypto-economy.com/bitcoin-etf-flows/",
-            "https://www.tftc.io/bitcoin-etf-flows"
+            "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/",
+            "https://cryptobriefing.com/bitcoin-developers-quantum-safe-upgrade-consensus/"
           ]
         },
         {
-          "title": "NSA Flags Elliptic Curves for Urgent Post-Quantum Migration",
-          "summary": "The NSA and four other US agencies issued a follow-up joint notice urging faster migration to post-quantum cryptography and prioritizing several algorithm classes. These include prime-field elliptic curves other than P-three eighty-four or P-five twenty-one, a category that covers Bitcoin's secp two five six k one used for ECDSA and Schnorr signatures. The agencies stressed increased urgency without declaring an immediate widespread break, building on earlier December warnings tied to AI research findings. Traders should care because it keeps quantum and cryptography risk in the headlines, even as Bitcoin developers advance Waystone, and any fresh FUD can still move price or accelerate upgrade timelines.",
+          "title": "New York Eases Stablecoin Listings Under GENIUS Act",
+          "summary": "The New York DFS adopted stablecoin rules aligned with the federal GENIUS Act, effective January 18, and updated listing guidance so licensed firms can self-certify compliant payment stablecoins. Existing issuers receive a one-year transition. This matters because it lowers friction for stablecoin issuance and exchange listings in a key US hub, potentially improving liquidity and institutional access as the federal framework goes live.",
+          "sentiment": "Bullish",
+          "impact": "Positive regulatory clarity boosting stablecoin adoption and listings",
+          "sources": [
+            "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261230",
+            "https://www.coinspeaker.com/nydfs-stablecoin-self-listing-genius-act/"
+          ]
+        },
+        {
+          "title": "Coinbase Confirms $87.5M Loss from Solana Deposit Bug",
+          "summary": "Coinbase disclosed that a Christmas Day flaw in Solana deposit processing allowed attackers to withdraw about 87.5 million dollars in corporate funds via fake deposits, with no customer assets affected. The exchange halted the attack within 34 minutes and patched the bug. Traders should note the operational risk at a major venue even when contained, plus any knock-on effects on confidence or Coinbase shares.",
           "sentiment": "Neutral",
-          "impact": "Keeps security narrative alive; outcome depends on upgrade progress",
+          "impact": "Contained corporate hit with limited direct market spillover",
           "sources": [
-            "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
-            "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration"
+            "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+            "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
           ]
         },
         {
-          "title": "Abraxas Capital Withdraws $142M BTC From Exchanges",
-          "summary": "Wallets linked to Abraxas Capital pulled about two thousand nine hundred twenty Bitcoin, worth roughly one hundred forty-two million dollars, off Kraken and Binance in the past day or so. The same entity also moved tens of millions in ether off exchanges in the same window. This came weeks after the fund had deposited a larger amount of Bitcoin onto Kraken. Large exchange withdrawals often signal a shift to cold storage or longer-term holding rather than immediate selling pressure. Traders watch these flows because sizeable institutional off-exchange moves can reduce available sell-side liquidity and are frequently read as constructive for spot demand.",
-          "sentiment": "Bullish",
-          "impact": "Reduces exchange supply; constructive institutional positioning signal",
-          "sources": [
-            "https://stalkchain.com/news/abraxas-capital-withdraws-2919-btc-142m-kraken-binance",
-            "https://lookonchain.com/feeds/88174"
-          ]
-        },
-        {
-          "title": "Privacy Coins ZEC and DASH Lead Double-Digit Gains",
-          "summary": "While Bitcoin reclaimed fifty-one thousand, privacy-focused tokens outperformed. Zcash extended gains and traded near or above one thousand dollars after strong prior-day moves, and Dash jumped more than twenty percent at points with elevated volume. The broader privacy group rose as quantum-security progress and related headlines reduced some FUD around legacy cryptography. Starknet also posted large percentage gains. Traders should note the rotation because outperformance in privacy names often accompanies Bitcoin strength or security narratives and can signal risk-on appetite returning to higher-beta corners of the market.",
-          "sentiment": "Bullish",
-          "impact": "Supports broader risk-on tone and alt rotation alongside BTC",
-          "sources": [
-            "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
-            "https://blockdeck.app/daily-brief/2026-12-31"
-          ]
-        },
-        {
-          "title": "Bittensor Hack Drains TAO; Co-Founder Pledges Repayment",
-          "summary": "Bittensor suffered an exploit on December thirtieth that re-keyed large wallets and drained roughly two hundred twenty-nine thousand TAO, with a significant portion bridged off-chain. Co-founder Jacob Steeves said a vulnerability in third-party RISC Zero proof software was to blame, that about ninety-one thousand TAO had been secured, and that he would personally compensate affected users in TAO. The chain halted briefly then restarted. This is mainly an alt-specific hit rather than a Bitcoin event, but large protocol hacks still raise risk appetite questions across crypto and can pressure correlated names when sentiment is fragile.",
+          "title": "US Seizes $475 Million in Iran-Linked Crypto Assets",
+          "summary": "US Central Command announced nearly 475 million dollars in Iranian-linked digital assets seized during 2026, with funds now being distributed to more than 1,300 American victims of Iranian-backed attacks. The total includes prior freezes plus additional seizures. This highlights aggressive US tracking and seizure of sanctioned crypto flows, relevant for anyone monitoring geopolitical risk, stablecoin compliance, and enforcement trends.",
           "sentiment": "Neutral",
-          "impact": "TAO-specific pressure; limited direct BTC spillover unless risk-off spreads",
+          "impact": "Reinforces enforcement risks for illicit and sanctioned flows",
           "sources": [
-            "https://cryptoticker.io/en/crypto-market-december-31-2026/",
-            "https://coinmarketcap.com/academy/article/bittensor-co-founder-repay-users-tao-hack",
-            "https://bitcoinist.com/bittensor-hack-70000-tao/"
+            "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4687921/",
+            "https://crypto.news/us-seizes-nearly-475-million-in-iranian-crypto-to-compensate-terrorism-victims/"
+          ]
+        },
+        {
+          "title": "Brazil Starts 24-Hour Hold on Large Crypto Transfers",
+          "summary": "Effective January 1, Brazilian crypto providers must hold transfers over 10,000 dollars to foreign firms or self-custody wallets for 24 hours after funding arrives, including stablecoins, as an anti-fraud measure. Early release is possible after documented review. Traders with Brazil exposure or watching capital flows should care because it adds friction and delays outflows from a significant emerging market.",
+          "sentiment": "Neutral",
+          "impact": "Adds short-term friction to Brazilian crypto outflows and liquidity",
+          "sources": [
+            "https://crypto.news/brazil-crypto-regulation-24-hour-transfer-hold/",
+            "https://www.onesafe.io/blog/brazil-24-hour-crypto-transfer-hold-january-2027"
           ]
         }
       ]
@@ -83,69 +81,69 @@
       "name": "Macro / Economic",
       "items": [
         {
-          "title": "Fed minutes signal more 2027 rate hikes ahead",
-          "summary": "Minutes from the Fed's December meeting show almost all officials expect further rate increases next year as inflation progress has stalled. A couple even saw merit in a 50 basis point move and left the door open to bigger hikes if prices do not cool convincingly toward 2 percent. Neutral rate estimates were raised to 3.4 percent, with AI data-center demand and broad price pressures cited. Traders should care because markets already price high odds of a January hike and more tightening, which keeps financial conditions firm and raises the opportunity cost of holding risk assets like Bitcoin.",
+          "title": "Hawkish Fed Minutes Signal More 2027 Rate Hikes",
+          "summary": "December FOMC minutes showed almost all officials expect further rate increases in 2027 as inflation progress has stalled. A couple even saw merit in a 50 basis point move at the last meeting. Markets are pricing high odds of another hike at the late-January meeting. Crypto and risk assets face tighter financial conditions if the Fed stays this hawkish.",
           "sentiment": "Bearish",
-          "impact": "Supports higher yields and dollar, pressures risk assets and crypto",
+          "impact": "Supports higher rates and stronger dollar, pressuring Bitcoin",
           "sources": [
-            "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-            "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
-            "https://www.kitco.com/news/article/2026-12-30/fomc-minutes-show-fed-sees-more-hikes-needed-2027-two-voters-favored-50-bps"
+            "https://www.kitco.com/news/article/2026-12-30/fomc-minutes-show-fed-sees-more-hikes-needed-2027-two-voters-favored-50-bps",
+            "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html",
+            "https://capwolf.com/hawkish-fomc-minutes-point-to-more-rate-hikes/"
           ]
         },
         {
-          "title": "10-year yield jumps above 5.1 percent on oil spike",
-          "summary": "The US 10-year Treasury yield climbed above 5.1 percent early Thursday, putting it on track to end 2026 above 5 percent for the first time since 2001. The move followed a New York Times report that the White House is seriously weighing fresh strikes on Iran, which sent oil prices surging several percent in thin holiday trading. Short-term yields also rose after earlier easing on the Fed minutes. Higher long-term borrowing costs feed into mortgages, corporate credit and discount rates, so crypto traders watch this closely as it tightens liquidity and can weigh on risk appetite.",
+          "title": "10-Year Treasury Yield Jumps to 5.21 Percent",
+          "summary": "On the final trading day of 2026 the 10-year yield surged about 15 basis points to close near 5.21 percent, its highest recent level. Real yields drove most of the move amid oil spikes and hawkish Fed signals. Higher long-term rates raise discount rates on equities and crypto and tighten financial conditions overall.",
           "sentiment": "Bearish",
-          "impact": "Higher discount rates and inflation fears hit equities and Bitcoin",
+          "impact": "Higher yields typically weigh on risk assets including Bitcoin",
           "sources": [
-            "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-            "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
-            "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+            "https://helious.io/rates/10-year-treasury-yield",
+            "https://www.goodman-macro.com/en/articles/20270101-main/",
+            "https://portfolio-terminal.com/markets/10-year-treasury-yield/december-2026"
           ]
         },
         {
-          "title": "Dollar holds near multi-month highs after hawkish minutes",
-          "summary": "The US dollar index stayed elevated near 107 and is set for its strongest yearly gain since 2015 after the Fed minutes reinforced expectations of further tightening. The greenback has been supported by higher US yields and relative growth strength versus other major economies. A firm dollar typically acts as a headwind for Bitcoin and other dollar-denominated risk assets by making them more expensive in local-currency terms and signaling tighter global financial conditions. Thin year-end liquidity can amplify moves either way into the close.",
+          "title": "Dollar Posts Best Year Since 2015 Near 22-Month High",
+          "summary": "The US Dollar Index closed 2026 around 107.45, up roughly 9 percent for the year and its strongest annual performance since 2015. Hawkish Fed policy, solid growth, and safe-haven flows fueled the rally. A strong dollar often acts as a headwind for Bitcoin and other dollar-denominated risk assets.",
           "sentiment": "Bearish",
-          "impact": "Strong DXY often correlates with crypto weakness",
+          "impact": "Strong DXY historically correlates with crypto weakness",
           "sources": [
-            "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/",
-            "https://www.fxstreet.com/news/forex-today-king-dollar-reigns-as-fed-signals-more-rate-hikes-202612302149",
-            "https://www.investing.com/analysis/dollar-exits-2026-flexing-its-muscles-as-fed-minutes-strike-a-hawkish-tone-200694502"
+            "https://www.reuters.com/business/global-forex-global-forex-2026-12-31/",
+            "https://tradingeconomics.com/united-states/currency",
+            "https://www.fxleaders.com/news/2026/12/31/us-dollar-index-forecast-2027-dxy-dollar-outlook/"
           ]
         },
         {
-          "title": "Weekly jobless claims due at 8:30 ET today",
-          "summary": "Initial jobless claims for the week ending December 26 are scheduled for release at 8:30 a.m. Eastern on New Year's Eve, the main US data point of the day. The prior reading was 181,000, near multi-decade lows, with consensus clustered around 185,000 to 190,000. Continuing claims will also print. In a holiday-thinned session any surprise can move yields and the dollar more than usual. Traders care because a still-tight labor market would reinforce the Fed's hawkish lean, while a sharp rise could soften rate-hike bets heading into January.",
+          "title": "Copper Tariffs Take Effect, Fueling Inflation Concerns",
+          "summary": "A new 15 percent tariff on refined copper imports started January 1 and is set to rise to 30 percent in 2028. Prices surged on the announcement as markets priced in tighter global supply outside the US. This adds another potential cost-push inflation risk that could keep the Fed on a hiking path longer.",
+          "sentiment": "Bearish",
+          "impact": "Adds upside inflation risk, supporting higher-for-longer rates",
+          "sources": [
+            "https://www.kitco.com/news/article/2026-12-31/us-copper-tariffs-ignite-fresh-inflation-fears-creating-another-headwind",
+            "https://www.detroitnews.com/story/business/2026/12/31/refined-copper-gets-hit-with-15-tariff-by-trump/93437706007/",
+            "https://ng.investing.com/analysis/us-copper-tariffs-deepen-global-supply-divide-221603"
+          ]
+        },
+        {
+          "title": "Oil Spikes on Iran Strike Speculation",
+          "summary": "Crude jumped several percent after reports that US officials discussed possible renewed military action against Iran. Higher energy prices feed directly into inflation readings and have already helped push yields and the dollar higher. Energy shocks remain a key wild card for the Fed’s 2027 path and risk appetite.",
+          "sentiment": "Bearish",
+          "impact": "Inflation and risk-off pressure via higher energy costs",
+          "sources": [
+            "https://trends.glance.com/nexus/US/en/news/News/reuter/s-659d895289-575dd063-6d9c-5d90-82e6-5846afca055d",
+            "https://www.swissinfo.ch/eng/oil-jumps-on-iran-report%2c-copper-surges-on-tariffs%3a-markets-wrap/92616744",
+            "https://www.goodman-macro.com/en/articles/20270101-main/"
+          ]
+        },
+        {
+          "title": "Jobless Claims Stay Low at 188,000; No Data Today",
+          "summary": "Initial jobless claims rose modestly to 188,000 for the Christmas week, coming in below expectations and remaining near historic lows. Today is New Year’s Day with US markets closed and no major economic releases scheduled. The next big prints are ISM and JOLTS next Tuesday followed by the December jobs report on January 8.",
           "sentiment": "Neutral",
-          "impact": "Outcome will tweak near-term rate and dollar expectations",
+          "impact": "Quiet holiday; labor resilience keeps hike odds alive into next week",
           "sources": [
-            "https://tradmap.com/calendar/economic",
-            "https://www.thetrading.tools/economic-calendar",
-            "https://tradingeconomics.com/united-states/jobless-claims"
-          ]
-        },
-        {
-          "title": "Oil surges on reports of possible fresh Iran strikes",
-          "summary": "Crude jumped roughly 4 to 6 percent after reports that the Trump administration is weighing a return to major military strikes on Iran, adding to existing Middle East supply risks. Higher energy prices feed directly into inflation gauges the Fed is watching and helped push Treasury yields higher on the final trading day of the year. For crypto traders this matters because sticky energy inflation keeps the bar high for any Fed pause and can trigger risk-off flows even as some view Bitcoin as an inflation hedge. Holiday volumes mean the move can reverse quickly on any de-escalation headline.",
-          "sentiment": "Bearish",
-          "impact": "Inflation impulse supports higher-for-longer rates narrative",
-          "sources": [
-            "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
-            "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-            "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again"
-          ]
-        },
-        {
-          "title": "US economy enters 2027 solid but with rate and geo risks",
-          "summary": "Heading into the new year the US economy still shows resilient consumer spending and low unemployment around 4 percent, even after a soft November payrolls print of minus 6,000. GDP grew at a strong 4.3 percent annualized in the third quarter, yet inflation remains elevated with core PCE near 3.4 percent. Next week's December jobs report on January 8 and CPI on January 13 will set the tone for the January FOMC. Crypto traders should track this backdrop because solid growth plus sticky prices keeps the Fed in hike mode, limiting easy liquidity that historically favors Bitcoin rallies.",
-          "sentiment": "Neutral",
-          "impact": "Data path will decide how aggressive further tightening becomes",
-          "sources": [
-            "https://www.bloomberg.com/news/articles/2026-12-31/how-the-us-economy-job-market-and-inflation-look-heading-into-2027",
-            "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/",
-            "https://talexandriahq.com/calendar"
+            "https://stockanalysis.com/news/jobless-claims-december-31-2026/",
+            "https://www.value.today/economy/usa/jobless-claims",
+            "https://waypointquant.com/calendar/today"
           ]
         }
       ]
@@ -154,65 +152,69 @@
       "name": "Geopolitics / Major News",
       "items": [
         {
-          "title": "Trump Weighs Fresh Major Strikes on Iran",
-          "summary": "President Trump met top national security aides at Mar-a-Lago to discuss resuming major combat operations against Iran, according to multiple reports citing US and Israeli officials. No final decision has been made, and he has pulled back several times before, but Israel is on high alert and oil jumped about four percent on the news. Iran’s foreign minister warned any new attack would endanger the whole region and said forces are locked and loaded. Traders should care because fresh Middle East escalation risks another energy shock, higher inflation, and risk-off moves across crypto and equities right at year-end.",
-          "sentiment": "Neutral",
-          "impact": "oil spike and risk overhang pending any decision",
-          "sources": [
-            "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-            "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
-            "https://www.bloomberg.com/news/articles/2026-12-31/trump-weighs-fresh-round-of-major-strikes-on-iran-nyt-says"
-          ]
-        },
-        {
-          "title": "Iran Claims Seven Tankers Hit Mines in Hormuz",
-          "summary": "Iranian state media said the army reported seven tankers caught fire after striking naval mines in the Strait of Hormuz overnight, bringing recent claims higher. Independent verification is lacking and the US has previously disputed similar mine claims, saying main routes were cleared. The strait remains a critical oil chokepoint already disrupted by the ongoing conflict. This keeps energy supply fears elevated and supports higher oil prices that feed into inflation and tighter financial conditions for risk assets.",
+          "title": "Oil jumps 7% as Trump weighs new Iran strikes",
+          "summary": "Brent crude closed up about seven percent at ninety dollars thirty-three after reports Trump met national security officials on possible renewed strikes on Iran. He later said nothing is imminent while Tehran vowed an unlimited response and claimed more tanker incidents near Hormuz. Explosions were also reported in southern Iran though both sides denied a US strike. Traders should care because higher oil feeds inflation fears, supports higher rates, and keeps a heavy geopolitical risk premium on risk assets including Bitcoin.",
           "sentiment": "Bearish",
-          "impact": "heightened oil-supply disruption risk",
+          "impact": "Energy shock and escalation risk pressure risk assets",
           "sources": [
-            "https://www.reuters.com/world/middle-east/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz-2026-12-31/",
-            "https://www.al-monitor.com/originals/2026/12/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz"
+            "https://tickerline.io/last-24-hours-geopolitics-january-1-2027/",
+            "https://thenoise.news/daily/2027-01-01",
+            "https://sundayworld.co.za/news/oil-surges-7-as-trump-weighs-resuming-iran-strikes/"
           ]
         },
         {
-          "title": "Trump Slaps 15% Tariff on Refined Copper",
-          "summary": "President Trump signed a proclamation imposing a 15 percent tariff on refined copper imports starting January first, rising to 30 percent a year later, citing national security. Copper prices surged as much as eight to nine percent in response on the final trading day of the year. The move continues the administration’s protectionist trade stance after midterms losses. Traders should watch it because higher industrial metal costs add inflation pressure and signal more trade friction heading into 2027.",
-          "sentiment": "Neutral",
-          "impact": "metals spike and added inflation/trade-risk premium",
-          "sources": [
-            "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
-            "https://www.swissinfo.ch/eng/oil-jumps-on-iran-report%2c-copper-surges-on-tariffs%3a-markets-wrap/92616744"
-          ]
-        },
-        {
-          "title": "Saudis Intercept Houthi Missile Aimed at Riyadh",
-          "summary": "The Saudi-led coalition said it destroyed a Houthi ballistic missile fired toward the Riyadh region early Thursday after the group urged evacuation of a major commercial tower there. No major damage or casualties were immediately reported. Houthis have stepped up claims of attacks on Saudi energy and infrastructure as part of wider regional spillover. This adds another layer of Middle East energy and shipping risk that can keep oil supported and markets jumpy.",
+          "title": "Trump hikes Canadian auto tariffs to 35 percent",
+          "summary": "On New Year's Eve Trump signed a proclamation raising US tariffs on Canadian passenger vehicles and core auto parts from twenty-five to thirty-five percent. Preferential USMCA treatment still limits the hit to non-US content, but Canada called it unjustified and vowed a response. This escalates a trade fight between close allies and threatens integrated North American supply chains. Crypto traders watch because fresh protectionism adds uncertainty, potential inflation, and risk-off pressure across markets.",
           "sentiment": "Bearish",
-          "impact": "extra energy and Red Sea shipping tension",
+          "impact": "Trade-war escalation hits autos and growth sentiment",
           "sources": [
-            "https://www.reuters.com/world/middle-east/yemens-houthis-urge-evacuation-riyadh-commercial-tower-say-it-is-target-2026-12-30/",
-            "https://saudigazette.com.sa/article/667351/saudi-arabia/saudi-air-defenses-intercept-houthi-ballistic-missile-launched-toward-riyadh-region"
+            "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+            "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+            "https://tickerline.io/last-24-hours-geopolitics-january-1-2027/"
           ]
         },
         {
-          "title": "Ukraine-Russia New Year Truce Takes Effect",
-          "summary": "A US-brokered 48-hour New Year ceasefire between Russia and Ukraine began and largely held overnight with no major air raids reported in Kyiv, though Moscow later claimed hundreds of frontline violations. The sides completed large prisoner swaps totaling hundreds more POWs, with further exchanges planned. Trump and Putin discussed possible January talks. It offers a temporary pause after heavy pre-truce strikes on power grids, giving markets a modest de-escalation signal even if the broader war continues.",
+          "title": "EU full ban on Russian LNG takes effect today",
+          "summary": "From January first the European Union bans remaining Russian liquefied natural gas imports under long-term contracts, completing the phase-out started earlier for short-term deals. Pipeline gas still has until later in twenty twenty-seven. Russia says it will redirect cargoes elsewhere while Europe leans more on other suppliers including the US. Energy traders and risk markets care because it locks in a structural shift in global gas flows and keeps European energy costs and policy risk in focus.",
           "sentiment": "Neutral",
-          "impact": "short-term de-escalation, limited lasting relief",
+          "impact": "Structural energy realignment; limited immediate shock if priced in",
           "sources": [
-            "https://apnews.com/article/russia-ukraine-war-ceasefire-prisoner-exchange-bd174b4676c52a669054ea42af13f14a",
-            "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-            "https://www.reuters.com/world/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows-2026-12-31/"
+            "https://www.lemonde.fr/en/international/article/2027/01/01/eu-ban-on-russian-gas-imports-comes-into-effect_6816856_4.html",
+            "https://geopolitiki.com/economy/eu-bans-russian-lng-long-term-contracts-january-1-pipelines-2027/",
+            "https://www.deeplomacy.ai/en/newsroom/calendario-geopolitico-2027"
           ]
         },
         {
-          "title": "US Intel Undercuts Trump Cuba Missile Claims",
-          "summary": "US intelligence assessments do not support President Trump’s claim that Cuba was developing missiles capable of hitting the United States, sources familiar with the findings told Reuters. The administration justified recent Havana strikes partly on drones and missiles; photos and experts show limited evidence for the missile piece. International condemnation continues and Congress has been notified. For markets this keeps political and geopolitical noise high around US foreign policy without a fresh kinetic escalation today.",
+          "title": "Ukraine-Russia New Year truce holds; 700 POWs swapped",
+          "summary": "The forty-eight-hour New Year ceasefire largely stopped long-range missiles and drones even as both sides logged thousands of frontline violations and reported civilian deaths. Russia and Ukraine completed a seven-hundred-for-seven-hundred prisoner exchange, part of the largest swaps of the war, with another tranche eyed around January seventh. The pause ends later today. Temporary de-escalation can ease immediate risk sentiment, but the war's trajectory remains unresolved and another holiday truce is already planned.",
           "sentiment": "Neutral",
-          "impact": "lingering policy and credibility overhang",
+          "impact": "Short-lived calm; limited lasting relief for risk assets",
           "sources": [
-            "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/",
-            "https://www.independent.co.uk/news/world/americas/us-politics/us-intelligence-trump-cuba-missiles-b3110517.html"
+            "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
+            "https://www.rferl.org/a/ukraine-russia-prisoner-exchange-new-years-ceasefire-pows/33931190.html",
+            "https://tickerline.io/last-24-hours-geopolitics-january-1-2027/"
+          ]
+        },
+        {
+          "title": "Cuba fallout continues after US precision strikes",
+          "summary": "Days after US F-thirty-fives hit Havana military and drone-related sites, Trump kept all options open including possible ground forces and invoked a Cold War-era law against Cuba-linked actors. Cuba signaled readiness for serious talks while hardening its posture and drawing support from partners. Flight restrictions and evacuation talk lingered into the new year. Western Hemisphere military action adds another layer of geopolitical uncertainty that can weigh on risk appetite.",
+          "sentiment": "Bearish",
+          "impact": "Ongoing escalation risk near US shores unsettles markets",
+          "sources": [
+            "https://thenoise.news/daily/2027-01-01",
+            "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+            "https://www.thegazette.com/news/world/"
+          ]
+        },
+        {
+          "title": "US 15 percent refined copper tariff starts January 1",
+          "summary": "A new fifteen percent US tariff on refined copper imports took effect today and is set to double to thirty percent in twenty twenty-eight. Copper futures and mining stocks jumped on the announcement as producers and importers adjust. Chile and others signaled pushback. For traders this is another concrete protectionist move that can lift industrial metal prices, feed inflation narratives, and reinforce the broader tariff-driven uncertainty hanging over global growth and risk assets.",
+          "sentiment": "Neutral",
+          "impact": "Commodity price support with mixed inflation and growth signals",
+          "sources": [
+            "https://spikepanel.com/digest/2027-01-01",
+            "https://tickerline.io/last-24-hours-geopolitics-january-1-2027/",
+            "https://www.journalofoccurrences.com/world-brief-evening-december-31-2026/"
           ]
         }
       ]
